@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>مصطفی | پورتفولیوی مدلینگ — پرتره، ادیتوریال، سیاه‌وسفید</title>
+    <meta
+      name="description"
+      content="مصطفی: مدل پرتره و ادیتوریال. پورتفولیوی عکاسی سیاه‌وسفید با نور کم، فریم سینمایی و ژست آرام؛ رزرو جلسهٔ عکاسی برند و ادیتوریال."
+    />
+    <meta name="theme-color" content="#0a0a0c" />
+    <link rel="canonical" href="https://mostafa-model.vercel.app/" />
+    <meta property="og:site_name" content="مصطفی | MOSTAFA" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mostafa-model.vercel.app/" />
+    <meta property="og:title" content="مصطفی | پورتفولیوی مدلینگ — پرتره، ادیتوریال، سیاه‌وسفید" />
+    <meta
+      property="og:description"
+      content="پورتفولیوی شخصی مصطفی: پرترهٔ سیاه‌وسفید، نور شب، ژست آرام. رزرو جلسهٔ عکاسی برند و ادیتوریال."
+    />
+    <meta property="og:image" content="https://mostafa-model.vercel.app/assets/img/brand/mostafa-og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="پرترهٔ سیاه‌وسفید مصطفی زیر نور خیابان" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="مصطفی | پورتفولیوی مدلینگ" />
+    <meta name="twitter:description" content="پرتره، ادیتوریال، سیاه‌وسفید. رزرو جلسهٔ عکاسی." />
+    <meta name="twitter:image" content="https://mostafa-model.vercel.app/assets/img/brand/mostafa-og.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "مصطفی",
+        "alternateName": "Mostafa",
+        "jobTitle": "مدل پرتره و ادیتوریال",
+        "url": "https://mostafa-model.vercel.app/",
+        "image": "https://mostafa-model.vercel.app/assets/img/brand/mostafa-og.jpg",
+        "description": "مدل پرتره و ادیتوریال؛ عکاسی سیاه‌وسفید با نور کم و فریم سینمایی.",
+        "knowsLanguage": ["fa", "hy", "en"],
+        "address": { "@type": "PostalAddress", "addressLocality": "ایروان", "addressCountry": "AM" },
+        "makesOffer": {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "جلسهٔ عکاسی پرتره و ادیتوریال",
+            "serviceType": "عکاسی مدلینگ"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "AMD"
+        }
+      }
+    </script>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" href="/assets/fonts/Vazirmatn-variable.woff2" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script type="module" src="/assets/js/site.js"></script>
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+    <main id="main">
+      <!-- ============================ HERO ============================ -->
+      <section class="hero">
+        <span class="hero__glow" aria-hidden="true"></span>
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <span class="eyebrow">پورتفولیو · پاییز ۱۴۰۵</span>
+            <h1 class="h-hero hero__title">
+              مصطفی — <em>قابِ آرام</em><br />
+              برای نورِ کم و نگاهِ بلند
+            </h1>
+            <p class="lead hero__lead">
+              مدل پرتره و ادیتوریال. کارم با نور طبیعی شب، بافت پارچه و فریم‌های سیاه‌وسفید شروع می‌شود؛
+              جایی که ژست لازم نیست بازی شود، فقط باید درست دیده شود.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="/contact.html">رزرو جلسهٔ عکاسی</a>
+              <a class="btn btn--ghost" href="/portfolio.html">دیدن پورتفولیو</a>
+            </div>
+            <div class="hero__meta">
+              <span class="chip">پرتره · ادیتوریال</span>
+              <span class="chip">کاتالوگ برند</span>
+              <span class="chip chip--accent">رزرو باز است</span>
+            </div>
+          </div>
+
+          <div class="stage">
+            <canvas id="stage-canvas" class="stage__canvas" aria-hidden="true"></canvas>
+            <span class="stage__ring" aria-hidden="true"></span>
+            <span class="stage__ring stage__ring--b" aria-hidden="true"></span>
+            <span class="stage__shadow" aria-hidden="true"></span>
+            <figure class="stage__card" data-tilt style="margin:0">
+              <div class="stage__frame">
+                <img
+                  src="/assets/img/hero/mostafa-hero.webp"
+                  width="1400"
+                  height="1750"
+                  alt="پرترهٔ سیاه‌وسفید مصطفی با جلیقهٔ تیره زیر نور شب"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+                <span class="stage__badge">
+                  <strong>مصطفی</strong>
+                  <span>PORTRAIT · 1405</span>
+                </span>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ STRIP ============================ -->
+      <div class="strip" aria-hidden="true">
+        <div class="strip__track">
+          <span>پرترهٔ سیاه‌وسفید</span><span>نور شب</span><span>ادیتوریال برند</span><span>کاتالوگ لباس</span><span>لوکیشن شهری</span><span>ژست آرام</span>
+          <span>پرترهٔ سیاه‌وسفید</span><span>نور شب</span><span>ادیتوریال برند</span><span>کاتالوگ لباس</span><span>لوکیشن شهری</span><span>ژست آرام</span>
+        </div>
+      </div>
+
+      <!-- ============================ STATS ============================ -->
+      <section class="section section--tight">
+        <div class="container">
+          <div class="stats" data-reveal>
+            <div class="stat">
+              <span class="stat__value"><span class="num">۶</span> سال</span>
+              <span class="stat__label">جلوی دوربین، از پرترهٔ خیابانی تا کاتالوگ</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value"><span class="num">۴۸</span>+</span>
+              <span class="stat__label">جلسهٔ عکاسی ثبت‌شده در پورتفولیو</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value"><span class="num">۱۸۰</span> سانتی‌متر</span>
+              <span class="stat__label">قد · سایز <span class="num">۴۸</span> (M/L) · کفش <span class="num">۴۲</span></span>
+            </div>
+            <div class="stat">
+              <span class="stat__value"><span class="num">۲۴</span> ساعت</span>
+              <span class="stat__label">زمان پاسخ به درخواست رزرو</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ COVERFLOW ============================ -->
+      <section class="section" id="portfolio">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">مجموعهٔ منتخب</span>
+            <h2 class="h-2">پنج قاب، پنج نور</h2>
+            <p class="lead">
+              گالری سه‌بعدی استودیو؛ با فلش‌ها، کلیدهای جهت یا کشیدن انگشت بچرخانید. همهٔ نماها از یک
+              ست پرترهٔ شبانه انتخاب شده‌اند.
+            </p>
+          </div>
+
+          <div class="coverflow" data-coverflow aria-roledescription="گالری سه‌بعدی" aria-label="گالری پورتفولیو">
+            <div class="coverflow__viewport">
+              <div class="coverflow__stage">
+                <figure class="cf-face" data-index="0" aria-label="قاب ۱ — پرترهٔ شب">
+                  <img src="/assets/img/hero/mostafa-hero.webp" width="1400" height="1750" alt="پرترهٔ تمام‌قد نیمه‌رخ مصطفی" loading="lazy" decoding="async" />
+                  <figcaption class="cf-face__label">قاب ۱ — نور خیابان</figcaption>
+                </figure>
+                <figure class="cf-face" data-index="1" aria-label="قاب ۲ — بافت پارچه">
+                  <img src="/assets/img/gallery/portrait-close.webp" width="1000" height="1250" alt="نمای نزدیک چهره و بافت جلیقه" loading="lazy" decoding="async" />
+                  <figcaption class="cf-face__label">قاب ۲ — بافت و سایه</figcaption>
+                </figure>
+                <figure class="cf-face" data-index="2" aria-label="قاب ۳ — فریم مربع">
+                  <img src="/assets/img/gallery/square-frame.webp" width="1200" height="1200" alt="برش مربعی از پرترهٔ مصطفی" loading="lazy" decoding="async" />
+                  <figcaption class="cf-face__label">قاب ۳ — برش مربع</figcaption>
+                </figure>
+                <figure class="cf-face" data-index="3" aria-label="قاب ۴ — فریم عریض">
+                  <img src="/assets/img/gallery/wide-frame.webp" width="1400" height="788" alt="فریم عریض سینمایی از مصطفی در خیابان" loading="lazy" decoding="async" />
+                  <figcaption class="cf-face__label">قاب ۴ — نسبت سینمایی</figcaption>
+                </figure>
+                <figure class="cf-face" data-index="4" aria-label="قاب ۵ — نور و درخت">
+                  <img src="/assets/img/gallery/texture-detail.webp" width="900" height="1125" alt="جزئیات پارچه و نور در سمت راست کادر" loading="lazy" decoding="async" />
+                  <figcaption class="cf-face__label">قاب ۵ — جزئیات</figcaption>
+                </figure>
+                <figure class="cf-face" data-index="5" aria-label="قاب ۶ — قاب بلند">
+                  <img src="/assets/img/gallery/tall-frame.webp" width="1000" height="1333" alt="قاب بلند پرتره با درختان در پس‌زمینه" loading="lazy" decoding="async" />
+                  <figcaption class="cf-face__label">قاب ۶ — قدی</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="cf-fallback" aria-hidden="true">
+              <img src="/assets/img/hero/mostafa-hero.webp" alt="" width="1400" height="1750" loading="lazy" />
+              <img src="/assets/img/gallery/portrait-close.webp" alt="" width="1000" height="1250" loading="lazy" />
+              <img src="/assets/img/gallery/square-frame.webp" alt="" width="1200" height="1200" loading="lazy" />
+              <img src="/assets/img/gallery/wide-frame.webp" alt="" width="1400" height="788" loading="lazy" />
+              <img src="/assets/img/gallery/texture-detail.webp" alt="" width="900" height="1125" loading="lazy" />
+              <img src="/assets/img/gallery/tall-frame.webp" alt="" width="1000" height="1333" loading="lazy" />
+            </div>
+
+            <div class="coverflow__controls">
+              <button class="cf-arrow" type="button" data-cf-prev aria-label="قاب قبلی">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="coverflow__dots" role="tablist" aria-label="انتخاب قاب">
+                <button class="cf-dot" type="button" role="tab" aria-label="قاب ۱" data-index="0"></button>
+                <button class="cf-dot" type="button" role="tab" aria-label="قاب ۲" data-index="1"></button>
+                <button class="cf-dot" type="button" role="tab" aria-label="قاب ۳" data-index="2"></button>
+                <button class="cf-dot" type="button" role="tab" aria-label="قاب ۴" data-index="3"></button>
+                <button class="cf-dot" type="button" role="tab" aria-label="قاب ۵" data-index="4"></button>
+                <button class="cf-dot" type="button" role="tab" aria-label="قاب ۶" data-index="5"></button>
+              </div>
+              <button class="cf-arrow" type="button" data-cf-next aria-label="قاب بعدی">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ SERVICES ============================ -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">چه چیزی می‌توانیم بسازیم</span>
+            <h2 class="h-2">چهار نوع قاب، یک زبان</h2>
+            <p class="lead">هر جلسه با یک مرجع بصری شروع می‌شود؛ نه با حدس. بسته به استفادهٔ نهایی، فرمت و نور انتخاب می‌شود.</p>
+          </div>
+
+          <div class="services">
+            <article class="service" data-reveal data-reveal-delay="0">
+              <span class="service__index">01</span>
+              <h3 class="service__title">پرترهٔ سیاه‌وسفید</h3>
+              <p class="service__text">نور کم، کنتراست کنترل‌شده و پس‌زمینهٔ شهری. مناسب پروفایل هنری، پوستر و کاور.</p>
+              <div class="service__tags"><span>نور شب</span><span>فریم ۴:۵</span><span>۳ ساعت</span></div>
+            </article>
+            <article class="service" data-reveal data-reveal-delay="80">
+              <span class="service__index">02</span>
+              <h3 class="service__title">ادیتوریال برند</h3>
+              <p class="service__text">روایت یک کالکشن در ۸ تا ۱۲ فریم؛ هماهنگی با استایلیست و انتخاب لوکیشن.</p>
+              <div class="service__tags"><span>۸–۱۲ فریم</span><span>استایل</span><span>نیم‌روز</span></div>
+            </article>
+            <article class="service" data-reveal data-reveal-delay="160">
+              <span class="service__index">03</span>
+              <h3 class="service__title">کاتالوگ و e-commerce</h3>
+              <p class="service__text">فریم‌های تمیز و تکرارپذیر برای فروشگاه؛ تحویل با پس‌زمینهٔ یکدست و راهنمای برش.</p>
+              <div class="service__tags"><span>پک ۲۰ فریم</span><span>پس‌زمینهٔ خنثی</span><span>فایل RAW</span></div>
+            </article>
+            <article class="service" data-reveal data-reveal-delay="240">
+              <span class="service__index">04</span>
+              <h3 class="service__title">موشن و ویدیوی کوتاه</h3>
+              <p class="service__text">کلیپ ۱۵ ثانیه‌ای برای ریلز و لوک‌بوک؛ حرکت آرام دوربین و ژست پیوسته.</p>
+              <div class="service__tags"><span>ریلز</span><span>۱۵ ثانیه</span><span>نور مصنوعی</span></div>
+            </article>
+            <article class="service" data-reveal data-reveal-delay="80">
+              <span class="service__index">05</span>
+              <h3 class="service__title">تست لنز و دوربین</h3>
+              <p class="service__text">همکاری با تولیدکنندگان تجهیزات برای نمونه‌های واقعی پرتره در نور کم.</p>
+              <div class="service__tags"><span>NDA</span><span>نمونهٔ خروجی</span></div>
+            </article>
+            <article class="service" data-reveal data-reveal-delay="160">
+              <span class="service__index">06</span>
+              <h3 class="service__title">کارگاه ژست</h3>
+              <p class="service__text">دو ساعت تمرین ژست و نور برای عکاس‌های تازه‌کار؛ گروه حداکثر ۶ نفر.</p>
+              <div class="service__tags"><span>۶ نفر</span><span>۲ ساعت</span><span>ایروان</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ PROCESS ============================ -->
+      <section class="section section--tight" id="process">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">مسیر کار</span>
+            <h2 class="h-2">از پیام تا تحویل، چهار قدم</h2>
+          </div>
+          <div class="process">
+            <article class="step" data-step="۱" data-reveal>
+              <h3>پیام و مرجع</h3>
+              <p>فرم رزرو را پر کنید یا در اینستاگرام پیام بدهید؛ دو یا سه عکس مرجع بفرستید.</p>
+            </article>
+            <article class="step" data-step="۲" data-reveal data-reveal-delay="80">
+              <h3>هماهنگی نور و لوکیشن</h3>
+              <p>ساعت طلایی یا نور مصنوعی، لوکیشن شهری یا استودیو — بر اساس استفادهٔ نهایی.</p>
+            </article>
+            <article class="step" data-step="۳" data-reveal data-reveal-delay="160">
+              <h3>جلسهٔ عکاسی</h3>
+              <p>۲ تا ۴ ساعت، با استراحت و بازبینی مشترک فریم‌ها روی مانیتور.</p>
+            </article>
+            <article class="step" data-step="۴" data-reveal data-reveal-delay="240">
+              <h3>انتخاب و تحویل</h3>
+              <p>گالری خصوصی برای انتخاب، سپس نسخهٔ وب و فایل اصلی تا ۷ روز کاری.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ SPLIT / ABOUT TEASER ============================ -->
+      <section class="section" id="about-teaser">
+        <div class="container split">
+          <figure class="split__media" data-reveal style="margin:0">
+            <img src="/assets/img/gallery/tall-frame.webp" width="1000" height="1333" alt="مصطفی در قاب عمودی با پس‌زمینهٔ درختان شب" loading="lazy" decoding="async" />
+            <figcaption>ایروان · نور خیابان · بدون ریتوش سنگین</figcaption>
+          </figure>
+          <div class="split__copy" data-reveal data-reveal-delay="80">
+            <span class="eyebrow">دربارهٔ مصطفی</span>
+            <h2 class="h-2">مدلی که با نور کار می‌کند، نه با ژست آماده</h2>
+            <p class="lead">
+              شش سال جلوی دوربین بوده‌ام؛ از پرترهٔ خیابانی تا کاتالوگ برند. آنچه در پورتفولیو می‌بینید
+              یک ست پیوسته است: نور شهر، بافت پارچه و همان نگاه دور از لنز.
+            </p>
+            <ul class="split__list">
+              <li>قد ۱۸۰ سانتی‌متر، سایز ۴۸ (M/L)، کفش ۴۲ — اندازه‌ها به‌روز است.</li>
+              <li>فارسی، ارمنی و انگلیسی؛ سفر برای پروژهٔ خارج از ایروان با هماهنگی.</li>
+              <li>بدون تتوی نمایان؛ آماده برای استایل مینیمال و کلاسیک.</li>
+            </ul>
+            <a class="btn btn--ghost" href="/about.html">بیشتر دربارهٔ من</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ FAQ ============================ -->
+      <section class="section section--tight" id="faq">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">پرسش‌های پرتکرار</span>
+            <h2 class="h-2">قبل از رزرو بدانید</h2>
+          </div>
+          <div class="faq" data-reveal>
+            <details open>
+              <summary>چقدر قبل از جلسه باید رزرو کنم؟</summary>
+              <p>برای نور طبیعی و لوکیشن شهری، دو تا سه هفته قبل پیام بدهید. برای پروژهٔ فوری، تاریخ‌های آزاد را در پاسخ به فرم چک می‌کنم.</p>
+            </details>
+            <details>
+              <summary>هزینهٔ جلسه چطور حساب می‌شود؟</summary>
+              <p>بر اساس نوع جلسه، مدت و استفادهٔ تجاری. بعد از دیدن فرم، یک پیشنهاد کتبی با ساعتی دقیق می‌فرستم؛ هیچ پرداختی بدون تأیید کتبی گرفته نمی‌شود.</p>
+            </details>
+            <details>
+              <summary>فایل‌ها چه زمانی تحویل داده می‌شوند؟</summary>
+              <p>گالری انتخاب تا ۴۸ ساعت، نسخهٔ وب‌بهینه تا ۷ روز کاری و فایل اصلی پس از تسویه. تحویل از طریق لینک خصوصی است.</p>
+            </details>
+            <details>
+              <summary>استفادهٔ تجاری یا تبلیغاتی مجاز است؟</summary>
+              <p>بستگی به توافق دارد و در قرارداد نوشته می‌شود؛ استفادهٔ تجاری خارج از توافق مجاز نیست.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================ CTA ============================ -->
+      <section class="section" id="book">
+        <div class="container">
+          <div class="panel" data-reveal style="gap:18px;align-items:start">
+            <span class="eyebrow">رزرو</span>
+            <h2 class="h-2">تاریخ جلسه‌تان را پیشنهاد بدهید</h2>
+            <p class="lead" style="max-width:52ch">
+              فرم کوتاه است: اسم، راه تماس، نوع جلسه و تاریخ پیشنهادی. پاسخ تا ۲۴ ساعت می‌رسد.
+            </p>
+            <div class="form__actions">
+              <a class="btn btn--primary" href="/contact.html">رفتن به فرم رزرو</a>
+              <a class="btn btn--quiet" href="mailto:booking@mostafa.studio">booking@mostafa.studio</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "چقدر قبل از جلسه باید رزرو کنم؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "برای نور طبیعی و لوکیشن شهری، دو تا سه هفته قبل پیام بدهید. برای پروژهٔ فوری، تاریخ‌های آزاد در پاسخ به فرم بررسی می‌شود." }
+          },
+          {
+            "@type": "Question",
+            "name": "هزینهٔ جلسه چطور حساب می‌شود؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "بر اساس نوع جلسه، مدت و استفادهٔ تجاری؛ پیشنهاد کتبی با ساعتی دقیق پس از دریافت فرم ارسال می‌شود." }
+          },
+          {
+            "@type": "Question",
+            "name": "فایل‌ها چه زمانی تحویل داده می‌شوند؟",
+            "acceptedAnswer": { "@type": "Answer", "text": "گالری انتخاب تا ۴۸ ساعت، نسخهٔ وب تا ۷ روز کاری و فایل اصلی پس از تسویه تحویل می‌شود." }
+          }
+        ]
+      }
+    </script>
+  </body>
+</html>
