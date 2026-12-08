@@ -70,3 +70,13 @@ node scripts/doctor.mjs storefronts router repo
   گیت‌ها: `node mostafa/scripts/verify.mjs` (HTML/DOM/وزن/آدیت MASTER: ۰ خطا · ۰ اخطار) و
   `node mostafa/scripts/dom-smoke.mjs` (اجرای واقعی `site.js` در jsdom: هدر/منو/کاورفلو/ریویل: ۱۳/۱۳).
   رندر Chromium، Lighthouse و موبایل واقعی **انجام نشد** (دانلود Chromium در این محیط بلاک است) → بند باز.
+- **۲۰۲۶-۱۲-۰۸ (MOSTAFA · استقرار)** — پروژهٔ Vercel `mostafa-model` ساخته شد (root=`mostafa`،
+  install=`echo no-install`، build=`node scripts/build.mjs` → `dist`، framework=auto) و روی production
+  مستقر شد: **https://mostafa-model.vercel.app**. مسیرهای `/`، `/portfolio`، `/about`، `/contact`
+  با محتوای واقعی خوانده شدند (HTML/CSS/JS و تصاویر ۲۰۰ OK). لینک‌ها به فرم canonical `cleanUrls`
+  (`/contact` نه `/contact.html`) اصلاح شد تا هیچ لینکی به ریدایرکت ۳۰۸/۴۰۴ نخورد؛ `serve.mjs` هم
+  همان رفتار را لوکال بازتولید می‌کند. کاورفلوی سه‌بعدی: زنجیرهٔ ترنسفورم اصلاح شد (اول چرخش، بعد عمق،
+  بعد جابه‌جایی افقی با `--face-x`) تا قاب‌های کنار روی قاب جلو نیفتند.
+  **بند باز:** رندر Chromium/Lighthouse انجام نشد — دانلود Chromium در این محیط بلاک است
+  (`cdn.playwright.dev` و `@sparticuz/chromium` هر دو ناموفق/بدون کتابخانه‌های سیستم). ظاهر واقعی
+  باید یک بار روی موبایل و دسکتاپ چشمی تأیید شود.

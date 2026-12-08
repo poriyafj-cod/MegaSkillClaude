@@ -186,11 +186,12 @@
    ],
    "currency": "",
    "gates": {
-    "static": "node scripts/verify.mjs + dom-smoke (0 errors)",
+    "static": "node scripts/verify.mjs + node scripts/dom-smoke.mjs — 0 errors (2026-12-08)",
     "live_mobile": "unverified",
     "lighthouse": "unverified"
    },
-   "kind": "portfolio"
+   "kind": "portfolio",
+   "notes": "Vercel: project mostafa-model (root mostafa, build node scripts/build.mjs → dist). Deployed from branch arena/bb92e3bc-megaskillclaude; framework auto-deploy is off, redeploy after merging to main."
   }
  ]
 }
