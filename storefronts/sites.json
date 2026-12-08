@@ -1,6 +1,6 @@
 {
  "schema": "mega-storefronts/v1",
- "updated": "2026-11-06",
+ "updated": "2026-12-08",
  "note": "Sites built with the storefront design system. 'checkout' is a path in this repository; empty means the site lives in its own Vercel project and is not cloned here yet. Content facts below were read from the live pages on 2026-11-06; they are a design reference, not a claim about sales or traffic.",
  "defaults": {
   "direction": "rtl",
@@ -157,6 +157,41 @@
     "lighthouse": "unverified"
    },
    "kind": "app"
+  },
+  {
+   "id": "mostafa",
+   "brand": "MOSTAFA",
+   "brand_fa": "مصطفی",
+   "category": "پورتفولیوی مدلینگ (پرتره، ادیتوریال، کاتالوگ، ویدیوی کوتاه)",
+   "live": "https://mostafa-model.vercel.app/",
+   "checkout": "mostafa",
+   "status": "in-repo",
+   "positioning": "«قابِ آرام» — پرترهٔ سیاه‌وسفید با نور کم و ژست آرام؛ رزرو جلسهٔ عکاسی برای برند و ادیتوریال.",
+   "palette": {
+    "bg": "#0A0A0C",
+    "fg": "#F4F1EA",
+    "accent": "#D9A24A",
+    "note": "شبانه/استخوانی با لهجهٔ برنز (تک‌رنگ)"
+   },
+   "type": {
+    "display": "Vazirmatn",
+    "latin": "Anton (self-hosted)"
+   },
+   "signature_modules": [
+    "هیرو سه‌بعدی: WebGL point-field + کارت تیلت با پارالاکس",
+    "کاورفلوی سه‌بعدی ۶ قاب با فلش/کیبورد/سوایپ و fallback بدون JS",
+    "نوار stats اندازه‌های واقعی مدل",
+    "فرم رزرو بدون بک‌اند (mailto صادقانه) با اعتبارسنجی inline",
+    "FAQ با details و JSON-LD"
+   ],
+   "currency": "",
+   "gates": {
+    "static": "node scripts/verify.mjs + node scripts/dom-smoke.mjs — 0 errors (2026-12-08)",
+    "live_mobile": "unverified",
+    "lighthouse": "unverified"
+   },
+   "kind": "portfolio",
+   "notes": "Vercel: project mostafa-model (root mostafa, build node scripts/build.mjs → dist). Deployed from branch arena/bb92e3bc-megaskillclaude; framework auto-deploy is off, redeploy after merging to main."
   }
  ]
 }

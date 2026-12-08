@@ -80,7 +80,7 @@ class StorefrontStudioTests(unittest.TestCase):
             with self.subTest(site=site["id"]):
                 directory = ROOT / site["checkout"]
                 self.assertTrue(directory.is_dir(), f"{site['checkout']} is not a directory")
-                self.assertIn(site.get("kind"), {"storefront", "app"})
+                self.assertIn(site.get("kind"), {"storefront", "app", "portfolio"})
 
     def test_router_registers_the_skill_and_counts_stay_consistent(self):
         index = json.loads(INDEX.read_text(encoding="utf-8"))

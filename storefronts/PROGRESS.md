@@ -59,3 +59,24 @@ node scripts/doctor.mjs storefronts router repo
   (push رد شد) — بند باز است و باید با مجوز مناسب یا از UI گیت‌هاب اضافه شود. شمارنده‌های router به
   ۶٬۰۲۰ / ۵٬۷۳۹ / ۳۰٬۰۸۶ هم‌گام و ایندکس PWA بازتولید شد. نتیجه: ۶۶ تست ریشه، ۵ تست fixture و
   doctor `repo`+`storefronts`+`router`+`mobile` سبز. رندر مرورگری، Lighthouse و دیپلوی زنده انجام **نشده** است.
+- **۲۰۲۶-۱۲-۰۸ (MOSTAFA)** — سایت پورتفولیوی مدلینگ «مصطفی» ساخته شد (`mostafa/`، kind=storefront):
+  هشت صفحه (خانه/پورتفولیو/درباره/رزرو + چهار صفحهٔ سیاست) و `404.html`، همه با `lang=fa dir=rtl`،
+  یک `h1`، مسیرهای مطلق و سئوی کامل. سه‌بعدی با دلیل: (الف) استیج WebGL شش‌خطی و بدون وابستگی
+  (point-field شبانه، ۲۴KB کل JS، بودجهٔ ۱۲۰KB رعایت شد)، (ب) کاورفلوی CSS 3D شش‌قابی با فلش/کیبورد/
+  سوایپ و fallback شبکه‌ای بدون JS، (ج) پارالاکس تیلت کارت هیرو. `prefers-reduced-motion` و `saveData`
+  هر سه را خاموش می‌کنند؛ WebGL با `IntersectionObserver` بیرون از کادر متوقف می‌شود.
+  تصاویر از همان یک عکس ورودی با برش‌های مختلف ساخته شدند (نه چهرهٔ ساختگی). فرم رزرو بک‌اند ندارد و
+  صادقانه درخواست را به `mailto:` می‌سپارد؛ هیچ آمار/نظر/گارانتی ساختگی نوشته نشد.
+  گیت‌ها: `node mostafa/scripts/verify.mjs` (HTML/DOM/وزن/آدیت MASTER: ۰ خطا · ۰ اخطار) و
+  `node mostafa/scripts/dom-smoke.mjs` (اجرای واقعی `site.js` در jsdom: هدر/منو/کاورفلو/ریویل: ۱۳/۱۳).
+  رندر Chromium، Lighthouse و موبایل واقعی **انجام نشد** (دانلود Chromium در این محیط بلاک است) → بند باز.
+- **۲۰۲۶-۱۲-۰۸ (MOSTAFA · استقرار)** — پروژهٔ Vercel `mostafa-model` ساخته شد (root=`mostafa`،
+  install=`echo no-install`، build=`node scripts/build.mjs` → `dist`، framework=auto) و روی production
+  مستقر شد: **https://mostafa-model.vercel.app**. مسیرهای `/`، `/portfolio`، `/about`، `/contact`
+  با محتوای واقعی خوانده شدند (HTML/CSS/JS و تصاویر ۲۰۰ OK). لینک‌ها به فرم canonical `cleanUrls`
+  (`/contact` نه `/contact.html`) اصلاح شد تا هیچ لینکی به ریدایرکت ۳۰۸/۴۰۴ نخورد؛ `serve.mjs` هم
+  همان رفتار را لوکال بازتولید می‌کند. کاورفلوی سه‌بعدی: زنجیرهٔ ترنسفورم اصلاح شد (اول چرخش، بعد عمق،
+  بعد جابه‌جایی افقی با `--face-x`) تا قاب‌های کنار روی قاب جلو نیفتند.
+  **بند باز:** رندر Chromium/Lighthouse انجام نشد — دانلود Chromium در این محیط بلاک است
+  (`cdn.playwright.dev` و `@sparticuz/chromium` هر دو ناموفق/بدون کتابخانه‌های سیستم). ظاهر واقعی
+  باید یک بار روی موبایل و دسکتاپ چشمی تأیید شود.
