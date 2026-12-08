@@ -10,7 +10,8 @@
     "check": "node scripts/verify.mjs",
     "verify": "node scripts/verify.mjs",
     "smoke": "node scripts/dom-smoke.mjs",
-    "test": "node scripts/verify.mjs && node scripts/dom-smoke.mjs"
+    "test": "node scripts/verify.mjs && node scripts/dom-smoke.mjs",
+    "build": "node scripts/build.mjs"
   },
   "keywords": [
     "portfolio",
