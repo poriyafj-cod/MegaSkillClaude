@@ -8,10 +8,10 @@ const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
 const NAV = [
-  { href: "/index.html", label: "خانه", en: "HOME" },
-  { href: "/portfolio.html", label: "پورتفولیو", en: "WORK" },
-  { href: "/about.html", label: "دربارهٔ مصطفی", en: "ABOUT" },
-  { href: "/contact.html", label: "رزرو", en: "BOOK" },
+  { href: "/", label: "خانه", en: "HOME" },
+  { href: "/portfolio", label: "پورتفولیو", en: "WORK" },
+  { href: "/about", label: "دربارهٔ مصطفی", en: "ABOUT" },
+  { href: "/contact", label: "رزرو", en: "BOOK" },
 ];
 
 const CONTACT = {
@@ -22,17 +22,17 @@ const CONTACT = {
 };
 
 const PAGES = [
-  { href: "/shipping.html", label: "شرایط و رزرو" },
-  { href: "/returns.html", label: "لغو و تعویق" },
-  { href: "/privacy.html", label: "حریم خصوصی" },
-  { href: "/terms.html", label: "قواعد همکاری" },
+  { href: "/shipping", label: "شرایط و رزرو" },
+  { href: "/returns", label: "لغو و تعویق" },
+  { href: "/privacy", label: "حریم خصوصی" },
+  { href: "/terms", label: "قواعد همکاری" },
 ];
 
 /* ------------------------------------------------------------------ chrome */
 
 function activeFor(path) {
-  const file = path.split("/").pop() || "index.html";
-  return (href) => href.endsWith(file) || (file === "" && href.endsWith("index.html"));
+  const clean = path.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+  return (href) => href === clean;
 }
 
 function mountChrome() {
@@ -42,7 +42,7 @@ function mountChrome() {
   header.className = "header";
   header.innerHTML = `
     <div class="container header__inner">
-      <a class="brand" href="/index.html" aria-label="مصطفی — صفحهٔ اصلی">
+      <a class="brand" href="/" aria-label="مصطفی — صفحهٔ اصلی">
         <span class="brand__mark" aria-hidden="true">م</span>
         <span class="brand__text">
           <span class="brand__name">مصطفی</span>
@@ -53,7 +53,7 @@ function mountChrome() {
         ${NAV.map((item) => `<a href="${item.href}" ${isActive(item.href) ? 'class="is-active" aria-current="page"' : ""}>${item.label}</a>`).join("")}
       </nav>
       <div class="header__actions">
-        <a class="btn btn--primary header__cta" href="/contact.html">رزرو عکاسی</a>
+        <a class="btn btn--primary header__cta" href="/contact">رزرو عکاسی</a>
         <button class="icon-btn" type="button" data-menu-open aria-label="باز کردن منو" aria-expanded="false" aria-controls="mobile-menu">
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
             <path d="M2 5h14M2 9h14M2 13h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
@@ -80,7 +80,7 @@ function mountChrome() {
       </div>
       ${NAV.map((item) => `<a class="menu__link" href="${item.href}"><span>${item.label}</span><span>${item.en}</span></a>`).join("")}
       <div class="menu__foot">
-        <a class="btn btn--primary" href="/contact.html">رزرو عکاسی</a>
+        <a class="btn btn--primary" href="/contact">رزرو عکاسی</a>
         <span>${CONTACT.city} · ${CONTACT.email}</span>
       </div>
     </div>
@@ -92,7 +92,7 @@ function mountChrome() {
     <div class="container">
       <div class="footer__grid">
         <div>
-          <a class="brand" href="/index.html">
+          <a class="brand" href="/">
             <span class="brand__mark" aria-hidden="true">م</span>
             <span class="brand__text">
               <span class="brand__name">مصطفی</span>
@@ -267,23 +267,30 @@ function mountCoverflow() {
     return;
   }
 
-  const GAP = 46;
   const count = faces.length;
   let active = Math.min(2, count - 1);
-  let step = total => total;
 
   function layout() {
-    // measure one face width so the fan spacing scales with the viewport
+    const narrow = window.innerWidth < 640;
     const faceWidth = faces[0].getBoundingClientRect().width || 240;
-    step = faceWidth * 0.62 + GAP * 0.28;
+    const spacing = faceWidth * (narrow ? 0.4 : 0.54);
+    const depth = faceWidth * 0.34;
+    const swing = narrow ? 26 : 34;
+    const visible = narrow ? 2 : 3;
+
     faces.forEach((face) => {
       const offset = Number(face.dataset.index) - active;
-      const clamped = Math.max(-3, Math.min(3, offset));
-      face.style.setProperty("--face-rot", `${clamped * -GAP}deg`);
-      face.style.setProperty("--face-z", `${Math.abs(clamped) * -step}px`);
+      const clamped = Math.max(-visible, Math.min(visible, offset));
+      const far = Math.abs(offset) > visible;
+      face.style.setProperty("--face-rot", `${clamped * -swing}deg`);
+      face.style.setProperty("--face-z", `${Math.abs(clamped) * -depth}px`);
+      // RTL: cards fan to both sides, the farther ones sit further back
+      face.style.setProperty("--face-x", `${clamped * spacing}px`);
       face.style.zIndex = String(20 - Math.abs(clamped));
       face.classList.toggle("is-front", offset === 0);
+      face.classList.toggle("is-hidden", far);
       face.setAttribute("aria-current", offset === 0 ? "true" : "false");
+      face.setAttribute("aria-hidden", far ? "true" : "false");
       face.tabIndex = offset === 0 ? 0 : -1;
     });
     dots.forEach((dot, index) => {

@@ -357,9 +357,12 @@
   border: 1px solid var(--border-strong);
   background: var(--surface-2);
   box-shadow: var(--shadow-3);
-  transform: rotateY(var(--face-rot)) translateZ(var(--face-z));
-  transition: filter var(--dur-3) var(--ease), border-color var(--dur-3) var(--ease),
-    opacity var(--dur-3) var(--ease);
+  /* right-to-left: rotate the card first, push it back, then fan it sideways —
+     so neighbours sit beside the front frame instead of stacking on top of it */
+  transform: translateX(var(--face-x, 0px)) translateZ(var(--face-z, 0px))
+    rotateY(var(--face-rot, 0deg));
+  transition: transform 850ms var(--ease), filter var(--dur-3) var(--ease),
+    border-color var(--dur-3) var(--ease), opacity var(--dur-3) var(--ease);
   cursor: pointer;
   filter: brightness(0.55) saturate(0.6);
   opacity: 0.72;
@@ -370,6 +373,11 @@
   height: 100%;
   object-fit: cover;
   filter: grayscale(1);
+}
+
+.cf-face.is-hidden {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .cf-face.is-front {

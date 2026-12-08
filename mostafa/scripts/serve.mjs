@@ -24,7 +24,21 @@ const port = Number(process.argv[2] || process.env.PORT || 4173);
 createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host || "localhost"}`);
   let pathname = decodeURIComponent(url.pathname);
+  // resolve clean URLs the same way Vercel's `cleanUrls: true` does, so local previews
+  // never 404 (or rewrite) a link that works in production
   if (pathname.endsWith("/")) pathname += "index.html";
+  if (!path.extname(pathname)) {
+    try {
+      await stat(path.join(ROOT, pathname));
+    } catch {
+      try {
+        await stat(path.join(ROOT, `${pathname}.html`));
+        pathname += ".html";
+      } catch {
+        /* keep it: the block below serves 404.html */
+      }
+    }
+  }
   let file = path.join(ROOT, pathname);
   if (!file.startsWith(ROOT)) {
     res.writeHead(403).end("forbidden");

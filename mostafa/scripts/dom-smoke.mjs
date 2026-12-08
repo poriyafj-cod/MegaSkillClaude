@@ -61,6 +61,9 @@ const front = faces.filter(face => face.classList.contains("is-front"));
 check(faces.length === 6, "coverflow has 6 faces");
 check(front.length === 1, "exactly one coverflow face is active");
 check(faces.every(face => face.style.getPropertyValue("--face-rot") !== ""), "3D face transforms applied");
+const offsetFace = faces.find(face => face.style.getPropertyValue("--face-x") !== "");
+check(!!offsetFace && offsetFace.style.getPropertyValue("--face-x") !== "0px", "neighbouring frames are fanned sideways (--face-x)");
+check(faces.filter(face => face.classList.contains("is-hidden")).length === 0, "no face hidden while all are within view");
 check(doc.querySelectorAll(".cf-dot.is-active").length === 1, "one active dot");
 
 const next = doc.querySelector("[data-cf-next]");
