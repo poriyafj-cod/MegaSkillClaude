@@ -86,8 +86,8 @@ window.TOPA_CATALOG = {
    "name": "ست آماده",
    "nameEn": "SETS",
    "blurb": "سه قطعهٔ هماهنگ، یک تصمیم",
-   "image": "assets/img/editorial/topa-editorial-flatlay",
-   "alt": "ست سه‌تایی تاپ‌های پاستلی تا شده"
+   "image": "assets/img/products/pastel-trio-set",
+   "alt": "ست سه‌تایی پاستلی در جعبهٔ هدیه"
   }
  ],
  "products": [
@@ -197,7 +197,8 @@ window.TOPA_CATALOG = {
    ],
    "images": [
     "assets/img/products/daisy-baby-tee",
-    "assets/img/products/daisy-baby-tee-detail"
+    "assets/img/products/daisy-baby-tee-detail",
+    "assets/img/products/daisy-baby-tee-look"
    ],
    "alt": "تی‌شرت کراپ سفید با گلدوزی گل دیزی کوچک",
    "short": "بیبی‌تی با آستین کوتاه و یک دیزی گلدوزی‌شدهٔ کوچک روی سینه.",
@@ -305,7 +306,8 @@ window.TOPA_CATALOG = {
    ],
    "images": [
     "assets/img/products/bow-zip-hoodie",
-    "assets/img/products/bow-zip-hoodie-detail"
+    "assets/img/products/bow-zip-hoodie-detail",
+    "assets/img/products/bow-zip-hoodie-back"
    ],
    "alt": "هودی زیپ‌دار کراپ لیلاس با پاپیون گلدوزی‌شده",
    "short": "کراپ زیپ‌دار با پاپیون گلدوزی‌شده روی سینه و کش کمری نرم.",
@@ -363,7 +365,8 @@ window.TOPA_CATALOG = {
    ],
    "images": [
     "assets/img/products/satin-corset-top",
-    "assets/img/products/satin-corset-top-detail"
+    "assets/img/products/satin-corset-top-detail",
+    "assets/img/products/satin-corset-top-side"
    ],
    "alt": "تاپ کرست ساتن کرم بدون بند با درزهای شاهانه",
    "short": "کرست بی‌بند با درزهای شاهانه و زیپ مخفی پشت؛ ساتن با کمی کشسانی.",
@@ -466,10 +469,11 @@ window.TOPA_CATALOG = {
     }
    ],
    "images": [
-    "assets/img/editorial/topa-editorial-flatlay",
-    "assets/img/products/camille-rib-tank-texture"
+    "assets/img/products/pastel-trio-set",
+    "assets/img/products/pastel-trio-set-detail",
+    "assets/img/editorial/topa-editorial-flatlay"
    ],
-   "alt": "سه تاپ پاستلی تا شده روی پارچهٔ کرم با گردنبند طلا",
+   "alt": "ست سه‌تایی توپا در جعبهٔ هدیه با سه تاپ پاستلی تا شده و کارت دست‌نویس",
    "short": "سه تاپ هماهنگ در یک بسته: یک بافت صورتی، یک نخ کره‌ای و یک بافت لیلاس — با ۱۳٪ کمتر از قیمت تک‌تک.",
    "fabric": "ترکیب پنبه و ویسکوز، هم‌سایز با تاپ‌های همین کالکشن",
    "fit": "هر سه قطعه در یک سایز انتخاب می‌شوند",

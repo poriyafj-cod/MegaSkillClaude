@@ -132,7 +132,7 @@ const pages = {
           (l, i) => `<figure class="look${l.tall ? " look--tall" : ""} reveal" style="--delay:${(i % 4) * 60}ms">
         <img src="${l.image}-600.webp" srcset="${l.image}-600.webp 600w, ${l.image}.webp 900w" sizes="(min-width: 900px) 24vw, 46vw" alt="${esc(
             l.caption
-          )}" width="900" height="1125" loading="lazy" decoding="async">
+          )}" width="900" height="1125" loading="${i < 2 ? "eager" : "lazy"}" decoding="async">
         <figcaption>${esc(l.caption)}</figcaption>
       </figure>`
         )

@@ -35,7 +35,7 @@
     { "id": "knit", "name": "کاردیگان و بافت", "nameEn": "KNITS", "blurb": "دکمهٔ مروارید، نخ نرم", "image": "assets/img/products/pearl-crop-cardigan", "alt": "کاردیگان کراپ بافت کره‌ای با دکمهٔ مروارید" },
     { "id": "hoodie", "name": "هودی کراپ", "nameEn": "HOODIES", "blurb": "زیپ‌دار، برش کوتاه", "image": "assets/img/products/bow-zip-hoodie", "alt": "هودی زیپ‌دار کراپ لیلاس با پاپیون گلدوزی" },
     { "id": "dressy", "name": "مجلسی", "nameEn": "OCCASION", "blurb": "ساتن و کرست برای شب", "image": "assets/img/products/satin-corset-top", "alt": "تاپ کرست ساتن کرم" },
-    { "id": "set", "name": "ست آماده", "nameEn": "SETS", "blurb": "سه قطعهٔ هماهنگ، یک تصمیم", "image": "assets/img/editorial/topa-editorial-flatlay", "alt": "ست سه‌تایی تاپ‌های پاستلی تا شده" }
+    { "id": "set", "name": "ست آماده", "nameEn": "SETS", "blurb": "سه قطعهٔ هماهنگ، یک تصمیم", "image": "assets/img/products/pastel-trio-set", "alt": "ست سه‌تایی پاستلی در جعبهٔ هدیه" }
   ],
   "products": [
     {
@@ -72,7 +72,7 @@
       "badge": { "type": "new", "label": "جدید" },
       "colors": [{ "name": "سفید شیری", "hex": "#FBF6EE" }, { "name": "لیلاس", "hex": "#C8B4E6" }],
       "sizes": [{ "label": "XS", "stock": 3 }, { "label": "S", "stock": 7 }, { "label": "M", "stock": 5 }, { "label": "L", "stock": 3 }],
-      "images": ["assets/img/products/daisy-baby-tee", "assets/img/products/daisy-baby-tee-detail"],
+      "images": ["assets/img/products/daisy-baby-tee", "assets/img/products/daisy-baby-tee-detail", "assets/img/products/daisy-baby-tee-look"],
       "alt": "تی‌شرت کراپ سفید با گلدوزی گل دیزی کوچک",
       "short": "بیبی‌تی با آستین کوتاه و یک دیزی گلدوزی‌شدهٔ کوچک روی سینه.",
       "fabric": "۱۰۰٪ پنبهٔ ریب، نخ‌ریسی نرم",
@@ -116,7 +116,7 @@
       "badge": { "type": "low", "label": "موجودی کم" },
       "colors": [{ "name": "لیلاس", "hex": "#C9B6E0" }, { "name": "صورتی پودری", "hex": "#E8B5B0" }],
       "sizes": [{ "label": "S", "stock": 2 }, { "label": "M", "stock": 3 }, { "label": "L", "stock": 0 }],
-      "images": ["assets/img/products/bow-zip-hoodie", "assets/img/products/bow-zip-hoodie-detail"],
+      "images": ["assets/img/products/bow-zip-hoodie", "assets/img/products/bow-zip-hoodie-detail", "assets/img/products/bow-zip-hoodie-back"],
       "alt": "هودی زیپ‌دار کراپ لیلاس با پاپیون گلدوزی‌شده",
       "short": "کراپ زیپ‌دار با پاپیون گلدوزی‌شده روی سینه و کش کمری نرم.",
       "fabric": "۸۰٪ پنبه، ۲۰٪ پلی‌استر — فلسی برس‌شده",
@@ -138,7 +138,7 @@
       "badge": { "type": "new", "label": "مجلسی" },
       "colors": [{ "name": "کرم صدفی", "hex": "#EEE2D4" }, { "name": "زغالی", "hex": "#2C2630" }],
       "sizes": [{ "label": "XS", "stock": 2 }, { "label": "S", "stock": 4 }, { "label": "M", "stock": 3 }, { "label": "L", "stock": 2 }],
-      "images": ["assets/img/products/satin-corset-top", "assets/img/products/satin-corset-top-detail"],
+      "images": ["assets/img/products/satin-corset-top", "assets/img/products/satin-corset-top-detail", "assets/img/products/satin-corset-top-side"],
       "alt": "تاپ کرست ساتن کرم بدون بند با درزهای شاهانه",
       "short": "کرست بی‌بند با درزهای شاهانه و زیپ مخفی پشت؛ ساتن با کمی کشسانی.",
       "fabric": "۹۲٪ پلی‌استر، ۸٪ الاستان — ساتن مات",
@@ -182,8 +182,8 @@
       "badge": { "type": "set", "label": "ست" },
       "colors": [{ "name": "پاستل سه‌رنگ", "hex": "#EFC3C0" }],
       "sizes": [{ "label": "S", "stock": 3 }, { "label": "M", "stock": 3 }, { "label": "L", "stock": 2 }],
-      "images": ["assets/img/editorial/topa-editorial-flatlay", "assets/img/products/camille-rib-tank-texture"],
-      "alt": "سه تاپ پاستلی تا شده روی پارچهٔ کرم با گردنبند طلا",
+      "images": ["assets/img/products/pastel-trio-set", "assets/img/products/pastel-trio-set-detail", "assets/img/editorial/topa-editorial-flatlay"],
+      "alt": "ست سه‌تایی توپا در جعبهٔ هدیه با سه تاپ پاستلی تا شده و کارت دست‌نویس",
       "short": "سه تاپ هماهنگ در یک بسته: یک بافت صورتی، یک نخ کره‌ای و یک بافت لیلاس — با ۱۳٪ کمتر از قیمت تک‌تک.",
       "fabric": "ترکیب پنبه و ویسکوز، هم‌سایز با تاپ‌های همین کالکشن",
       "fit": "هر سه قطعه در یک سایز انتخاب می‌شوند",
@@ -195,10 +195,12 @@
   ],
   "lookbook": [
     { "image": "assets/img/editorial/topa-editorial-window", "caption": "صبحِ خانه، هودی و دامن ساتن", "tall": true },
+    { "image": "assets/img/editorial/topa-editorial-street", "caption": "خیابان، کاردیگان کره‌ای و جین", "tall": true },
     { "image": "assets/img/products/camille-rib-tank", "caption": "تانک بافت + جین روشن", "tall": false },
-    { "image": "assets/img/editorial/topa-editorial-flatlay", "caption": "ست پاستل روی میز", "tall": false },
+    { "image": "assets/img/products/pastel-trio-set", "caption": "ست پاستل در جعبه", "tall": false },
     { "image": "assets/img/products/satin-corset-top", "caption": "کرست ساتن، شب", "tall": true },
-    { "image": "assets/img/editorial/topa-editorial-pearl", "caption": "مروارید روی نخ کره‌ای", "tall": true },
+    { "image": "assets/img/products/daisy-baby-tee-look", "caption": "بیبی‌تی دیزی و دامن ساتن", "tall": true },
+    { "image": "assets/img/editorial/topa-editorial-pearl", "caption": "مروارید روی نخ کره‌ای", "tall": false },
     { "image": "assets/img/editorial/topa-editorial-lace", "caption": "توری و ساتن، نزدیک", "tall": false }
   ],
   "reviews": [

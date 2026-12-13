@@ -158,9 +158,9 @@
         <div class="container">
           <div class="section-head section-head__row">
             <div>
-              <span class="eyebrow">لوک‌بوک</span>
+              <span class="eyebrow">لوک‌بوک · ۸ قاب</span>
               <h2 id="lookTitle" class="mt-1">چطور بپوشمش؟</h2>
-              <p>شش قاب از همین کالکشن — از خانه تا شب؛ همه با محصول‌های واقعی فروشگاه.</p>
+              <p>هشت قاب از همین کالکشن — از خیابان تا شب؛ همه با محصول‌هایی که در فروشگاه موجودند.</p>
             </div>
           </div>
           <div class="lookbook">{{LOOKBOOK}}</div>
