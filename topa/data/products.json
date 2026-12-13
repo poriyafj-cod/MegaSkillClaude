@@ -1,0 +1,160 @@
+{
+ "schema": "topa/catalog-v1",
+ "updated": "2026-12-13",
+ "products": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "تاپ بندی کامی",
+   "alternateName": "CAMILLE RIB TANK",
+   "sku": "p1",
+   "image": [
+    "https://topa-shop.vercel.app/assets/img/products/camille-rib-tank.jpg"
+   ],
+   "description": "بافت ریب کشسان، بند نازک و قد کراپ؛ همان قطعه‌ای که هر روز دستت به سمتش می‌رود.",
+   "brand": {
+    "@type": "Brand",
+    "name": "TOPA"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 590000,
+    "priceCurrency": "IRR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://topa-shop.vercel.app/product?p=camille-rib-tank"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "تی‌شرت کراپ دیزی",
+   "alternateName": "DAISY BABY TEE",
+   "sku": "p2",
+   "image": [
+    "https://topa-shop.vercel.app/assets/img/products/daisy-baby-tee.jpg"
+   ],
+   "description": "بیبی‌تی با آستین کوتاه و یک دیزی گلدوزی‌شدهٔ کوچک روی سینه.",
+   "brand": {
+    "@type": "Brand",
+    "name": "TOPA"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 690000,
+    "priceCurrency": "IRR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://topa-shop.vercel.app/product?p=daisy-baby-tee"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "کاردیگان کراپ مروارید",
+   "alternateName": "PEARL CROP CARDIGAN",
+   "sku": "p3",
+   "image": [
+    "https://topa-shop.vercel.app/assets/img/products/pearl-crop-cardigan.jpg"
+   ],
+   "description": "نخ نرم با دکمه‌های مرواریدی؛ روی کمل بسته یا باز، هر دو قشنگ است.",
+   "brand": {
+    "@type": "Brand",
+    "name": "TOPA"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 990000,
+    "priceCurrency": "IRR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://topa-shop.vercel.app/product?p=pearl-crop-cardigan"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "هودی زیپ‌دار پاپیون",
+   "alternateName": "BOW ZIP HOODIE",
+   "sku": "p4",
+   "image": [
+    "https://topa-shop.vercel.app/assets/img/products/bow-zip-hoodie.jpg"
+   ],
+   "description": "کراپ زیپ‌دار با پاپیون گلدوزی‌شده روی سینه و کش کمری نرم.",
+   "brand": {
+    "@type": "Brand",
+    "name": "TOPA"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 1180000,
+    "priceCurrency": "IRR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://topa-shop.vercel.app/product?p=bow-zip-hoodie"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "تاپ کرست ساتن",
+   "alternateName": "SATIN CORSET TOP",
+   "sku": "p5",
+   "image": [
+    "https://topa-shop.vercel.app/assets/img/products/satin-corset-top.jpg"
+   ],
+   "description": "کرست بی‌بند با درزهای شاهانه و زیپ مخفی پشت؛ ساتن با کمی کشسانی.",
+   "brand": {
+    "@type": "Brand",
+    "name": "TOPA"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 1450000,
+    "priceCurrency": "IRR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://topa-shop.vercel.app/product?p=satin-corset-top"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "کمل ساتن توری",
+   "alternateName": "LACE TRIM CAMI",
+   "sku": "p6",
+   "image": [
+    "https://topa-shop.vercel.app/assets/img/products/lace-trim-cami.jpg"
+   ],
+   "description": "ساتن سبک با توری گل‌دار روی یقه؛ زیر کاردیگان یا تنها.",
+   "brand": {
+    "@type": "Brand",
+    "name": "TOPA"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 890000,
+    "priceCurrency": "IRR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://topa-shop.vercel.app/product?p=lace-trim-cami"
+   }
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Product",
+   "name": "ست سه‌تایی پاستل",
+   "alternateName": "PASTEL TRIO SET",
+   "sku": "p7",
+   "image": [
+    "https://topa-shop.vercel.app/assets/img/editorial/topa-editorial-flatlay.jpg"
+   ],
+   "description": "سه تاپ هماهنگ در یک بسته: یک بافت صورتی، یک نخ کره‌ای و یک بافت لیلاس — با ۱۳٪ کمتر از قیمت تک‌تک.",
+   "brand": {
+    "@type": "Brand",
+    "name": "TOPA"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": 1890000,
+    "priceCurrency": "IRR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://topa-shop.vercel.app/product?p=pastel-trio-set"
+   }
+  }
+ ]
+}

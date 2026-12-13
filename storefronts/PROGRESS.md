@@ -46,6 +46,11 @@ node scripts/doctor.mjs storefronts router repo
 - [ ] افزودن بررسی لینک داخلی و `sitemap/robots` به گیت ۵؛ سپس اجرای Chromium برای سبد/drawer.
 
 ## ۵) لاگ جریان (فقط اضافه می‌شود)
+- **۲۰۲۶-۱۲-۱۳** — اولین سایت واقعیِ داخل مخزن با این استاندارد: `topa/` (فروشگاه کراپ‌تاپ دخترانه).
+  `sites.json` با `checkout: "topa"` و `kind: "storefront"` ثبت شد؛ گیت ایستا `storefront-check --dir topa`
+  صفر خطا/هشدار داد. بیلد بدون وابستگی (`src/catalog.json` → HTML/data.js/sitemap/JSON-LD)، `verify.mjs`
+  سبز (۱۲ صفحه، ۱۰۶ تصویر، هیرو ۲۹KB) و `smoke.mjs` ۷۰/۷۰. رندر Chromium و Lighthouse در این محیط
+  اجرا نشد (دانلود مرورگر مسدود)؛ گیت‌های ۳ و ۴ برای همین سایت باز و در `topa/PROGRESS.md` مستندند.
 - **۲۰۲۶-۱۱-۰۶** — «Storefront Studio» ساخته شد: `MASTER.md` (هفت ستون، توکن برند، تایپوگرافی فارسی،
   ۱۷ کامپوننت اجباری، بودجهٔ کارایی، ضدِّ اسلپ، DoD)، چهار قرارداد صفحه (`home`، `shop`، `product`،
   `content-and-contact`)، `motion-3d.md` (چهار لایهٔ ۳D + reveal + reduced-motion + اندازه‌گیری)،

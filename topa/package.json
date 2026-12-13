@@ -1,0 +1,20 @@
+{
+  "name": "topa-crop-tops",
+  "private": true,
+  "version": "1.0.0",
+  "description": "توپا (TOPA) — فروشگاه کراپ‌تاپ دخترانه؛ سایت استاتیک RTL با بیلد سریع بدون وابستگی",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "check": "node src/build.mjs --check && node scripts/verify.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "verify": "node scripts/verify.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "keywords": ["storefront", "rtl", "persian", "static-site", "crop-top"],
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "jsdom": "^30.1.3"
+  }
+}

@@ -1,0 +1,85 @@
+/* ==========================================================================
+   TOPA · توپا — design tokens
+   Brand: blush + lavender + pearl ink. Pink is the surface, never the whole page.
+   Contract: storefronts/design-system/MASTER.md (3 brand colours + status tones).
+   Nothing below may be hard-coded inside components.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/assets/fonts/Vazirmatn-variable.woff2") format("woff2-variations");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/assets/fonts/instrument-serif-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* ---- brand: three colours + one pearl ink ---- */
+  --bg: #fdf8f6;
+  --blush-50: #fdf3f1;
+  --blush-100: #f9e5e2;
+  --blush-200: #f2cfcb;
+  --blush-300: #e7b2ae;
+  --blush-400: #d99390;
+  --surface: #fffdfc;
+  --surface-2: #f8ece9;
+  --surface-3: #f2ddd8;
+  --fg: #2c2630;
+  --fg-muted: #6e5f66;
+  --fg-subtle: #9a8b8f;
+  --accent: #d4636a;
+  --accent-strong: #bb4b55;
+  --on-accent-strong: var(--on-accent);
+  --accent-soft: #fbe3e2;
+  --on-accent: #fffaf8;
+  --lavender: #b79bd8;
+  --lavender-soft: #efe7f7;
+  --gold: #c89a5b;
+  --gold-soft: #f6ead8;
+  --border: #efdbd6;
+  --border-strong: #e3c4bd;
+  --ring: #b6565e;
+  --good: #2c7a5b;
+  --warn: #a15a05;
+  --bad: #b42318;
+  --overlay: rgba(44, 38, 48, 0.44);
+
+  /* ---- space & shape ---- */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --space: 16px;
+  --space-2: 24px;
+  --space-3: 32px;
+  --space-4: 48px;
+  --section: clamp(56px, 7.5vw, 112px);
+  --maxw: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --header-h: 68px;
+
+  /* ---- type ---- */
+  --font: "Vazirmatn", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Vazirmatn", system-ui, sans-serif;
+  --font-latin: "Instrument Serif", "Times New Roman", serif;
+
+  /* ---- depth & motion ---- */
+  --shadow-sm: 0 1px 2px rgba(70, 40, 40, 0.05), 0 4px 14px rgba(150, 95, 95, 0.06);
+  --shadow: 0 2px 6px rgba(70, 40, 40, 0.05), 0 18px 40px rgba(150, 95, 95, 0.12);
+  --shadow-lg: 0 24px 60px rgba(120, 70, 75, 0.18);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t: 260ms;
+  --t-slow: 480ms;
+
+  color-scheme: light;
+}

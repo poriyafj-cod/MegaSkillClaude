@@ -1,6 +1,6 @@
 {
  "schema": "mega-storefronts/v1",
- "updated": "2026-11-06",
+ "updated": "2026-12-13",
  "note": "Sites built with the storefront design system. 'checkout' is a path in this repository; empty means the site lives in its own Vercel project and is not cloned here yet. Content facts below were read from the live pages on 2026-11-06; they are a design reference, not a claim about sales or traffic.",
  "defaults": {
   "direction": "rtl",
@@ -157,6 +157,55 @@
     "lighthouse": "unverified"
    },
    "kind": "app"
+  },
+  {
+   "id": "topa",
+   "brand": "TOPA",
+   "brand_fa": "توپا",
+   "category": "پوشاک دخترانه — کراپ‌تاپ (بافت، بیبی‌تی، کاردیگان، هودی، کرست، کمل، ست)",
+   "live": "",
+   "checkout": "topa",
+   "status": "in-repo",
+   "positioning": "«کراپ‌تاپ‌هایی که استایل تو را کامل می‌کنند» — پاستل، اندازه‌های واقعی روی هر محصول، موجودی شفاف هر سایز، ۷ روز تعویض.",
+   "palette": {
+    "bg": "#FDF8F6",
+    "fg": "#2C2630",
+    "accent": "#D4636A",
+    "accent_alt": "#B79BD8",
+    "note": "کرم/صورتی پودری با لهجهٔ لیلاس و مروارید"
+   },
+   "type": {
+    "display": "Vazirmatn",
+    "latin": "Instrument Serif Italic"
+   },
+   "signature_modules": [
+    "هیرو دوستونه با قاب قوس‌دار و تیلت ≤ ۸°",
+    "نوار اعتماد marquee",
+    "کمپین با شمارندهٔ واقعی و حالت «تمام شد»",
+    "لوک‌بوک ۶ قاب",
+    "انتخاب رنگ/سایز با موجودی هر سایز",
+    "تخفیف خودکار ست ۳ تایی و کد TOPA10 (بدون جمع‌شدن)",
+    "نوار خرید چسبان موبایل",
+    "سبد drawer با نوار ارسال رایگان"
+   ],
+   "currency": "IRT",
+   "shipping": "ارسال رایگان بالای ۱٬۲۰۰٬۰۰۰ تومان؛ تهران ۲۴–۴۸ ساعت، شهرستان ۳–۵ روز؛ هزینهٔ ارسال ۵۹٬۰۰۰ تومان",
+   "returns": "۷ روز تعویض/مرجوعی با برچسب و بدون شست‌وشو",
+   "demo": "پرداخت آنلاین وصل نیست؛ سفارش‌ها فقط در localStorage مرورگر ذخیره می‌شوند.",
+   "gates": {
+    "static": "node storefronts/scripts/storefront-check.mjs --dir topa",
+    "verify": "cd topa && npm run check",
+    "flow_tests": "cd topa && npm run smoke (۷۰/۷۰)",
+    "live_mobile": "unverified",
+    "lighthouse": "unverified"
+   },
+   "kind": "storefront",
+   "source_of_truth": "topa/src/catalog.json → topa/src/build.mjs",
+   "open_findings": [
+    "رندر Chromium و Lighthouse در این محیط اجرا نشد (دانلود مرورگر مسدود بود) — گیت ۳ و ۴ باز است",
+    "عکس‌ها رندر مدل تصویرساز هستند، نه عکاسی واقعی محصول؛ پیش از فروش واقعی باید جایگزین شوند",
+    "نظرها و پروفایل شبکه‌های اجتماعی نمونه‌اند و در صفحه همین‌طور علامت خورده‌اند"
+   ]
   }
  ]
 }
