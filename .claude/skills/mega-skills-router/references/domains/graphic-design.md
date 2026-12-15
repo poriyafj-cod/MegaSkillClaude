@@ -1,6 +1,6 @@
 # graphic-design
 
-Skills: 229
+Skills: 234
 
 - `academy-brochure-reporter` → `psk/data/skills/academy-brochure-reporter/SKILL.md`
 - `academy-grid-reporter` → `psk/data/skills/academy-grid-reporter/SKILL.md`
@@ -104,6 +104,7 @@ Skills: 229
 - `iftar-invitation-card` → `psk/data/skills/iftar-invitation-card/SKILL.md`
 - `interaction-design` → `library/github-skills/interaction-design/SKILL.md`
 - `interview-system-designer` → `library/github-skills/interview-system-designer/SKILL.md`
+- `ios-hig-design` → `library/github-skills/ios-hig-design/SKILL.md`
 - `islamic-geometry-kit` → `psk/data/skills/islamic-geometry-kit/SKILL.md`
 - `iso13485-audit-prep` → `library/github-skills/iso13485-audit-prep/SKILL.md`
 - `isometric-illustration-kit` → `psk/data/skills/isometric-illustration-kit/SKILL.md`
@@ -121,6 +122,7 @@ Skills: 229
 - `marketplace-rbac-audit` → `library/github-skills/marketplace-rbac-audit/SKILL.md`
 - `meetings` → `library/github-skills/meetings/SKILL.md`
 - `memory-forensics` → `library/github-skills/memory-forensics/SKILL.md`
+- `microinteractions` → `library/github-skills/microinteractions/SKILL.md`
 - `microservices-architect` → `library/github-skills/microservices-architect/SKILL.md`
 - `minimal-swiss-poster` → `psk/data/skills/minimal-swiss-poster/SKILL.md`
 - `mobile-design` → `library/github-skills/mobile-design/SKILL.md`
@@ -162,6 +164,7 @@ Skills: 229
 - `realestate-vectorize-planner` → `psk/data/skills/realestate-vectorize-planner/SKILL.md`
 - `recruitment-pipeline` → `library/github-skills/recruitment-pipeline/SKILL.md`
 - `redis-cli` → `library/github-skills/redis-cli/SKILL.md`
+- `refactoring-ui` → `library/github-skills/refactoring-ui/SKILL.md`
 - `restaurant-brochure-monitor` → `psk/data/skills/restaurant-brochure-monitor/SKILL.md`
 - `restaurant-grid-assistant` → `psk/data/skills/restaurant-grid-assistant/SKILL.md`
 - `restaurant-grid-workflow` → `psk/data/skills/restaurant-grid-workflow/SKILL.md`
@@ -196,6 +199,7 @@ Skills: 229
 - `thumbnail-ctr-designer` → `psk/data/skills/thumbnail-ctr-designer/SKILL.md`
 - `thumbnail-title-pairer` → `psk/data/skills/thumbnail-title-pairer/SKILL.md`
 - `token-budget-advisor` → `library/github-skills/token-budget-advisor/SKILL.md`
+- `top-design` → `library/github-skills/top-design/SKILL.md`
 - `tour-poster-templates` → `psk/data/skills/tour-poster-templates/SKILL.md`
 - `tour-tshirt-print-fa` → `psk/data/skills/tour-tshirt-print-fa/SKILL.md`
 - `tour-vectorize-assistant` → `psk/data/skills/tour-vectorize-assistant/SKILL.md`
@@ -218,6 +222,7 @@ Skills: 229
 - `visual-design-brief` → `library/skills/visual-design-brief/SKILL.md`
 - `visual-design-foundations` → `library/github-skills/visual-design-foundations/SKILL.md`
 - `vite-patterns` → `library/github-skills/vite-patterns/SKILL.md`
+- `web-typography` → `library/github-skills/web-typography/SKILL.md`
 - `wedding-grid-assistant` → `psk/data/skills/wedding-grid-assistant/SKILL.md`
 - `wedding-invitation-fa` → `psk/data/skills/wedding-invitation-fa/SKILL.md`
 - `wedding-logo-pack` → `psk/data/skills/wedding-logo-pack/SKILL.md`

@@ -1,6 +1,6 @@
 # web-development
 
-Skills: 1834
+Skills: 1853
 
 - `1688-product-detail` → `references/skills/1688-product-detail/INSTRUCTIONS.md` [incomplete: excluded from default routing]
 - `2slides-ppt-generator` → `references/skills/2slides-ppt-generator/INSTRUCTIONS.md`
@@ -118,6 +118,7 @@ Skills: 1834
 - `architecture-blueprint-generator` → `references/skills/architecture-blueprint-generator/INSTRUCTIONS.md`
 - `architecture-decision-records` → `references/skills/architecture-decision-records/INSTRUCTIONS.md`
 - `architecture-designer` → `references/skills/architecture-designer/INSTRUCTIONS.md`
+- `architecture-optimization` → `references/skills/architecture-optimization/INSTRUCTIONS.md`
 - `architecture-patterns` → `references/skills/architecture-patterns/INSTRUCTIONS.md`
 - `arize-ai-provider-integration` → `references/skills/arize-ai-provider-integration/INSTRUCTIONS.md`
 - `arize-annotation` → `references/skills/arize-annotation/INSTRUCTIONS.md`
@@ -391,6 +392,8 @@ Skills: 1834
 - `claude-monitor` → `references/skills/claude-monitor/INSTRUCTIONS.md`
 - `claude-settings-audit` → `references/skills/claude-settings-audit/INSTRUCTIONS.md`
 - `claymorphism` → `references/skills/claymorphism/INSTRUCTIONS.md`
+- `clean-architecture` → `references/skills/clean-architecture/INSTRUCTIONS.md`
+- `clean-code` → `references/skills/clean-code/INSTRUCTIONS.md`
 - `clean-code-guard` → `references/skills/clean-code-guard/INSTRUCTIONS.md`
 - `clickhouse-io` → `references/skills/clickhouse-io/INSTRUCTIONS.md`
 - `clinic-seo-assistant` → `references/skills/clinic-seo-assistant/INSTRUCTIONS.md`
@@ -477,7 +480,9 @@ Skills: 1834
 - `cpp-coding-standards` → `references/skills/cpp-coding-standards/INSTRUCTIONS.md`
 - `cpp-pro` → `references/skills/cpp-pro/INSTRUCTIONS.md`
 - `cpp-testing` → `references/skills/cpp-testing/INSTRUCTIONS.md`
+- `create-app` → `references/skills/create-app/INSTRUCTIONS.md`
 - `create-implementation-plan` → `references/skills/create-implementation-plan/INSTRUCTIONS.md`
+- `create-website` → `references/skills/create-website/INSTRUCTIONS.md`
 - `creating-oracle-to-postgres-master-migration-plan` → `references/skills/creating-oracle-to-postgres-master-migration-plan/INSTRUCTIONS.md`
 - `creating-oracle-to-postgres-migration-integration-tests` → `references/skills/creating-oracle-to-postgres-migration-integration-tests/INSTRUCTIONS.md`
 - `credit-cycle-analysis` → `references/skills/credit-cycle-analysis/INSTRUCTIONS.md`
@@ -518,6 +523,7 @@ Skills: 1834
 - `database-optimizer` → `references/skills/database-optimizer/INSTRUCTIONS.md`
 - `database-schema-designer` → `references/skills/database-schema-designer/INSTRUCTIONS.md`
 - `datamol` → `references/skills/datamol/INSTRUCTIONS.md`
+- `ddia-systems` → `references/skills/ddia-systems/INSTRUCTIONS.md`
 - `debugging-and-error-recovery` → `references/skills/debugging-and-error-recovery/INSTRUCTIONS.md`
 - `debugging-code` → `references/skills/debugging-code/INSTRUCTIONS.md`
 - `debugging-strategies` → `references/skills/debugging-strategies/INSTRUCTIONS.md`
@@ -538,6 +544,7 @@ Skills: 1834
 - `deployment-pipeline-design` → `references/skills/deployment-pipeline-design/INSTRUCTIONS.md`
 - `deployment-procedures` → `references/skills/deployment-procedures/INSTRUCTIONS.md`
 - `deprecation-and-migration` → `references/skills/deprecation-and-migration/INSTRUCTIONS.md`
+- `design-code-architecture` → `references/skills/design-code-architecture/INSTRUCTIONS.md`
 - `design-it` → `references/skills/design-it/INSTRUCTIONS.md`
 - `design-system` → `references/skills/design-system/INSTRUCTIONS.md`
 - `design-taste-frontend` → `references/skills/design-taste-frontend/INSTRUCTIONS.md`
@@ -577,6 +584,7 @@ Skills: 1834
 - `docs-sync-audit` → `references/skills/docs-sync-audit/INSTRUCTIONS.md`
 - `documentation-and-adrs` → `references/skills/documentation-and-adrs/INSTRUCTIONS.md`
 - `documentation-lookup` → `references/skills/documentation-lookup/INSTRUCTIONS.md`
+- `domain-driven-design` → `references/skills/domain-driven-design/INSTRUCTIONS.md`
 - `dossier` → `references/skills/dossier/INSTRUCTIONS.md`
 - `dotnet-architect` → `references/skills/dotnet-architect/INSTRUCTIONS.md`
 - `dotnet-backend` → `references/skills/dotnet-backend/INSTRUCTIONS.md`
@@ -791,6 +799,7 @@ Skills: 1834
 - `guidance` → `references/skills/guidance/INSTRUCTIONS.md`
 - `gym-pwa-optimizer` → `references/skills/gym-pwa-optimizer/INSTRUCTIONS.md`
 - `gym-seo-assistant` → `references/skills/gym-seo-assistant/INSTRUCTIONS.md`
+- `harness-audit` → `references/skills/harness-audit/INSTRUCTIONS.md`
 - `harness-engineering` → `references/skills/harness-engineering/INSTRUCTIONS.md`
 - `hasdata-cli` → `references/skills/hasdata-cli/INSTRUCTIONS.md`
 - `headless-cms-comparator` → `references/skills/headless-cms-comparator/INSTRUCTIONS.md`
@@ -804,6 +813,7 @@ Skills: 1834
 - `hf-mcp` → `references/skills/hf-mcp/INSTRUCTIONS.md`
 - `high-contrast` → `references/skills/high-contrast/INSTRUCTIONS.md`
 - `high-end-visual-design` → `references/skills/high-end-visual-design/INSTRUCTIONS.md`
+- `high-perf-browser` → `references/skills/high-perf-browser/INSTRUCTIONS.md`
 - `hipaa-compliance` → `references/skills/hipaa-compliance/INSTRUCTIONS.md`
 - `hivemind` → `references/skills/hivemind/INSTRUCTIONS.md`
 - `holographic-ui` → `references/skills/holographic-ui/INSTRUCTIONS.md`
@@ -880,6 +890,7 @@ Skills: 1834
 - `implement` → `references/skills/implement/INSTRUCTIONS.md`
 - `implement-spec` → `references/skills/implement-spec/INSTRUCTIONS.md`
 - `import-infrastructure-as-code` → `references/skills/import-infrastructure-as-code/INSTRUCTIONS.md`
+- `improve-code-quality` → `references/skills/improve-code-quality/INSTRUCTIONS.md`
 - `improve-codebase-architecture` → `references/skills/improve-codebase-architecture/INSTRUCTIONS.md`
 - `incident-responder` → `references/skills/incident-responder/INSTRUCTIONS.md`
 - `incident-runbook-templates` → `references/skills/incident-runbook-templates/INSTRUCTIONS.md`
@@ -1276,6 +1287,7 @@ Skills: 1834
 - `pptx-posters` → `references/skills/pptx-posters/INSTRUCTIONS.md`
 - `pr` → `references/skills/pr/INSTRUCTIONS.md`
 - `pr-review-expert` → `references/skills/pr-review-expert/INSTRUCTIONS.md`
+- `pragmatic-programmer` → `references/skills/pragmatic-programmer/INSTRUCTIONS.md`
 - `pre-mortem` → `references/skills/pre-mortem/INSTRUCTIONS.md`
 - `pre-release-review` → `references/skills/pre-release-review/INSTRUCTIONS.md`
 - `pre-ship-gate` → `references/skills/pre-ship-gate/INSTRUCTIONS.md`
@@ -1379,9 +1391,12 @@ Skills: 1834
 - `reddit-competitor-analysis-api-skill` → `references/skills/reddit-competitor-analysis-api-skill/INSTRUCTIONS.md`
 - `redesign-existing-projects` → `references/skills/redesign-existing-projects/INSTRUCTIONS.md`
 - `refactor` → `references/skills/refactor/INSTRUCTIONS.md`
+- `refactoring-patterns` → `references/skills/refactoring-patterns/INSTRUCTIONS.md`
 - `reference-builder` → `references/skills/reference-builder/INSTRUCTIONS.md`
+- `release-it` → `references/skills/release-it/INSTRUCTIONS.md`
 - `release-skills` → `references/skills/release-skills/INSTRUCTIONS.md`
 - `remotion-video-creation` → `references/skills/remotion-video-creation/INSTRUCTIONS.md`
+- `remove-technical-debt` → `references/skills/remove-technical-debt/INSTRUCTIONS.md`
 - `render-automation` → `references/skills/render-automation/INSTRUCTIONS.md`
 - `render-html` → `references/skills/render-html/INSTRUCTIONS.md` [incomplete: excluded from default routing]
 - `repo-maintainer` → `references/skills/repo-maintainer/INSTRUCTIONS.md`
@@ -1554,6 +1569,7 @@ Skills: 1834
 - `soc2-compliance` → `references/skills/soc2-compliance/INSTRUCTIONS.md`
 - `social-media-finder-skill` → `references/skills/social-media-finder-skill/INSTRUCTIONS.md`
 - `soft-pastel` → `references/skills/soft-pastel/INSTRUCTIONS.md`
+- `software-design-philosophy` → `references/skills/software-design-philosophy/INSTRUCTIONS.md`
 - `soroban-contract-audit` → `references/skills/soroban-contract-audit/INSTRUCTIONS.md`
 - `source-driven-development` → `references/skills/source-driven-development/INSTRUCTIONS.md`
 - `spark-engineer` → `references/skills/spark-engineer/INSTRUCTIONS.md`
@@ -1616,6 +1632,7 @@ Skills: 1834
 - `sympy` → `references/skills/sympy/INSTRUCTIONS.md`
 - `synthwave` → `references/skills/synthwave/INSTRUCTIONS.md` [incomplete: excluded from default routing]
 - `system-commandline-cli` → `references/skills/system-commandline-cli/INSTRUCTIONS.md`
+- `system-design` → `references/skills/system-design/INSTRUCTIONS.md`
 - `systematic-debugging` → `references/skills/systematic-debugging/INSTRUCTIONS.md`
 - `systems-programming-rust-project` → `references/skills/systems-programming-rust-project/INSTRUCTIONS.md`
 - `tailwind-design-system` → `references/skills/tailwind-design-system/INSTRUCTIONS.md`
@@ -1635,6 +1652,7 @@ Skills: 1834
 - `team-composition-patterns` → `references/skills/team-composition-patterns/INSTRUCTIONS.md`
 - `tech-debt-tracker` → `references/skills/tech-debt-tracker/INSTRUCTIONS.md`
 - `tech-stack-evaluator` → `references/skills/tech-stack-evaluator/INSTRUCTIONS.md`
+- `technical-documentation` → `references/skills/technical-documentation/INSTRUCTIONS.md`
 - `technology-stack-blueprint-generator` → `references/skills/technology-stack-blueprint-generator/INSTRUCTIONS.md`
 - `tellurium` → `references/skills/tellurium/INSTRUCTIONS.md`
 - `temporal-golang-pro` → `references/skills/temporal-golang-pro/INSTRUCTIONS.md`
@@ -1797,6 +1815,7 @@ Skills: 1834
 - `wordpress-pro` → `references/skills/wordpress-pro/INSTRUCTIONS.md`
 - `wordpress-setup-fa` → `references/skills/wordpress-setup-fa/INSTRUCTIONS.md`
 - `workflow-builder` → `references/skills/workflow-builder/INSTRUCTIONS.md`
+- `working-with-legacy-code` → `references/skills/working-with-legacy-code/INSTRUCTIONS.md`
 - `workiq-copilot` → `references/skills/workiq-copilot/INSTRUCTIONS.md`
 - `workspace-surface-audit` → `references/skills/workspace-surface-audit/INSTRUCTIONS.md`
 - `wp-guard` → `references/skills/wp-guard/INSTRUCTIONS.md`

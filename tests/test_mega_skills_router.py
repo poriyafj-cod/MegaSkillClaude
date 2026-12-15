@@ -82,6 +82,74 @@ class RouterRankingTest(unittest.TestCase):
         self.assertEqual((ROOT / "library/github-skills/_licenses" / license_name).read_bytes(),
                          (COPIES["plugin"] / "references/licenses" / license_name).read_bytes())
 
+    def test_wondelai_pack_survives_canonical_portable_synchronization(self):
+        github = json.loads((ROOT / "library/github-skills/INDEX.json").read_text())
+        pack = {s["name"] for s in github if s["repo"] == "wondelai/skills"}
+        self.assertEqual(len(pack), 66)
+        self.assertTrue({"jobs-to-be-done", "refactoring-ui", "design-sprint", "clean-code"} <= pack)
+        self.assertTrue(all(not s["incomplete"] for s in github if s["repo"] == "wondelai/skills"))
+        for directory in COPIES.values():
+            index = json.loads((directory / "references/triggers.json").read_text())
+            self.assertTrue(pack <= {s["name"] for s in index["skills"]})
+        for name in pack:
+            canonical = ROOT / "library/github-skills" / name / "SKILL.md"
+            portable = COPIES["plugin"] / "references/skills" / name / "INSTRUCTIONS.md"
+            self.assertEqual(canonical.read_bytes(), portable.read_bytes())
+            self.assertTrue((canonical.parent / "SOURCE.md").is_file(), name)
+            for companion in canonical.parent.rglob("*.md"):
+                if companion.name == "SKILL.md":
+                    continue
+                target = portable.parent / companion.relative_to(canonical.parent)
+                self.assertEqual(target.read_bytes(), companion.read_bytes(), str(target))
+        license_name = "wondelai__skills__LICENSE"
+        self.assertEqual((ROOT / "library/github-skills/_licenses" / license_name).read_bytes(),
+                         (COPIES["plugin"] / "references/licenses" / license_name).read_bytes())
+
+    def test_wondelai_pack_is_installed_in_project_claude_skills(self):
+        github = json.loads((ROOT / "library/github-skills/INDEX.json").read_text())
+        pack = sorted(s["name"] for s in github if s["repo"] == "wondelai/skills")
+        installed = sorted(p.name for p in (ROOT / ".claude/skills").iterdir() if p.is_dir())
+        self.assertTrue(set(pack) <= set(installed))
+        self.assertEqual(len(pack), 66)
+        for name in pack:
+            canonical = ROOT / "library/github-skills" / name
+            installed_dir = ROOT / ".claude/skills" / name
+            for source in canonical.rglob("*"):
+                if not source.is_file():
+                    continue
+                target = installed_dir / source.relative_to(canonical)
+                self.assertEqual(target.read_bytes(), source.read_bytes(), str(target))
+
+    def test_wondelai_export_builds_a_standalone_repo_tree(self):
+        import subprocess
+        import sys
+        import tempfile
+
+        with tempfile.TemporaryDirectory(prefix="wondelai repo ") as directory:
+            out = Path(directory) / "repo"
+            result = subprocess.run(
+                [sys.executable, str(ROOT / "scripts/export_wondelai_repo.py"), "--out", str(out)],
+                cwd=ROOT, text=True, capture_output=True, timeout=120,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            skills = sorted(p.name for p in out.iterdir() if (p / "SKILL.md").is_file())
+            self.assertEqual(len(skills), 66)
+            self.assertTrue((out / "LICENSE").read_bytes()
+                            == (ROOT / "library/github-skills/_licenses/wondelai__skills__LICENSE").read_bytes())
+            self.assertTrue((out / "_licenses/wondelai__skills__LICENSE").is_file())
+            self.assertIn("66", (out / "README.md").read_text(encoding="utf-8"))
+            self.assertEqual(
+                (out / "jobs-to-be-done/SKILL.md").read_bytes(),
+                (ROOT / "library/github-skills/jobs-to-be-done/SKILL.md").read_bytes(),
+            )
+
+    def test_wondelai_pack_is_routable_by_its_own_name(self):
+        for copy in COPIES:
+            with self.subTest(copy=copy):
+                self.assertEqual(self.search(copy, "jobs to be done")[0], "jobs-to-be-done")
+                self.assertEqual(self.search(copy, "design sprint")[0], "design-sprint")
+                self.assertEqual(self.search(copy, "refactoring UI visual hierarchy")[0], "refactoring-ui")
+
     def test_indexed_paths_exist(self):
         project = _load(COPIES["project"])
         results = project.search_index(COPIES["project"] / "references" / "triggers.json", "code", min_score=0.0)

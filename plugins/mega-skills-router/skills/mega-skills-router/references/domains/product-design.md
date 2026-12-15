@@ -1,7 +1,8 @@
 # product-design
 
-Skills: 144
+Skills: 156
 
+- `37signals-way` → `references/skills/37signals-way/INSTRUCTIONS.md`
 - `academy-checkout-pack` → `references/skills/academy-checkout-pack/INSTRUCTIONS.md`
 - `academy-empty-state-autopilot` → `references/skills/academy-empty-state-autopilot/INSTRUCTIONS.md`
 - `academy-tokens-reporter` → `references/skills/academy-tokens-reporter/INSTRUCTIONS.md`
@@ -25,6 +26,7 @@ Skills: 144
 - `comparison-table-design` → `references/skills/comparison-table-design/INSTRUCTIONS.md`
 - `component-library-builder` → `references/skills/component-library-builder/INSTRUCTIONS.md`
 - `conductor-new-track` → `references/skills/conductor-new-track/INSTRUCTIONS.md`
+- `continuous-discovery` → `references/skills/continuous-discovery/INSTRUCTIONS.md`
 - `conversion-centered-design` → `references/skills/conversion-centered-design/INSTRUCTIONS.md`
 - `cosmetics-a11y-monitor` → `references/skills/cosmetics-a11y-monitor/INSTRUCTIONS.md`
 - `cosmetics-empty-state-reporter` → `references/skills/cosmetics-empty-state-reporter/INSTRUCTIONS.md`
@@ -37,8 +39,10 @@ Skills: 144
 - `dental-table-assistant` → `references/skills/dental-table-assistant/INSTRUCTIONS.md`
 - `design-auditor` → `references/skills/design-auditor/INSTRUCTIONS.md`
 - `design-critique-framework` → `references/skills/design-critique-framework/INSTRUCTIONS.md`
+- `design-everyday-things` → `references/skills/design-everyday-things/INSTRUCTIONS.md`
 - `design-handoff-checklist` → `references/skills/design-handoff-checklist/INSTRUCTIONS.md`
 - `design-qa-checklist` → `references/skills/design-qa-checklist/INSTRUCTIONS.md`
+- `design-sprint` → `references/skills/design-sprint/INSTRUCTIONS.md`
 - `design-system-builder` → `references/skills/design-system-builder/INSTRUCTIONS.md`
 - `design-tokens-system` → `references/skills/design-tokens-system/INSTRUCTIONS.md`
 - `ecolodge-form-optimizer` → `references/skills/ecolodge-form-optimizer/INSTRUCTIONS.md`
@@ -64,18 +68,24 @@ Skills: 144
 - `gamification-badge-design` → `references/skills/gamification-badge-design/INSTRUCTIONS.md`
 - `geo-platform-optimizer` → `references/skills/geo-platform-optimizer/INSTRUCTIONS.md`
 - `gh-review-requests` → `references/skills/gh-review-requests/INSTRUCTIONS.md`
+- `grow-app` → `references/skills/grow-app/INSTRUCTIONS.md`
 - `hard-call` → `references/skills/hard-call/INSTRUCTIONS.md`
 - `hifi-mockup-best-practice` → `references/skills/hifi-mockup-best-practice/INSTRUCTIONS.md`
+- `hooked-ux` → `references/skills/hooked-ux/INSTRUCTIONS.md`
 - `hotel-checkout-autopilot` → `references/skills/hotel-checkout-autopilot/INSTRUCTIONS.md`
 - `hotel-darkmode-assistant` → `references/skills/hotel-darkmode-assistant/INSTRUCTIONS.md`
 - `hotel-darkmode-workflow` → `references/skills/hotel-darkmode-workflow/INSTRUCTIONS.md`
 - `hotel-table-assistant` → `references/skills/hotel-table-assistant/INSTRUCTIONS.md`
+- `improve-app` → `references/skills/improve-app/INSTRUCTIONS.md`
+- `improve-retention` → `references/skills/improve-retention/INSTRUCTIONS.md`
 - `information-architecture-kit` → `references/skills/information-architecture-kit/INSTRUCTIONS.md`
+- `inspired-product` → `references/skills/inspired-product/INSTRUCTIONS.md`
 - `it-manager-hospital` → `references/skills/it-manager-hospital/INSTRUCTIONS.md`
 - `itil-expert` → `references/skills/itil-expert/INSTRUCTIONS.md`
 - `journey-map-camper` → `references/skills/journey-map-camper/INSTRUCTIONS.md`
 - `julia-pro` → `references/skills/julia-pro/INSTRUCTIONS.md`
 - `jurisdiction-format` → `references/skills/jurisdiction-format/INSTRUCTIONS.md` [incomplete: excluded from default routing]
+- `lean-ux` → `references/skills/lean-ux/INSTRUCTIONS.md`
 - `leiloeiro-ia` → `references/skills/leiloeiro-ia/INSTRUCTIONS.md`
 - `logistics-exception-management` → `references/skills/logistics-exception-management/INSTRUCTIONS.md`
 - `loyalty-ui-kit` → `references/skills/loyalty-ui-kit/INSTRUCTIONS.md`
@@ -126,6 +136,7 @@ Skills: 144
 - `service-blueprint-tourbiz` → `references/skills/service-blueprint-tourbiz/INSTRUCTIONS.md`
 - `skeleton-loading-kit` → `references/skills/skeleton-loading-kit/INSTRUCTIONS.md`
 - `stepper-progress-kit` → `references/skills/stepper-progress-kit/INSTRUCTIONS.md`
+- `steve-jobs-design-review` → `references/skills/steve-jobs-design-review/INSTRUCTIONS.md`
 - `strategic-alignment` → `references/skills/strategic-alignment/INSTRUCTIONS.md`
 - `table-mobile-patterns` → `references/skills/table-mobile-patterns/INSTRUCTIONS.md`
 - `taobao-shop-catalog` → `references/skills/taobao-shop-catalog/INSTRUCTIONS.md` [incomplete: excluded from default routing]
@@ -137,6 +148,7 @@ Skills: 144
 - `usability-heuristics-audit` → `references/skills/usability-heuristics-audit/INSTRUCTIONS.md`
 - `user-flow-mapper` → `references/skills/user-flow-mapper/INSTRUCTIONS.md`
 - `using-git-worktrees` → `references/skills/using-git-worktrees/INSTRUCTIONS.md`
+- `ux-heuristics` → `references/skills/ux-heuristics/INSTRUCTIONS.md`
 - `ux-research-plan-kit` → `references/skills/ux-research-plan-kit/INSTRUCTIONS.md`
 - `wcag-accessibility-ux` → `references/skills/wcag-accessibility-ux/INSTRUCTIONS.md`
 - `wedding-empty-state-auditor` → `references/skills/wedding-empty-state-auditor/INSTRUCTIONS.md`

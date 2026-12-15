@@ -5,7 +5,8 @@
 
 ## وضعیت فعلی (شواهد: `scripts/sync_skill_library.py`, `docs/REPO_HARDENING.md`)
 - ✅ `sync_skill_library.py` نمایه، دستورالعمل، فایل همراه و متن مجوز را از منبع اصلی به پلاگین قابل‌نصب (`plugins/mega-skills-router`) همگام می‌کند؛ `--check` در CI ناهماهنگی را fail می‌کند. فایل bootstrap `SKILL.md` خودش عضو index تولیدی نیست؛ metadata آن را در هر دو مسیر `.claude/skills/mega-skills-router/` و `plugins/mega-skills-router/skills/mega-skills-router/` هم‌زمان نگه دار و با تست شمارنده‌ها بررسی کن.
-- ✅ نمایهٔ canonical اکنون 6,020 مهارت دارد (3,000 هسته + 9 مهارت پروژه + 3,011 مهارت GitHub)؛ 5,739 قابل مسیریابی، 281 مورد ناقص از مسیر پیش‌فرض کنار گذاشته‌شده، و 30,086 trigger دارد (`--include-incomplete` فقط برای بررسی دستی). اعداد تاریخی READMEها با `triggers.json` و `library/github-skills/INDEX.json` همگام بمانند.
+- ✅ نمایهٔ canonical اکنون 6,086 مهارت دارد (3,000 هسته + 9 مهارت پروژه + 3,077 مهارت GitHub)؛ 5,805 قابل مسیریابی، 281 مورد ناقص از مسیر پیش‌فرض کنار گذاشته‌شده، و 30,413 trigger دارد (`--include-incomplete` فقط برای بررسی دستی). اعداد تاریخی READMEها با `triggers.json` و `library/github-skills/INDEX.json` همگام بمانند.
+- ✅ ۶۶ مهارت پک `wondelai/skills` علاوه بر router در `.claude/skills/<name>/` هم نصب شده‌اند (کپی بایت‌به‌بایت از `library/github-skills/`؛ تست رگرسیون دارد) تا در هر نشست Claude Code مستقیم بارگذاری شوند؛ منبع حقیقت همان `library/` است و `scripts/sync_skill_library.py --check` drift را می‌گیرد.
 - تست‌های ریشه: `test_mega_skills_router.py`, `test_skill_library_sync.py`, `test_statusline.py` + بنچمارک/golden مسیریابی در `psk/`.
 
 ## اجرا و تست
@@ -14,6 +15,7 @@ python3 scripts/sync_skill_library.py --check       # بدون نوشتن؛ اخ
 python3 scripts/sync_skill_library.py               # sync واقعی (فقط از منبع اصلی)
 python3 -m unittest discover -s tests -v
 python3 scripts/verify_skills.py                    # یکپارچگی مهارت‌ها
+python3 scripts/export_wondelai_repo.py --out build/wondelai-skills-repo   # ریپوی مستقل پک wondelai
 ```
 
 ## پروتکل دیباگ حرفه‌ای

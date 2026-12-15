@@ -1,6 +1,6 @@
 # business-sales
 
-Skills: 487
+Skills: 517
 
 - `academy-fraud-planner` → `psk/data/skills/academy-fraud-planner/SKILL.md`
 - `academy-funnel-auditor` → `psk/data/skills/academy-funnel-auditor/SKILL.md`
@@ -25,6 +25,7 @@ Skills: 487
 - `baoyu-post-to-weibo` → `library/github-skills/baoyu-post-to-weibo/SKILL.md`
 - `battlecard-competitor-fa` → `psk/data/skills/battlecard-competitor-fa/SKILL.md`
 - `beachhead-segment` → `library/github-skills/beachhead-segment/SKILL.md`
+- `blue-ocean-strategy` → `library/github-skills/blue-ocean-strategy/SKILL.md`
 - `board-deck-builder` → `library/github-skills/board-deck-builder/SKILL.md`
 - `boardroom` → `library/github-skills/boardroom/SKILL.md`
 - `bookstore-icp-autopilot` → `psk/data/skills/bookstore-icp-autopilot/SKILL.md`
@@ -85,16 +86,19 @@ Skills: 487
 - `cohort-retention-analyzer` → `psk/data/skills/cohort-retention-analyzer/SKILL.md`
 - `cold-email` → `library/github-skills/cold-email/SKILL.md`
 - `cold-email-sequence-fa` → `psk/data/skills/cold-email-sequence-fa/SKILL.md`
+- `cold-start-problem` → `library/github-skills/cold-start-problem/SKILL.md`
 - `competitive-landscape` → `library/github-skills/competitive-landscape/SKILL.md`
 - `competitive-platform-analysis` → `library/github-skills/competitive-platform-analysis/SKILL.md`
 - `competitor-analysis` → `psk/data/skills/competitor-analysis/SKILL.md`
 - `competitor-battlecard-kit` → `psk/data/skills/competitor-battlecard-kit/SKILL.md`
 - `competitor-tracking` → `library/github-skills/competitor-tracking/SKILL.md`
 - `compliance-readiness` → `library/github-skills/compliance-readiness/SKILL.md`
+- `contagious` → `library/github-skills/contagious/SKILL.md`
 - `content-calendar` → `psk/data/skills/content-calendar/SKILL.md`
 - `content-engine` → `library/github-skills/content-engine/SKILL.md`
 - `context-optimization` → `library/github-skills/context-optimization/SKILL.md`
 - `contract-and-proposal-writer` → `library/github-skills/contract-and-proposal-writer/SKILL.md`
+- `conversion-optimization` → `library/github-skills/conversion-optimization/SKILL.md`
 - `copy-editing` → `library/github-skills/copy-editing/SKILL.md`
 - `copywriting` → `library/github-skills/copywriting/SKILL.md`
 - `corporate-retreat-pitch` → `psk/data/skills/corporate-retreat-pitch/SKILL.md`
@@ -106,10 +110,13 @@ Skills: 487
 - `cosmetics-memo-workflow` → `psk/data/skills/cosmetics-memo-workflow/SKILL.md`
 - `cosmetics-pipeline-autopilot` → `psk/data/skills/cosmetics-pipeline-autopilot/SKILL.md`
 - `cosmetics-pipeline-library` → `psk/data/skills/cosmetics-pipeline-library/SKILL.md`
+- `create-business` → `library/github-skills/create-business/SKILL.md`
 - `crm-notes-summarizer` → `psk/data/skills/crm-notes-summarizer/SKILL.md`
 - `cro` → `library/github-skills/cro/SKILL.md`
+- `cro-methodology` → `library/github-skills/cro-methodology/SKILL.md`
 - `cross-agent-compat-matrix` → `psk/data/skills/cross-agent-compat-matrix/SKILL.md`
 - `cross-sell-matrix` → `psk/data/skills/cross-sell-matrix/SKILL.md`
+- `crossing-the-chasm` → `library/github-skills/crossing-the-chasm/SKILL.md`
 - `crosspost` → `library/github-skills/crosspost/SKILL.md`
 - `culture-retention` → `library/github-skills/culture-retention/SKILL.md`
 - `customer-ltv-maximizer` → `psk/data/skills/customer-ltv-maximizer/SKILL.md`
@@ -142,6 +149,7 @@ Skills: 487
 - `docs-as-marketing` → `library/github-skills/docs-as-marketing/SKILL.md`
 - `documenso-sign-flow` → `psk/data/skills/documenso-sign-flow/SKILL.md`
 - `draft-nda` → `library/github-skills/draft-nda/SKILL.md`
+- `drive-motivation` → `library/github-skills/drive-motivation/SKILL.md`
 - `dunning-deposit-recovery` → `psk/data/skills/dunning-deposit-recovery/SKILL.md`
 - `ecolodge-checkout-workflow` → `psk/data/skills/ecolodge-checkout-workflow/SKILL.md`
 - `ecolodge-fraud-library` → `psk/data/skills/ecolodge-fraud-library/SKILL.md`
@@ -205,8 +213,11 @@ Skills: 487
 - `geo-prospect` → `library/github-skills/geo-prospect/SKILL.md`
 - `gift-card-system-setup` → `psk/data/skills/gift-card-system-setup/SKILL.md`
 - `github-presence` → `library/github-skills/github-presence/SKILL.md`
+- `good-strategy-bad-strategy` → `library/github-skills/good-strategy-bad-strategy/SKILL.md`
 - `group-booking-discount-rules` → `psk/data/skills/group-booking-discount-rules/SKILL.md`
 - `group-buy-mechanic` → `psk/data/skills/group-buy-mechanic/SKILL.md`
+- `grow-business` → `library/github-skills/grow-business/SKILL.md`
+- `grow-website` → `library/github-skills/grow-website/SKILL.md`
 - `growth-engine` → `library/github-skills/growth-engine/SKILL.md`
 - `growth-log` → `library/github-skills/growth-log/SKILL.md`
 - `growth-loops` → `library/github-skills/growth-loops/SKILL.md`
@@ -224,6 +235,7 @@ Skills: 487
 - `gym-pipeline-optimizer` → `psk/data/skills/gym-pipeline-optimizer/SKILL.md`
 - `gym-referral-generator` → `psk/data/skills/gym-referral-generator/SKILL.md`
 - `gym-referral-library` → `psk/data/skills/gym-referral-library/SKILL.md`
+- `high-output-management` → `library/github-skills/high-output-management/SKILL.md`
 - `hook-generator` → `psk/data/skills/hook-generator/SKILL.md`
 - `hotel-benchmark-planner` → `psk/data/skills/hotel-benchmark-planner/SKILL.md`
 - `hotel-bundle-reporter` → `psk/data/skills/hotel-bundle-reporter/SKILL.md`
@@ -233,10 +245,14 @@ Skills: 487
 - `hotel-reviews-generator` → `psk/data/skills/hotel-reviews-generator/SKILL.md`
 - `hotel-seasonal-autopilot` → `psk/data/skills/hotel-seasonal-autopilot/SKILL.md`
 - `hr-pro` → `library/github-skills/hr-pro/SKILL.md`
+- `hundred-million-offers` → `library/github-skills/hundred-million-offers/SKILL.md`
 - `i18n-sync` → `library/github-skills/i18n-sync/SKILL.md`
 - `icp-builder-iran-market` → `psk/data/skills/icp-builder-iran-market/SKILL.md`
 - `icp-scorecard-builder` → `psk/data/skills/icp-scorecard-builder/SKILL.md`
 - `identity-access-management` → `library/github-skills/identity-access-management/SKILL.md`
+- `improve-business` → `library/github-skills/improve-business/SKILL.md`
+- `improve-website` → `library/github-skills/improve-website/SKILL.md`
+- `influence-psychology` → `library/github-skills/influence-psychology/SKILL.md`
 - `influencer-storefront-kit` → `psk/data/skills/influencer-storefront-kit/SKILL.md`
 - `internal-narrative` → `library/github-skills/internal-narrative/SKILL.md`
 - `intl-expansion` → `library/github-skills/intl-expansion/SKILL.md`
@@ -257,6 +273,7 @@ Skills: 487
 - `jewelry-outreach-workflow` → `psk/data/skills/jewelry-outreach-workflow/SKILL.md`
 - `jewelry-pricing-pack` → `psk/data/skills/jewelry-pricing-pack/SKILL.md`
 - `jewelry-seasonal-monitor` → `psk/data/skills/jewelry-seasonal-monitor/SKILL.md`
+- `jobs-to-be-done` → `library/github-skills/jobs-to-be-done/SKILL.md`
 - `jtbd-interview-playbook` → `psk/data/skills/jtbd-interview-playbook/SKILL.md`
 - `kanban-delivery-board` → `psk/data/skills/kanban-delivery-board/SKILL.md`
 - `kim-barrett-suite` → `psk/data/skills/kim-barrett-suite/SKILL.md`
@@ -265,10 +282,13 @@ Skills: 487
 - `landing-page-cro` → `psk/data/skills/landing-page-cro/SKILL.md`
 - `last-minute-deal-engine` → `psk/data/skills/last-minute-deal-engine/SKILL.md`
 - `lead-list-builder` → `psk/data/skills/lead-list-builder/SKILL.md`
+- `lean-analytics` → `library/github-skills/lean-analytics/SKILL.md`
 - `lean-canvas-onepager` → `psk/data/skills/lean-canvas-onepager/SKILL.md`
+- `lean-startup` → `library/github-skills/lean-startup/SKILL.md`
 - `learn` → `library/github-skills/learn/SKILL.md`
 - `linkedin-engagement` → `library/github-skills/linkedin-engagement/SKILL.md`
 - `loyalty-club-designer-fa` → `psk/data/skills/loyalty-club-designer-fa/SKILL.md`
+- `made-to-stick` → `library/github-skills/made-to-stick/SKILL.md`
 - `manim-video` → `library/github-skills/manim-video/SKILL.md`
 - `market-sizing-analysis` → `library/github-skills/market-sizing-analysis/SKILL.md` [incomplete: excluded from default routing]
 - `market-sizing-topdown` → `psk/data/skills/market-sizing-topdown/SKILL.md`
@@ -283,7 +303,10 @@ Skills: 487
 - `mdr-745-specialist` → `library/github-skills/mdr-745-specialist/SKILL.md`
 - `messaging-hierarchy-pyramid` → `psk/data/skills/messaging-hierarchy-pyramid/SKILL.md`
 - `minimalist-ui` → `library/github-skills/minimalist-ui/SKILL.md`
+- `mom-test` → `library/github-skills/mom-test/SKILL.md`
+- `monetizing-innovation` → `library/github-skills/monetizing-innovation/SKILL.md`
 - `nasiko-control-plane` → `library/github-skills/nasiko-control-plane/SKILL.md`
+- `negotiation` → `library/github-skills/negotiation/SKILL.md`
 - `negotiation-prep-sheet` → `psk/data/skills/negotiation-prep-sheet/SKILL.md`
 - `nowruz-store-reset-kit` → `psk/data/skills/nowruz-store-reset-kit/SKILL.md`
 - `nps-survey-fa` → `psk/data/skills/nps-survey-fa/SKILL.md`
@@ -294,11 +317,13 @@ Skills: 487
 - `nuts-objection-auditor` → `psk/data/skills/nuts-objection-auditor/SKILL.md`
 - `objection-bank-builder` → `psk/data/skills/objection-bank-builder/SKILL.md`
 - `objection-bank-fa` → `psk/data/skills/objection-bank-fa/SKILL.md`
+- `obviously-awesome` → `library/github-skills/obviously-awesome/SKILL.md`
 - `offer-stack-designer` → `psk/data/skills/offer-stack-designer/SKILL.md`
 - `official-invoice-fa-kit` → `psk/data/skills/official-invoice-fa-kit/SKILL.md`
 - `offseason-offer-designer` → `psk/data/skills/offseason-offer-designer/SKILL.md`
 - `okr-quarter-tracker` → `psk/data/skills/okr-quarter-tracker/SKILL.md`
 - `okr-system` → `library/github-skills/okr-system/SKILL.md`
+- `one-page-marketing` → `library/github-skills/one-page-marketing/SKILL.md`
 - `one-pager-fa-design` → `psk/data/skills/one-pager-fa-design/SKILL.md`
 - `open-sales-deck-framework` → `psk/data/skills/open-sales-deck-framework/SKILL.md`
 - `open-source-marketing` → `library/github-skills/open-source-marketing/SKILL.md`
@@ -317,6 +342,7 @@ Skills: 487
 - `postal-code-lookup-ir` → `psk/data/skills/postal-code-lookup-ir/SKILL.md`
 - `posthog-funnel-setup` → `psk/data/skills/posthog-funnel-setup/SKILL.md`
 - `power-platform-architect` → `library/github-skills/power-platform-architect/SKILL.md`
+- `predictable-revenue` → `library/github-skills/predictable-revenue/SKILL.md`
 - `preorder-flow-limited` → `psk/data/skills/preorder-flow-limited/SKILL.md`
 - `presentation-deck` → `library/github-skills/presentation-deck/SKILL.md`
 - `price-comparison-feed-tools` → `psk/data/skills/price-comparison-feed-tools/SKILL.md`
@@ -413,6 +439,7 @@ Skills: 487
 - `school-taxonomy-analyzer` → `psk/data/skills/school-taxonomy-analyzer/SKILL.md`
 - `school-taxonomy-assistant` → `psk/data/skills/school-taxonomy-assistant/SKILL.md`
 - `school-waitlist-autopilot` → `psk/data/skills/school-waitlist-autopilot/SKILL.md`
+- `scorecard-marketing` → `library/github-skills/scorecard-marketing/SKILL.md`
 - `search-synonyms-fa` → `psk/data/skills/search-synonyms-fa/SKILL.md`
 - `seasonal-pricing-optimizer` → `psk/data/skills/seasonal-pricing-optimizer/SKILL.md`
 - `security-questionnaire-kit` → `psk/data/skills/security-questionnaire-kit/SKILL.md`
@@ -431,6 +458,7 @@ Skills: 487
 - `steno-mode` → `library/github-skills/steno-mode/SKILL.md`
 - `stock-alert-waitlist` → `psk/data/skills/stock-alert-waitlist/SKILL.md`
 - `stock-count-cycle-plan` → `psk/data/skills/stock-count-cycle-plan/SKILL.md`
+- `storybrand-messaging` → `library/github-skills/storybrand-messaging/SKILL.md`
 - `strategic-compact` → `library/github-skills/strategic-compact/SKILL.md`
 - `strategy-workshop-one-day` → `psk/data/skills/strategy-workshop-one-day/SKILL.md`
 - `suitecrm-migration-pack` → `psk/data/skills/suitecrm-migration-pack/SKILL.md`
@@ -441,6 +469,7 @@ Skills: 487
 - `tax-register` → `library/github-skills/tax-register/SKILL.md`
 - `tco-comparison-sheet` → `psk/data/skills/tco-comparison-sheet/SKILL.md`
 - `tds-booking-payment` → `library/github-skills/tds-booking-payment/SKILL.md`
+- `team-topologies` → `library/github-skills/team-topologies/SKILL.md`
 - `territory-planning-kit` → `psk/data/skills/territory-planning-kit/SKILL.md`
 - `testimonial-asker-script` → `psk/data/skills/testimonial-asker-script/SKILL.md`
 - `testimonial-evidence-wall` → `psk/data/skills/testimonial-evidence-wall/SKILL.md`
@@ -452,6 +481,7 @@ Skills: 487
 - `tour-memo-assistant` → `psk/data/skills/tour-memo-assistant/SKILL.md`
 - `tour-reviews-analyzer` → `psk/data/skills/tour-reviews-analyzer/SKILL.md`
 - `tour-seasonal-analyzer` → `psk/data/skills/tour-seasonal-analyzer/SKILL.md`
+- `traction-eos` → `library/github-skills/traction-eos/SKILL.md`
 - `trial-onboarding-emails` → `psk/data/skills/trial-onboarding-emails/SKILL.md`
 - `trust-badge-payment-kit` → `psk/data/skills/trust-badge-payment-kit/SKILL.md`
 - `twenty-crm-setup` → `psk/data/skills/twenty-crm-setup/SKILL.md`

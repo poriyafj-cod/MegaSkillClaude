@@ -1,6 +1,6 @@
 # web-development
 
-Skills: 1834
+Skills: 1853
 
 - `1688-product-detail` → `library/github-skills/1688-product-detail/SKILL.md` [incomplete: excluded from default routing]
 - `2slides-ppt-generator` → `library/github-skills/2slides-ppt-generator/SKILL.md`
@@ -118,6 +118,7 @@ Skills: 1834
 - `architecture-blueprint-generator` → `library/github-skills/architecture-blueprint-generator/SKILL.md`
 - `architecture-decision-records` → `library/github-skills/architecture-decision-records/SKILL.md`
 - `architecture-designer` → `library/github-skills/architecture-designer/SKILL.md`
+- `architecture-optimization` → `library/github-skills/architecture-optimization/SKILL.md`
 - `architecture-patterns` → `library/github-skills/architecture-patterns/SKILL.md`
 - `arize-ai-provider-integration` → `library/github-skills/arize-ai-provider-integration/SKILL.md`
 - `arize-annotation` → `library/github-skills/arize-annotation/SKILL.md`
@@ -391,6 +392,8 @@ Skills: 1834
 - `claude-monitor` → `library/github-skills/claude-monitor/SKILL.md`
 - `claude-settings-audit` → `library/github-skills/claude-settings-audit/SKILL.md`
 - `claymorphism` → `library/github-skills/claymorphism/SKILL.md`
+- `clean-architecture` → `library/github-skills/clean-architecture/SKILL.md`
+- `clean-code` → `library/github-skills/clean-code/SKILL.md`
 - `clean-code-guard` → `library/github-skills/clean-code-guard/SKILL.md`
 - `clickhouse-io` → `library/github-skills/clickhouse-io/SKILL.md`
 - `clinic-seo-assistant` → `psk/data/skills/clinic-seo-assistant/SKILL.md`
@@ -477,7 +480,9 @@ Skills: 1834
 - `cpp-coding-standards` → `library/github-skills/cpp-coding-standards/SKILL.md`
 - `cpp-pro` → `library/github-skills/cpp-pro/SKILL.md`
 - `cpp-testing` → `library/github-skills/cpp-testing/SKILL.md`
+- `create-app` → `library/github-skills/create-app/SKILL.md`
 - `create-implementation-plan` → `library/github-skills/create-implementation-plan/SKILL.md`
+- `create-website` → `library/github-skills/create-website/SKILL.md`
 - `creating-oracle-to-postgres-master-migration-plan` → `library/github-skills/creating-oracle-to-postgres-master-migration-plan/SKILL.md`
 - `creating-oracle-to-postgres-migration-integration-tests` → `library/github-skills/creating-oracle-to-postgres-migration-integration-tests/SKILL.md`
 - `credit-cycle-analysis` → `library/github-skills/credit-cycle-analysis/SKILL.md`
@@ -518,6 +523,7 @@ Skills: 1834
 - `database-optimizer` → `library/github-skills/database-optimizer/SKILL.md`
 - `database-schema-designer` → `library/github-skills/database-schema-designer/SKILL.md`
 - `datamol` → `library/github-skills/datamol/SKILL.md`
+- `ddia-systems` → `library/github-skills/ddia-systems/SKILL.md`
 - `debugging-and-error-recovery` → `library/github-skills/debugging-and-error-recovery/SKILL.md`
 - `debugging-code` → `library/github-skills/debugging-code/SKILL.md`
 - `debugging-strategies` → `library/github-skills/debugging-strategies/SKILL.md`
@@ -538,6 +544,7 @@ Skills: 1834
 - `deployment-pipeline-design` → `library/github-skills/deployment-pipeline-design/SKILL.md`
 - `deployment-procedures` → `library/github-skills/deployment-procedures/SKILL.md`
 - `deprecation-and-migration` → `library/github-skills/deprecation-and-migration/SKILL.md`
+- `design-code-architecture` → `library/github-skills/design-code-architecture/SKILL.md`
 - `design-it` → `library/github-skills/design-it/SKILL.md`
 - `design-system` → `library/github-skills/design-system/SKILL.md`
 - `design-taste-frontend` → `library/github-skills/design-taste-frontend/SKILL.md`
@@ -577,6 +584,7 @@ Skills: 1834
 - `docs-sync-audit` → `library/github-skills/docs-sync-audit/SKILL.md`
 - `documentation-and-adrs` → `library/github-skills/documentation-and-adrs/SKILL.md`
 - `documentation-lookup` → `library/github-skills/documentation-lookup/SKILL.md`
+- `domain-driven-design` → `library/github-skills/domain-driven-design/SKILL.md`
 - `dossier` → `library/github-skills/dossier/SKILL.md`
 - `dotnet-architect` → `library/github-skills/dotnet-architect/SKILL.md`
 - `dotnet-backend` → `library/github-skills/dotnet-backend/SKILL.md`
@@ -791,6 +799,7 @@ Skills: 1834
 - `guidance` → `library/github-skills/guidance/SKILL.md`
 - `gym-pwa-optimizer` → `psk/data/skills/gym-pwa-optimizer/SKILL.md`
 - `gym-seo-assistant` → `psk/data/skills/gym-seo-assistant/SKILL.md`
+- `harness-audit` → `library/github-skills/harness-audit/SKILL.md`
 - `harness-engineering` → `library/github-skills/harness-engineering/SKILL.md`
 - `hasdata-cli` → `library/github-skills/hasdata-cli/SKILL.md`
 - `headless-cms-comparator` → `psk/data/skills/headless-cms-comparator/SKILL.md`
@@ -804,6 +813,7 @@ Skills: 1834
 - `hf-mcp` → `library/github-skills/hf-mcp/SKILL.md`
 - `high-contrast` → `library/github-skills/high-contrast/SKILL.md`
 - `high-end-visual-design` → `library/github-skills/high-end-visual-design/SKILL.md`
+- `high-perf-browser` → `library/github-skills/high-perf-browser/SKILL.md`
 - `hipaa-compliance` → `library/github-skills/hipaa-compliance/SKILL.md`
 - `hivemind` → `library/github-skills/hivemind/SKILL.md`
 - `holographic-ui` → `library/github-skills/holographic-ui/SKILL.md`
@@ -880,6 +890,7 @@ Skills: 1834
 - `implement` → `library/github-skills/implement/SKILL.md`
 - `implement-spec` → `library/github-skills/implement-spec/SKILL.md`
 - `import-infrastructure-as-code` → `library/github-skills/import-infrastructure-as-code/SKILL.md`
+- `improve-code-quality` → `library/github-skills/improve-code-quality/SKILL.md`
 - `improve-codebase-architecture` → `library/github-skills/improve-codebase-architecture/SKILL.md`
 - `incident-responder` → `library/github-skills/incident-responder/SKILL.md`
 - `incident-runbook-templates` → `library/github-skills/incident-runbook-templates/SKILL.md`
@@ -1276,6 +1287,7 @@ Skills: 1834
 - `pptx-posters` → `library/github-skills/pptx-posters/SKILL.md`
 - `pr` → `library/github-skills/pr/SKILL.md`
 - `pr-review-expert` → `library/github-skills/pr-review-expert/SKILL.md`
+- `pragmatic-programmer` → `library/github-skills/pragmatic-programmer/SKILL.md`
 - `pre-mortem` → `library/github-skills/pre-mortem/SKILL.md`
 - `pre-release-review` → `library/github-skills/pre-release-review/SKILL.md`
 - `pre-ship-gate` → `library/github-skills/pre-ship-gate/SKILL.md`
@@ -1379,9 +1391,12 @@ Skills: 1834
 - `reddit-competitor-analysis-api-skill` → `library/github-skills/reddit-competitor-analysis-api-skill/SKILL.md`
 - `redesign-existing-projects` → `library/github-skills/redesign-existing-projects/SKILL.md`
 - `refactor` → `library/github-skills/refactor/SKILL.md`
+- `refactoring-patterns` → `library/github-skills/refactoring-patterns/SKILL.md`
 - `reference-builder` → `library/github-skills/reference-builder/SKILL.md`
+- `release-it` → `library/github-skills/release-it/SKILL.md`
 - `release-skills` → `library/github-skills/release-skills/SKILL.md`
 - `remotion-video-creation` → `library/github-skills/remotion-video-creation/SKILL.md`
+- `remove-technical-debt` → `library/github-skills/remove-technical-debt/SKILL.md`
 - `render-automation` → `library/github-skills/render-automation/SKILL.md`
 - `render-html` → `library/github-skills/render-html/SKILL.md` [incomplete: excluded from default routing]
 - `repo-maintainer` → `library/github-skills/repo-maintainer/SKILL.md`
@@ -1554,6 +1569,7 @@ Skills: 1834
 - `soc2-compliance` → `library/github-skills/soc2-compliance/SKILL.md`
 - `social-media-finder-skill` → `library/github-skills/social-media-finder-skill/SKILL.md`
 - `soft-pastel` → `library/github-skills/soft-pastel/SKILL.md`
+- `software-design-philosophy` → `library/github-skills/software-design-philosophy/SKILL.md`
 - `soroban-contract-audit` → `library/github-skills/soroban-contract-audit/SKILL.md`
 - `source-driven-development` → `library/github-skills/source-driven-development/SKILL.md`
 - `spark-engineer` → `library/github-skills/spark-engineer/SKILL.md`
@@ -1616,6 +1632,7 @@ Skills: 1834
 - `sympy` → `library/github-skills/sympy/SKILL.md`
 - `synthwave` → `library/github-skills/synthwave/SKILL.md` [incomplete: excluded from default routing]
 - `system-commandline-cli` → `library/github-skills/system-commandline-cli/SKILL.md`
+- `system-design` → `library/github-skills/system-design/SKILL.md`
 - `systematic-debugging` → `library/github-skills/systematic-debugging/SKILL.md`
 - `systems-programming-rust-project` → `library/github-skills/systems-programming-rust-project/SKILL.md`
 - `tailwind-design-system` → `library/github-skills/tailwind-design-system/SKILL.md`
@@ -1635,6 +1652,7 @@ Skills: 1834
 - `team-composition-patterns` → `library/github-skills/team-composition-patterns/SKILL.md`
 - `tech-debt-tracker` → `library/github-skills/tech-debt-tracker/SKILL.md`
 - `tech-stack-evaluator` → `library/github-skills/tech-stack-evaluator/SKILL.md`
+- `technical-documentation` → `library/github-skills/technical-documentation/SKILL.md`
 - `technology-stack-blueprint-generator` → `library/github-skills/technology-stack-blueprint-generator/SKILL.md`
 - `tellurium` → `library/github-skills/tellurium/SKILL.md`
 - `temporal-golang-pro` → `library/github-skills/temporal-golang-pro/SKILL.md`
@@ -1797,6 +1815,7 @@ Skills: 1834
 - `wordpress-pro` → `library/github-skills/wordpress-pro/SKILL.md`
 - `wordpress-setup-fa` → `psk/data/skills/wordpress-setup-fa/SKILL.md`
 - `workflow-builder` → `library/github-skills/workflow-builder/SKILL.md`
+- `working-with-legacy-code` → `library/github-skills/working-with-legacy-code/SKILL.md`
 - `workiq-copilot` → `library/github-skills/workiq-copilot/SKILL.md`
 - `workspace-surface-audit` → `library/github-skills/workspace-surface-audit/SKILL.md`
 - `wp-guard` → `library/github-skills/wp-guard/SKILL.md`

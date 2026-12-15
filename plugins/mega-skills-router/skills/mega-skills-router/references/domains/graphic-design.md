@@ -1,6 +1,6 @@
 # graphic-design
 
-Skills: 229
+Skills: 234
 
 - `academy-brochure-reporter` → `references/skills/academy-brochure-reporter/INSTRUCTIONS.md`
 - `academy-grid-reporter` → `references/skills/academy-grid-reporter/INSTRUCTIONS.md`
@@ -104,6 +104,7 @@ Skills: 229
 - `iftar-invitation-card` → `references/skills/iftar-invitation-card/INSTRUCTIONS.md`
 - `interaction-design` → `references/skills/interaction-design/INSTRUCTIONS.md`
 - `interview-system-designer` → `references/skills/interview-system-designer/INSTRUCTIONS.md`
+- `ios-hig-design` → `references/skills/ios-hig-design/INSTRUCTIONS.md`
 - `islamic-geometry-kit` → `references/skills/islamic-geometry-kit/INSTRUCTIONS.md`
 - `iso13485-audit-prep` → `references/skills/iso13485-audit-prep/INSTRUCTIONS.md`
 - `isometric-illustration-kit` → `references/skills/isometric-illustration-kit/INSTRUCTIONS.md`
@@ -121,6 +122,7 @@ Skills: 229
 - `marketplace-rbac-audit` → `references/skills/marketplace-rbac-audit/INSTRUCTIONS.md`
 - `meetings` → `references/skills/meetings/INSTRUCTIONS.md`
 - `memory-forensics` → `references/skills/memory-forensics/INSTRUCTIONS.md`
+- `microinteractions` → `references/skills/microinteractions/INSTRUCTIONS.md`
 - `microservices-architect` → `references/skills/microservices-architect/INSTRUCTIONS.md`
 - `minimal-swiss-poster` → `references/skills/minimal-swiss-poster/INSTRUCTIONS.md`
 - `mobile-design` → `references/skills/mobile-design/INSTRUCTIONS.md`
@@ -162,6 +164,7 @@ Skills: 229
 - `realestate-vectorize-planner` → `references/skills/realestate-vectorize-planner/INSTRUCTIONS.md`
 - `recruitment-pipeline` → `references/skills/recruitment-pipeline/INSTRUCTIONS.md`
 - `redis-cli` → `references/skills/redis-cli/INSTRUCTIONS.md`
+- `refactoring-ui` → `references/skills/refactoring-ui/INSTRUCTIONS.md`
 - `restaurant-brochure-monitor` → `references/skills/restaurant-brochure-monitor/INSTRUCTIONS.md`
 - `restaurant-grid-assistant` → `references/skills/restaurant-grid-assistant/INSTRUCTIONS.md`
 - `restaurant-grid-workflow` → `references/skills/restaurant-grid-workflow/INSTRUCTIONS.md`
@@ -196,6 +199,7 @@ Skills: 229
 - `thumbnail-ctr-designer` → `references/skills/thumbnail-ctr-designer/INSTRUCTIONS.md`
 - `thumbnail-title-pairer` → `references/skills/thumbnail-title-pairer/INSTRUCTIONS.md`
 - `token-budget-advisor` → `references/skills/token-budget-advisor/INSTRUCTIONS.md`
+- `top-design` → `references/skills/top-design/INSTRUCTIONS.md`
 - `tour-poster-templates` → `references/skills/tour-poster-templates/INSTRUCTIONS.md`
 - `tour-tshirt-print-fa` → `references/skills/tour-tshirt-print-fa/INSTRUCTIONS.md`
 - `tour-vectorize-assistant` → `references/skills/tour-vectorize-assistant/INSTRUCTIONS.md`
@@ -218,6 +222,7 @@ Skills: 229
 - `visual-design-brief` → `references/skills/visual-design-brief/INSTRUCTIONS.md`
 - `visual-design-foundations` → `references/skills/visual-design-foundations/INSTRUCTIONS.md`
 - `vite-patterns` → `references/skills/vite-patterns/INSTRUCTIONS.md`
+- `web-typography` → `references/skills/web-typography/INSTRUCTIONS.md`
 - `wedding-grid-assistant` → `references/skills/wedding-grid-assistant/INSTRUCTIONS.md`
 - `wedding-invitation-fa` → `references/skills/wedding-invitation-fa/INSTRUCTIONS.md`
 - `wedding-logo-pack` → `references/skills/wedding-logo-pack/INSTRUCTIONS.md`
