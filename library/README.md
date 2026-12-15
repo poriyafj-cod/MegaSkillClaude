@@ -9,7 +9,8 @@ Shared assets of the MEGA SKILLS 3000 project, kept in one place. Backend/fronte
 | About page with founder section | `psk/public/about.html` | served at `/about` |
 | Curated project skills (9) | `library/skills/` | install: `bash library/install.sh [project-path]` |
 | Mega Skills Router plugin | `plugins/mega-skills-router/` (marketplace `psk` in `.claude-plugin/`) | installable anywhere: `/plugin marketplace add salimipuria-blip/MegaSkillClaude` then `/plugin install mega-skills-router@psk`; self-contained copy of all 6,086 skills |
-| Mega Skills Router | `.claude/skills/mega-skills-router/` | the only auto-loaded skill: routes each request through 15 domain indexes and 30,413 triggers to relevant skills among 6,086 (3,000 core + 9 project + 3,077 GitHub); 5,805 are routable by default and 281 incomplete entries are excluded |
+| Mega Skills Router | `.claude/skills/mega-skills-router/` | auto-loaded routing skill: routes each request through 15 domain indexes and 30,413 triggers to relevant skills among 6,086 (3,000 core + 9 project + 3,077 GitHub); 5,805 are routable by default and 281 incomplete entries are excluded |
+| Wondelai skills (66, installed) | `.claude/skills/<name>/` | project-level auto-loaded copies of the `wondelai/skills` pack from `library/github-skills/`; source of truth stays in `library/` and a test keeps them byte-identical |
 | GitHub skills (3,077, MIT) | `library/github-skills/` | current canonical index from public repositories (incl. the vendored `mattpocock/skills` and `wondelai/skills` packs); available through the router; see its README |
 
 Original portfolio hosting: https://purias-salimi.salimipuria.chatgpt.site/

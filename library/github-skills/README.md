@@ -2,7 +2,7 @@
 
 The current canonical `INDEX.json` contains 3,077 MIT-licensed skills: 3,011 from the 2026-10-04 collection (50 public GitHub repositories scanned, see below) plus two vendored packs — `mattpocock/skills` (31) and `wondelai/skills` (66). 281 entries are marked incomplete and excluded from default routing. The earlier 2,980 count below is the **2026-10-04 collection snapshot**, not the live repository total. Treat `INDEX.json` as the count source of truth; this page must be updated whenever the indexed corpus changes.
 
-**Available through the Mega Skills Router.** `.claude/skills/mega-skills-router` indexes every skill here; Claude reads a skill only when the router matches it to a request. To make one skill always loaded instead, copy its folder into `.claude/skills/`.
+**Available through the Mega Skills Router.** `.claude/skills/mega-skills-router` indexes every skill here; Claude reads a skill only when the router matches it to a request. The 66 `wondelai/skills` skills are also installed as project-level copies in `.claude/skills/<name>/` (auto-loaded; a regression test keeps them byte-identical to this folder); to make any other skill always loaded, copy its folder into `.claude/skills/`. To build a standalone repository of the pack: `python3 scripts/export_wondelai_repo.py --out build/wondelai-skills-repo` (add `--publish OWNER/REPO` with a `gh` login that may create repositories).
 
 ## How they were selected
 From 10,859 `SKILL.md` files (4,192 unique names after filtering):
