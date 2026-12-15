@@ -1,11 +1,11 @@
 # MegaSkillClaude Monorepo — دفتر جریان مشترک
 
-> این دفتر فقط تغییرات cross-project (CI، doctor، نقشهٔ پروژه‌ها و قراردادهای مشترک) را نگه می‌دارد. هر محصول دفتر جداگانهٔ خودش را دارد. آخرین به‌روزرسانی: **۲۰۲۶-۱۱-۰۶**.
+> این دفتر فقط تغییرات cross-project (CI، doctor، نقشهٔ پروژه‌ها و قراردادهای مشترک) را نگه می‌دارد. هر محصول دفتر جداگانهٔ خودش را دارد. آخرین به‌روزرسانی: **۲۰۲۶-۱۲-۱۵**.
 
 ## ۱) وضعیت مشترک
 - ۱۳ پروژه/زیرپروژهٔ مدیریت‌شده (به‌علاوهٔ خود مخزن)؛ دفتر هرکدام در جدول `README.md` و دستور توسعهٔ هرکدام در [`docs/directives/`](docs/directives/README.md) است.
 - `node scripts/doctor.mjs <id>` مرجع فرمان‌های دقیق هر پروژه است؛ `--list` فهرست کامل را نشان می‌دهد.
-- Router canonical: **۶٬۰۲۰** مهارت = ۳٬۰۰۰ core + ۹ پروژه + ۳٬۰۱۱ GitHub؛ **۵٬۷۳۹ routable**، **۲۸۱ incomplete** و **۳۰٬۰۸۶ trigger**.
+- Router canonical: **۶٬۰۸۶** مهارت = ۳٬۰۰۰ core + ۹ پروژه + ۳٬۰۷۷ GitHub؛ **۵٬۸۰۵ routable**، **۲۸۱ incomplete** و **۳۰٬۴۱۳ trigger** (پک ۶۶تایی `wondelai/skills` اضافه شد).
 - **Storefront Studio** (`storefronts/`) اضافه شد: سیستم طراحی canonical سایت فروشگاهی + گیت ایستا + پروفایل NAFAS/NIGHTLAB/LIFESTAR؛ شناسهٔ doctor: `storefronts`.
 - CI شامل typecheck/build/test، health، skill sync، PWA، دارایی‌های برند و typecheck زیرپروژهٔ Motion است.
 
@@ -53,3 +53,4 @@ node scripts/doctor.mjs --json
   محدودیت: سه سایت زنده در این مخزن کلون نیستند؛ گیت/Lighthouse/تجربهٔ موبایلشان تأییدنشده است.
 - **۲۰۲۶-۱۰-۱۴** — فرمان‌ها و test discovery در doctor اصلاح شدند؛ regression parser به CI اضافه شد؛ root ۵۶ تست سبز؛ router canonical به اعداد جاری همگام شد.
 - **۲۰۲۶-۱۰-۱۴ (full validation)** — ابزارهای موقت pytest/Deno/Chromium در دسترس قرار گرفتند؛ full doctor برای هر ۱۳ دامنه و ۳۸ مرحله سبز شد؛ CHAM E2E دوباره ۱۹/۱۹ پاس شد، Orchestrator Deno ۷/۷، PWA موبایل در حالت online/offline smoke شد و Motion MP4 واقعی رندر/با ffprobe بررسی شد. محدودیت Safari واقعی و backend/deployment زنده همچنان باز است.
+- **۲۰۲۶-۱۲-۱۵ (پک مهارت wondelai/skills)** — ۶۶ مهارت MIT از `wondelai/skills` وارد کتابخانه شد (مسیر `library/github-skills/`، `INDEX.json`، هر دو نسخهٔ router و پلاگین از طریق `sync_skill_library.py`). شمارنده‌ها به ۶٬۰۸۶ / ۵٬۸۰۵ / ۳۰٬۴۱۳ هم‌گام شدند؛ ایندکس PWA بازتولید و fingerprint عوض شد. خروجی واقعی: `sync --check` صفر diff، ۷۰ تست ریشه سبز، تست‌های PSK ۴۷/۴۷ با accuracy ۹۵٪ top-1 و golden سالم، `mobile --check` سبز. محدودیت: بازبینی انسانی محتوای هر ۶۶ مهارت و اجرای اسکریپت‌های upstream انجام نشده (پک فقط Markdown دارد).

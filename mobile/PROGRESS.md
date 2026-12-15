@@ -22,7 +22,7 @@ python3 -m unittest discover -s tests -p test_mobile_console.py -v
 ## ۳) وضعیت تأییدشده (۲۰۲۶-۱۰-۱۴)
 | بررسی | نتیجه |
 |---|---|
-| `python3 mobile/build-index.py --check` | ✅ ۵٬۷۳۸ مهارت؛ fingerprint: `mega-mobile-v1-371dd38ad385ac69` |
+| `python3 mobile/build-index.py --check` | ✅ ۵٬۸۰۵ مهارت؛ fingerprint: `mega-mobile-v1-69659ea14d7dd3b6` (۲۰۲۶-۱۲-۱۵؛ پیش‌تر ۵٬۷۳۸ با `371dd38ad385ac69`) |
 | syntax سه فایل JavaScript | ✅ `app.js`, `sw.js`, `search.mjs` |
 | `node --test mobile/search.test.mjs` | ✅ **۶/۶**: alias فارسی/فینگلیش، رتبه‌بندی، فیلتر، escaping، مسیر امن و payload schema |
 | `test_mobile_console.py` | ✅ **۸/۸**؛ شامل simulation که تغییر فایل precache باید cache fingerprint را عوض کند و هر doctor project در کنسول کارت دارد |
@@ -52,3 +52,4 @@ python3 -m unittest discover -s tests -p test_mobile_console.py -v
 ## ۶) لاگ جریان (افزایشی)
 - **۲۰۲۶-۱۰-۱۴** — رفع cache ثابت و پاک‌سازی global cache؛ fingerprint دقیق از assets/worker؛ source cache validator؛ افزودن pure search module، ۶ تست Node و regression برای stale cache؛ escape/schema/path hardening؛ شمارندهٔ ۵٬၇۳۸ را با canonical index همگام کرد. Python 8/8, Node 6/6, syntax/build-index check سبز؛ کارت‌های همهٔ پروژه‌ها در کنسول‌اند؛ iPhone واقعی هنوز تست نشده.
 - **۲۰۲۶-۱۰-۱۴ (مرورگر موبایل)** — smoke واقعی با Chromium headless و profile/device emulation از iPhone 13: عرض ۳۹۰ CSS px بدون overflow افقی، ۱۳ کارت، index کامل ۵٬۷۳۸تایی، ۹ نتیجه برای `logo`، باز/بسته‌شدن sheet و Service Worker کنترل‌شده؛ با offline reload، shell و JSON از cache پاسخ دادند؛ ۰ خطای page/console. این تأیید Safari/iOS فیزیکی نیست.
+- **۲۰۲۶-۱۲-۱۵** — با افزودن پک ۶۶تایی wondelai/skills، ایندکس PWA بازتولید شد: **۵٬۸۰۵ مهارت قابل‌مسیریابی**، cache `mega-mobile-v1-69659ea14d7dd3b6`؛ `index.html`/manifest/README روی ۵٬۸۰۵ هم‌گام شدند و `build-index.py --check` سبز است. تأیید مرورگری جدیدی انجام نشد (smoke قبلی روی Chromium/IPhone 13 همچنان تنها شاهد است)؛ Safari واقعی همچنان تست‌نشده است.

@@ -1,7 +1,8 @@
 # product-design
 
-Skills: 144
+Skills: 156
 
+- `37signals-way` → `library/github-skills/37signals-way/SKILL.md`
 - `academy-checkout-pack` → `psk/data/skills/academy-checkout-pack/SKILL.md`
 - `academy-empty-state-autopilot` → `psk/data/skills/academy-empty-state-autopilot/SKILL.md`
 - `academy-tokens-reporter` → `psk/data/skills/academy-tokens-reporter/SKILL.md`
@@ -25,6 +26,7 @@ Skills: 144
 - `comparison-table-design` → `psk/data/skills/comparison-table-design/SKILL.md`
 - `component-library-builder` → `psk/data/skills/component-library-builder/SKILL.md`
 - `conductor-new-track` → `library/github-skills/conductor-new-track/SKILL.md`
+- `continuous-discovery` → `library/github-skills/continuous-discovery/SKILL.md`
 - `conversion-centered-design` → `psk/data/skills/conversion-centered-design/SKILL.md`
 - `cosmetics-a11y-monitor` → `psk/data/skills/cosmetics-a11y-monitor/SKILL.md`
 - `cosmetics-empty-state-reporter` → `psk/data/skills/cosmetics-empty-state-reporter/SKILL.md`
@@ -37,8 +39,10 @@ Skills: 144
 - `dental-table-assistant` → `psk/data/skills/dental-table-assistant/SKILL.md`
 - `design-auditor` → `psk/data/skills/design-auditor/SKILL.md`
 - `design-critique-framework` → `psk/data/skills/design-critique-framework/SKILL.md`
+- `design-everyday-things` → `library/github-skills/design-everyday-things/SKILL.md`
 - `design-handoff-checklist` → `psk/data/skills/design-handoff-checklist/SKILL.md`
 - `design-qa-checklist` → `psk/data/skills/design-qa-checklist/SKILL.md`
+- `design-sprint` → `library/github-skills/design-sprint/SKILL.md`
 - `design-system-builder` → `psk/data/skills/design-system-builder/SKILL.md`
 - `design-tokens-system` → `psk/data/skills/design-tokens-system/SKILL.md`
 - `ecolodge-form-optimizer` → `psk/data/skills/ecolodge-form-optimizer/SKILL.md`
@@ -64,18 +68,24 @@ Skills: 144
 - `gamification-badge-design` → `psk/data/skills/gamification-badge-design/SKILL.md`
 - `geo-platform-optimizer` → `library/github-skills/geo-platform-optimizer/SKILL.md`
 - `gh-review-requests` → `library/github-skills/gh-review-requests/SKILL.md`
+- `grow-app` → `library/github-skills/grow-app/SKILL.md`
 - `hard-call` → `library/github-skills/hard-call/SKILL.md`
 - `hifi-mockup-best-practice` → `psk/data/skills/hifi-mockup-best-practice/SKILL.md`
+- `hooked-ux` → `library/github-skills/hooked-ux/SKILL.md`
 - `hotel-checkout-autopilot` → `psk/data/skills/hotel-checkout-autopilot/SKILL.md`
 - `hotel-darkmode-assistant` → `psk/data/skills/hotel-darkmode-assistant/SKILL.md`
 - `hotel-darkmode-workflow` → `psk/data/skills/hotel-darkmode-workflow/SKILL.md`
 - `hotel-table-assistant` → `psk/data/skills/hotel-table-assistant/SKILL.md`
+- `improve-app` → `library/github-skills/improve-app/SKILL.md`
+- `improve-retention` → `library/github-skills/improve-retention/SKILL.md`
 - `information-architecture-kit` → `psk/data/skills/information-architecture-kit/SKILL.md`
+- `inspired-product` → `library/github-skills/inspired-product/SKILL.md`
 - `it-manager-hospital` → `library/github-skills/it-manager-hospital/SKILL.md`
 - `itil-expert` → `library/github-skills/itil-expert/SKILL.md`
 - `journey-map-camper` → `psk/data/skills/journey-map-camper/SKILL.md`
 - `julia-pro` → `library/github-skills/julia-pro/SKILL.md`
 - `jurisdiction-format` → `library/github-skills/jurisdiction-format/SKILL.md` [incomplete: excluded from default routing]
+- `lean-ux` → `library/github-skills/lean-ux/SKILL.md`
 - `leiloeiro-ia` → `library/github-skills/leiloeiro-ia/SKILL.md`
 - `logistics-exception-management` → `library/github-skills/logistics-exception-management/SKILL.md`
 - `loyalty-ui-kit` → `psk/data/skills/loyalty-ui-kit/SKILL.md`
@@ -126,6 +136,7 @@ Skills: 144
 - `service-blueprint-tourbiz` → `psk/data/skills/service-blueprint-tourbiz/SKILL.md`
 - `skeleton-loading-kit` → `psk/data/skills/skeleton-loading-kit/SKILL.md`
 - `stepper-progress-kit` → `psk/data/skills/stepper-progress-kit/SKILL.md`
+- `steve-jobs-design-review` → `library/github-skills/steve-jobs-design-review/SKILL.md`
 - `strategic-alignment` → `library/github-skills/strategic-alignment/SKILL.md`
 - `table-mobile-patterns` → `psk/data/skills/table-mobile-patterns/SKILL.md`
 - `taobao-shop-catalog` → `library/github-skills/taobao-shop-catalog/SKILL.md` [incomplete: excluded from default routing]
@@ -137,6 +148,7 @@ Skills: 144
 - `usability-heuristics-audit` → `psk/data/skills/usability-heuristics-audit/SKILL.md`
 - `user-flow-mapper` → `psk/data/skills/user-flow-mapper/SKILL.md`
 - `using-git-worktrees` → `library/github-skills/using-git-worktrees/SKILL.md`
+- `ux-heuristics` → `library/github-skills/ux-heuristics/SKILL.md`
 - `ux-research-plan-kit` → `psk/data/skills/ux-research-plan-kit/SKILL.md`
 - `wcag-accessibility-ux` → `psk/data/skills/wcag-accessibility-ux/SKILL.md`
 - `wedding-empty-state-auditor` → `psk/data/skills/wedding-empty-state-auditor/SKILL.md`

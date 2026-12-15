@@ -1,6 +1,6 @@
 # business-sales
 
-Skills: 487
+Skills: 517
 
 - `academy-fraud-planner` → `references/skills/academy-fraud-planner/INSTRUCTIONS.md`
 - `academy-funnel-auditor` → `references/skills/academy-funnel-auditor/INSTRUCTIONS.md`
@@ -25,6 +25,7 @@ Skills: 487
 - `baoyu-post-to-weibo` → `references/skills/baoyu-post-to-weibo/INSTRUCTIONS.md`
 - `battlecard-competitor-fa` → `references/skills/battlecard-competitor-fa/INSTRUCTIONS.md`
 - `beachhead-segment` → `references/skills/beachhead-segment/INSTRUCTIONS.md`
+- `blue-ocean-strategy` → `references/skills/blue-ocean-strategy/INSTRUCTIONS.md`
 - `board-deck-builder` → `references/skills/board-deck-builder/INSTRUCTIONS.md`
 - `boardroom` → `references/skills/boardroom/INSTRUCTIONS.md`
 - `bookstore-icp-autopilot` → `references/skills/bookstore-icp-autopilot/INSTRUCTIONS.md`
@@ -85,16 +86,19 @@ Skills: 487
 - `cohort-retention-analyzer` → `references/skills/cohort-retention-analyzer/INSTRUCTIONS.md`
 - `cold-email` → `references/skills/cold-email/INSTRUCTIONS.md`
 - `cold-email-sequence-fa` → `references/skills/cold-email-sequence-fa/INSTRUCTIONS.md`
+- `cold-start-problem` → `references/skills/cold-start-problem/INSTRUCTIONS.md`
 - `competitive-landscape` → `references/skills/competitive-landscape/INSTRUCTIONS.md`
 - `competitive-platform-analysis` → `references/skills/competitive-platform-analysis/INSTRUCTIONS.md`
 - `competitor-analysis` → `references/skills/competitor-analysis/INSTRUCTIONS.md`
 - `competitor-battlecard-kit` → `references/skills/competitor-battlecard-kit/INSTRUCTIONS.md`
 - `competitor-tracking` → `references/skills/competitor-tracking/INSTRUCTIONS.md`
 - `compliance-readiness` → `references/skills/compliance-readiness/INSTRUCTIONS.md`
+- `contagious` → `references/skills/contagious/INSTRUCTIONS.md`
 - `content-calendar` → `references/skills/content-calendar/INSTRUCTIONS.md`
 - `content-engine` → `references/skills/content-engine/INSTRUCTIONS.md`
 - `context-optimization` → `references/skills/context-optimization/INSTRUCTIONS.md`
 - `contract-and-proposal-writer` → `references/skills/contract-and-proposal-writer/INSTRUCTIONS.md`
+- `conversion-optimization` → `references/skills/conversion-optimization/INSTRUCTIONS.md`
 - `copy-editing` → `references/skills/copy-editing/INSTRUCTIONS.md`
 - `copywriting` → `references/skills/copywriting/INSTRUCTIONS.md`
 - `corporate-retreat-pitch` → `references/skills/corporate-retreat-pitch/INSTRUCTIONS.md`
@@ -106,10 +110,13 @@ Skills: 487
 - `cosmetics-memo-workflow` → `references/skills/cosmetics-memo-workflow/INSTRUCTIONS.md`
 - `cosmetics-pipeline-autopilot` → `references/skills/cosmetics-pipeline-autopilot/INSTRUCTIONS.md`
 - `cosmetics-pipeline-library` → `references/skills/cosmetics-pipeline-library/INSTRUCTIONS.md`
+- `create-business` → `references/skills/create-business/INSTRUCTIONS.md`
 - `crm-notes-summarizer` → `references/skills/crm-notes-summarizer/INSTRUCTIONS.md`
 - `cro` → `references/skills/cro/INSTRUCTIONS.md`
+- `cro-methodology` → `references/skills/cro-methodology/INSTRUCTIONS.md`
 - `cross-agent-compat-matrix` → `references/skills/cross-agent-compat-matrix/INSTRUCTIONS.md`
 - `cross-sell-matrix` → `references/skills/cross-sell-matrix/INSTRUCTIONS.md`
+- `crossing-the-chasm` → `references/skills/crossing-the-chasm/INSTRUCTIONS.md`
 - `crosspost` → `references/skills/crosspost/INSTRUCTIONS.md`
 - `culture-retention` → `references/skills/culture-retention/INSTRUCTIONS.md`
 - `customer-ltv-maximizer` → `references/skills/customer-ltv-maximizer/INSTRUCTIONS.md`
@@ -142,6 +149,7 @@ Skills: 487
 - `docs-as-marketing` → `references/skills/docs-as-marketing/INSTRUCTIONS.md`
 - `documenso-sign-flow` → `references/skills/documenso-sign-flow/INSTRUCTIONS.md`
 - `draft-nda` → `references/skills/draft-nda/INSTRUCTIONS.md`
+- `drive-motivation` → `references/skills/drive-motivation/INSTRUCTIONS.md`
 - `dunning-deposit-recovery` → `references/skills/dunning-deposit-recovery/INSTRUCTIONS.md`
 - `ecolodge-checkout-workflow` → `references/skills/ecolodge-checkout-workflow/INSTRUCTIONS.md`
 - `ecolodge-fraud-library` → `references/skills/ecolodge-fraud-library/INSTRUCTIONS.md`
@@ -205,8 +213,11 @@ Skills: 487
 - `geo-prospect` → `references/skills/geo-prospect/INSTRUCTIONS.md`
 - `gift-card-system-setup` → `references/skills/gift-card-system-setup/INSTRUCTIONS.md`
 - `github-presence` → `references/skills/github-presence/INSTRUCTIONS.md`
+- `good-strategy-bad-strategy` → `references/skills/good-strategy-bad-strategy/INSTRUCTIONS.md`
 - `group-booking-discount-rules` → `references/skills/group-booking-discount-rules/INSTRUCTIONS.md`
 - `group-buy-mechanic` → `references/skills/group-buy-mechanic/INSTRUCTIONS.md`
+- `grow-business` → `references/skills/grow-business/INSTRUCTIONS.md`
+- `grow-website` → `references/skills/grow-website/INSTRUCTIONS.md`
 - `growth-engine` → `references/skills/growth-engine/INSTRUCTIONS.md`
 - `growth-log` → `references/skills/growth-log/INSTRUCTIONS.md`
 - `growth-loops` → `references/skills/growth-loops/INSTRUCTIONS.md`
@@ -224,6 +235,7 @@ Skills: 487
 - `gym-pipeline-optimizer` → `references/skills/gym-pipeline-optimizer/INSTRUCTIONS.md`
 - `gym-referral-generator` → `references/skills/gym-referral-generator/INSTRUCTIONS.md`
 - `gym-referral-library` → `references/skills/gym-referral-library/INSTRUCTIONS.md`
+- `high-output-management` → `references/skills/high-output-management/INSTRUCTIONS.md`
 - `hook-generator` → `references/skills/hook-generator/INSTRUCTIONS.md`
 - `hotel-benchmark-planner` → `references/skills/hotel-benchmark-planner/INSTRUCTIONS.md`
 - `hotel-bundle-reporter` → `references/skills/hotel-bundle-reporter/INSTRUCTIONS.md`
@@ -233,10 +245,14 @@ Skills: 487
 - `hotel-reviews-generator` → `references/skills/hotel-reviews-generator/INSTRUCTIONS.md`
 - `hotel-seasonal-autopilot` → `references/skills/hotel-seasonal-autopilot/INSTRUCTIONS.md`
 - `hr-pro` → `references/skills/hr-pro/INSTRUCTIONS.md`
+- `hundred-million-offers` → `references/skills/hundred-million-offers/INSTRUCTIONS.md`
 - `i18n-sync` → `references/skills/i18n-sync/INSTRUCTIONS.md`
 - `icp-builder-iran-market` → `references/skills/icp-builder-iran-market/INSTRUCTIONS.md`
 - `icp-scorecard-builder` → `references/skills/icp-scorecard-builder/INSTRUCTIONS.md`
 - `identity-access-management` → `references/skills/identity-access-management/INSTRUCTIONS.md`
+- `improve-business` → `references/skills/improve-business/INSTRUCTIONS.md`
+- `improve-website` → `references/skills/improve-website/INSTRUCTIONS.md`
+- `influence-psychology` → `references/skills/influence-psychology/INSTRUCTIONS.md`
 - `influencer-storefront-kit` → `references/skills/influencer-storefront-kit/INSTRUCTIONS.md`
 - `internal-narrative` → `references/skills/internal-narrative/INSTRUCTIONS.md`
 - `intl-expansion` → `references/skills/intl-expansion/INSTRUCTIONS.md`
@@ -257,6 +273,7 @@ Skills: 487
 - `jewelry-outreach-workflow` → `references/skills/jewelry-outreach-workflow/INSTRUCTIONS.md`
 - `jewelry-pricing-pack` → `references/skills/jewelry-pricing-pack/INSTRUCTIONS.md`
 - `jewelry-seasonal-monitor` → `references/skills/jewelry-seasonal-monitor/INSTRUCTIONS.md`
+- `jobs-to-be-done` → `references/skills/jobs-to-be-done/INSTRUCTIONS.md`
 - `jtbd-interview-playbook` → `references/skills/jtbd-interview-playbook/INSTRUCTIONS.md`
 - `kanban-delivery-board` → `references/skills/kanban-delivery-board/INSTRUCTIONS.md`
 - `kim-barrett-suite` → `references/skills/kim-barrett-suite/INSTRUCTIONS.md`
@@ -265,10 +282,13 @@ Skills: 487
 - `landing-page-cro` → `references/skills/landing-page-cro/INSTRUCTIONS.md`
 - `last-minute-deal-engine` → `references/skills/last-minute-deal-engine/INSTRUCTIONS.md`
 - `lead-list-builder` → `references/skills/lead-list-builder/INSTRUCTIONS.md`
+- `lean-analytics` → `references/skills/lean-analytics/INSTRUCTIONS.md`
 - `lean-canvas-onepager` → `references/skills/lean-canvas-onepager/INSTRUCTIONS.md`
+- `lean-startup` → `references/skills/lean-startup/INSTRUCTIONS.md`
 - `learn` → `references/skills/learn/INSTRUCTIONS.md`
 - `linkedin-engagement` → `references/skills/linkedin-engagement/INSTRUCTIONS.md`
 - `loyalty-club-designer-fa` → `references/skills/loyalty-club-designer-fa/INSTRUCTIONS.md`
+- `made-to-stick` → `references/skills/made-to-stick/INSTRUCTIONS.md`
 - `manim-video` → `references/skills/manim-video/INSTRUCTIONS.md`
 - `market-sizing-analysis` → `references/skills/market-sizing-analysis/INSTRUCTIONS.md` [incomplete: excluded from default routing]
 - `market-sizing-topdown` → `references/skills/market-sizing-topdown/INSTRUCTIONS.md`
@@ -283,7 +303,10 @@ Skills: 487
 - `mdr-745-specialist` → `references/skills/mdr-745-specialist/INSTRUCTIONS.md`
 - `messaging-hierarchy-pyramid` → `references/skills/messaging-hierarchy-pyramid/INSTRUCTIONS.md`
 - `minimalist-ui` → `references/skills/minimalist-ui/INSTRUCTIONS.md`
+- `mom-test` → `references/skills/mom-test/INSTRUCTIONS.md`
+- `monetizing-innovation` → `references/skills/monetizing-innovation/INSTRUCTIONS.md`
 - `nasiko-control-plane` → `references/skills/nasiko-control-plane/INSTRUCTIONS.md`
+- `negotiation` → `references/skills/negotiation/INSTRUCTIONS.md`
 - `negotiation-prep-sheet` → `references/skills/negotiation-prep-sheet/INSTRUCTIONS.md`
 - `nowruz-store-reset-kit` → `references/skills/nowruz-store-reset-kit/INSTRUCTIONS.md`
 - `nps-survey-fa` → `references/skills/nps-survey-fa/INSTRUCTIONS.md`
@@ -294,11 +317,13 @@ Skills: 487
 - `nuts-objection-auditor` → `references/skills/nuts-objection-auditor/INSTRUCTIONS.md`
 - `objection-bank-builder` → `references/skills/objection-bank-builder/INSTRUCTIONS.md`
 - `objection-bank-fa` → `references/skills/objection-bank-fa/INSTRUCTIONS.md`
+- `obviously-awesome` → `references/skills/obviously-awesome/INSTRUCTIONS.md`
 - `offer-stack-designer` → `references/skills/offer-stack-designer/INSTRUCTIONS.md`
 - `official-invoice-fa-kit` → `references/skills/official-invoice-fa-kit/INSTRUCTIONS.md`
 - `offseason-offer-designer` → `references/skills/offseason-offer-designer/INSTRUCTIONS.md`
 - `okr-quarter-tracker` → `references/skills/okr-quarter-tracker/INSTRUCTIONS.md`
 - `okr-system` → `references/skills/okr-system/INSTRUCTIONS.md`
+- `one-page-marketing` → `references/skills/one-page-marketing/INSTRUCTIONS.md`
 - `one-pager-fa-design` → `references/skills/one-pager-fa-design/INSTRUCTIONS.md`
 - `open-sales-deck-framework` → `references/skills/open-sales-deck-framework/INSTRUCTIONS.md`
 - `open-source-marketing` → `references/skills/open-source-marketing/INSTRUCTIONS.md`
@@ -317,6 +342,7 @@ Skills: 487
 - `postal-code-lookup-ir` → `references/skills/postal-code-lookup-ir/INSTRUCTIONS.md`
 - `posthog-funnel-setup` → `references/skills/posthog-funnel-setup/INSTRUCTIONS.md`
 - `power-platform-architect` → `references/skills/power-platform-architect/INSTRUCTIONS.md`
+- `predictable-revenue` → `references/skills/predictable-revenue/INSTRUCTIONS.md`
 - `preorder-flow-limited` → `references/skills/preorder-flow-limited/INSTRUCTIONS.md`
 - `presentation-deck` → `references/skills/presentation-deck/INSTRUCTIONS.md`
 - `price-comparison-feed-tools` → `references/skills/price-comparison-feed-tools/INSTRUCTIONS.md`
@@ -413,6 +439,7 @@ Skills: 487
 - `school-taxonomy-analyzer` → `references/skills/school-taxonomy-analyzer/INSTRUCTIONS.md`
 - `school-taxonomy-assistant` → `references/skills/school-taxonomy-assistant/INSTRUCTIONS.md`
 - `school-waitlist-autopilot` → `references/skills/school-waitlist-autopilot/INSTRUCTIONS.md`
+- `scorecard-marketing` → `references/skills/scorecard-marketing/INSTRUCTIONS.md`
 - `search-synonyms-fa` → `references/skills/search-synonyms-fa/INSTRUCTIONS.md`
 - `seasonal-pricing-optimizer` → `references/skills/seasonal-pricing-optimizer/INSTRUCTIONS.md`
 - `security-questionnaire-kit` → `references/skills/security-questionnaire-kit/INSTRUCTIONS.md`
@@ -431,6 +458,7 @@ Skills: 487
 - `steno-mode` → `references/skills/steno-mode/INSTRUCTIONS.md`
 - `stock-alert-waitlist` → `references/skills/stock-alert-waitlist/INSTRUCTIONS.md`
 - `stock-count-cycle-plan` → `references/skills/stock-count-cycle-plan/INSTRUCTIONS.md`
+- `storybrand-messaging` → `references/skills/storybrand-messaging/INSTRUCTIONS.md`
 - `strategic-compact` → `references/skills/strategic-compact/INSTRUCTIONS.md`
 - `strategy-workshop-one-day` → `references/skills/strategy-workshop-one-day/INSTRUCTIONS.md`
 - `suitecrm-migration-pack` → `references/skills/suitecrm-migration-pack/INSTRUCTIONS.md`
@@ -441,6 +469,7 @@ Skills: 487
 - `tax-register` → `references/skills/tax-register/INSTRUCTIONS.md`
 - `tco-comparison-sheet` → `references/skills/tco-comparison-sheet/INSTRUCTIONS.md`
 - `tds-booking-payment` → `references/skills/tds-booking-payment/INSTRUCTIONS.md`
+- `team-topologies` → `references/skills/team-topologies/INSTRUCTIONS.md`
 - `territory-planning-kit` → `references/skills/territory-planning-kit/INSTRUCTIONS.md`
 - `testimonial-asker-script` → `references/skills/testimonial-asker-script/INSTRUCTIONS.md`
 - `testimonial-evidence-wall` → `references/skills/testimonial-evidence-wall/INSTRUCTIONS.md`
@@ -452,6 +481,7 @@ Skills: 487
 - `tour-memo-assistant` → `references/skills/tour-memo-assistant/INSTRUCTIONS.md`
 - `tour-reviews-analyzer` → `references/skills/tour-reviews-analyzer/INSTRUCTIONS.md`
 - `tour-seasonal-analyzer` → `references/skills/tour-seasonal-analyzer/INSTRUCTIONS.md`
+- `traction-eos` → `references/skills/traction-eos/INSTRUCTIONS.md`
 - `trial-onboarding-emails` → `references/skills/trial-onboarding-emails/INSTRUCTIONS.md`
 - `trust-badge-payment-kit` → `references/skills/trust-badge-payment-kit/INSTRUCTIONS.md`
 - `twenty-crm-setup` → `references/skills/twenty-crm-setup/INSTRUCTIONS.md`

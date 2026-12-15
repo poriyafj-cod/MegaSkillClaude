@@ -93,7 +93,7 @@ class ProjectDocumentationTests(unittest.TestCase):
         self.assertEqual(counts["incomplete_skills"], 281)
         self.assertEqual(counts["routable_skills"], counts["skills"] - counts["incomplete_skills"])
         self.assertEqual(len(project_skills), 9)
-        self.assertEqual(len(github_index), 3011)
+        self.assertEqual(len(github_index), 3077)
 
         docs = {
             "plugin README": (ROOT / "plugins/mega-skills-router/README.md").read_text(encoding="utf-8"),

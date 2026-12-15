@@ -17,7 +17,7 @@
 - ✅ `checklist/release-gates.md` — ۷ گیت با شواهد اجباری و قالب ثبت.
 - ✅ `sites.json` — NAFAS، NIGHTLAB، LIFESTAR (زنده، محتوا از صفحات واقعی خوانده‌شده)، CHAM (داخل مخزن).
 - ✅ `scripts/storefront-check.mjs` + `tests/storefront-check.test.mjs` — گیت ایستا با اثبات سبز/قرمز.
-- ✅ مهارت `library/skills/storefront-design-system` در router ثبت شد (router اکنون ۶٬۰۲۰ مهارت).
+- ✅ مهارت `library/skills/storefront-design-system` در router ثبت شد (router اکنون ۶٬۰۸۶ مهارت).
 - ⚠ سه سایت زنده در این مخزن کلون نیستند (`checkout: ""`): هیچ تست، Lighthouse یا تجربهٔ موبایل‌شان
   تأیید نشده است. تا انتقال، فقط پروفایل طراحی (پالت/ماژول امضا) ثبت شده.
 

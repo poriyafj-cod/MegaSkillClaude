@@ -1,28 +1,28 @@
 {
  "schema_version": 1,
  "counts": {
-  "skills": 6020,
-  "triggers": 30086,
+  "skills": 6086,
+  "triggers": 30413,
   "colliding_triggers": 0,
   "incomplete_skills": 281,
-  "routable_skills": 5739
+  "routable_skills": 5805
  },
  "domains": {
-  "agents-automation": 764,
-  "business-sales": 487,
+  "agents-automation": 765,
+  "business-sales": 517,
   "content-writing": 161,
   "data-spreadsheets": 297,
   "general": 248,
-  "graphic-design": 229,
+  "graphic-design": 234,
   "image-ai": 117,
   "knowledge-research": 329,
-  "product-design": 144,
+  "product-design": 156,
   "prompt-requirements": 338,
   "skill-development": 249,
   "social-media": 260,
   "travel-outdoors": 439,
   "video-ai": 123,
-  "web-development": 1834
+  "web-development": 1853
  },
  "collisions": [],
  "skills": [
@@ -78505,6 +78505,861 @@
     "general writing for agents",
     "Writing documents for agents. Use when creating or editing s",
     "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md."
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "37signals-way",
+   "domain": "product-design",
+   "source_path": "references/skills/37signals-way/INSTRUCTIONS.md",
+   "triggers": [
+    "37signals-way",
+    "37signals way",
+    "product design 37signals way",
+    "Build lean, opinionated products using the 37signals philoso",
+    "Build lean, opinionated products using the 37signals philosophy from \"Getting Real\", \"Rework\", and \"Shape Up\". Use when the user mentions \"Getting Real\", \"Rewor"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "architecture-optimization",
+   "domain": "web-development",
+   "source_path": "references/skills/architecture-optimization/INSTRUCTIONS.md",
+   "triggers": [
+    "architecture-optimization",
+    "architecture optimization",
+    "web development architecture optimization",
+    "Guided journey from a working codebase grown slow and tangle",
+    "Guided journey from a working codebase grown slow and tangled to one measurably fast, cleanly bounded, and readable. Orchestrates eight skills phase by phase - "
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "blue-ocean-strategy",
+   "domain": "business-sales",
+   "source_path": "references/skills/blue-ocean-strategy/INSTRUCTIONS.md",
+   "triggers": [
+    "blue-ocean-strategy",
+    "blue ocean strategy",
+    "business sales blue ocean strategy",
+    "Create uncontested market space using value innovation inste",
+    "Create uncontested market space using value innovation instead of competing head-to-head. Use when the user mentions \"blue ocean\", \"red ocean\", \"strategy canvas"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "clean-architecture",
+   "domain": "web-development",
+   "source_path": "references/skills/clean-architecture/INSTRUCTIONS.md",
+   "triggers": [
+    "clean-architecture",
+    "clean architecture",
+    "web development clean architecture",
+    "Structure software around the Dependency Rule: source code d",
+    "Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions \"archi"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "clean-code",
+   "domain": "web-development",
+   "source_path": "references/skills/clean-code/INSTRUCTIONS.md",
+   "triggers": [
+    "clean-code",
+    "clean code",
+    "web development clean code",
+    "Write readable, maintainable code through disciplined naming",
+    "Write readable, maintainable code through disciplined naming, small functions, and clean error handling. Use when the user mentions \"clean up this code\", \"this "
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "cold-start-problem",
+   "domain": "business-sales",
+   "source_path": "references/skills/cold-start-problem/INSTRUCTIONS.md",
+   "triggers": [
+    "cold-start-problem",
+    "cold start problem",
+    "business sales cold start problem",
+    "Start and scale networked products using Andrew Chen's \"The ",
+    "Start and scale networked products using Andrew Chen's \"The Cold Start Problem\" framework for network effects. Use when the user mentions \"network effects\", \"ch"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "contagious",
+   "domain": "business-sales",
+   "source_path": "references/skills/contagious/INSTRUCTIONS.md",
+   "triggers": [
+    "contagious",
+    "business sales contagious",
+    "Engineer word-of-mouth and virality using the STEPPS framewo",
+    "Engineer word-of-mouth and virality using the STEPPS framework (Social Currency, Triggers, Emotion, Public, Practical Value, Stories). Use when the user mention"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "continuous-discovery",
+   "domain": "product-design",
+   "source_path": "references/skills/continuous-discovery/INSTRUCTIONS.md",
+   "triggers": [
+    "continuous-discovery",
+    "continuous discovery",
+    "product design continuous discovery",
+    "Build a weekly cadence of customer touchpoints using Opportu",
+    "Build a weekly cadence of customer touchpoints using Opportunity Solution Trees, assumption mapping, and interview snapshots. Use when the user mentions \"contin"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "conversion-optimization",
+   "domain": "business-sales",
+   "source_path": "references/skills/conversion-optimization/INSTRUCTIONS.md",
+   "triggers": [
+    "conversion-optimization",
+    "conversion optimization",
+    "business sales conversion optimization",
+    "Guided journey from a leaking conversion flow - landing page",
+    "Guided journey from a leaking conversion flow - landing page, signup, checkout, or in-app onboarding - to a measured, tested funnel. Orchestrates six skills pha"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "create-app",
+   "domain": "web-development",
+   "source_path": "references/skills/create-app/INSTRUCTIONS.md",
+   "triggers": [
+    "create-app",
+    "create app",
+    "web development create app",
+    "Guided journey from a raw app idea to a validated, cleanly a",
+    "Guided journey from a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence. Orchestrates ten skills phase by phase"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "create-business",
+   "domain": "business-sales",
+   "source_path": "references/skills/create-business/INSTRUCTIONS.md",
+   "triggers": [
+    "create-business",
+    "create business",
+    "business sales create business",
+    "Guided journey from raw idea to a validated, positioned, pri",
+    "Guided journey from raw idea to a validated, positioned, priced business with a chosen beachhead. Orchestrates ten skills phase by phase - jobs-to-be-done, mom-"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "create-website",
+   "domain": "web-development",
+   "source_path": "references/skills/create-website/INSTRUCTIONS.md",
+   "triggers": [
+    "create-website",
+    "create website",
+    "web development create website",
+    "Guided journey from a blank page to a live, high-converting ",
+    "Guided journey from a blank page to a live, high-converting website, built message-first, then design, then conversion. Orchestrates ten skills phase by phase -"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "cro-methodology",
+   "domain": "business-sales",
+   "source_path": "references/skills/cro-methodology/INSTRUCTIONS.md",
+   "triggers": [
+    "cro-methodology",
+    "cro methodology",
+    "business sales cro methodology",
+    "Audit websites and landing pages for conversion issues and d",
+    "Audit websites and landing pages for conversion issues and design evidence-based A/B tests. Use when the user mentions \"landing page isnt converting\", \"conversi"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "crossing-the-chasm",
+   "domain": "business-sales",
+   "source_path": "references/skills/crossing-the-chasm/INSTRUCTIONS.md",
+   "triggers": [
+    "crossing-the-chasm",
+    "crossing the chasm",
+    "business sales crossing the chasm",
+    "Navigate the technology adoption lifecycle from early adopte",
+    "Navigate the technology adoption lifecycle from early adopters to mainstream market. Use when the user mentions \"crossing the chasm\", \"beachhead segment\", \"whol"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "ddia-systems",
+   "domain": "web-development",
+   "source_path": "references/skills/ddia-systems/INSTRUCTIONS.md",
+   "triggers": [
+    "ddia-systems",
+    "ddia systems",
+    "web development ddia systems",
+    "Design data systems by understanding storage engines, replic",
+    "Design data systems by understanding storage engines, replication, partitioning, transactions, and consistency models. Use when the user mentions \"database choi"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "design-code-architecture",
+   "domain": "web-development",
+   "source_path": "references/skills/design-code-architecture/INSTRUCTIONS.md",
+   "triggers": [
+    "design-code-architecture",
+    "design code architecture",
+    "web development design code architecture",
+    "Guided journey from an app idea to a deliberate architecture",
+    "Guided journey from an app idea to a deliberate architecture: boundaries, domain model, data decisions, and resilience, making only the expensive-to-reverse dec"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "design-everyday-things",
+   "domain": "product-design",
+   "source_path": "references/skills/design-everyday-things/INSTRUCTIONS.md",
+   "triggers": [
+    "design-everyday-things",
+    "design everyday things",
+    "product design design everyday things",
+    "Apply foundational design principles: affordances, signifier",
+    "Apply foundational design principles: affordances, signifiers, constraints, feedback, and conceptual models. Use when the user mentions \"why is this confusing\","
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "design-sprint",
+   "domain": "product-design",
+   "source_path": "references/skills/design-sprint/INSTRUCTIONS.md",
+   "triggers": [
+    "design-sprint",
+    "design sprint",
+    "product design design sprint",
+    "Run a structured 5-day process to prototype, test, and valid",
+    "Run a structured 5-day process to prototype, test, and validate product ideas with real users. Use when the user mentions \"design sprint\", \"validate before we b"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "domain-driven-design",
+   "domain": "web-development",
+   "source_path": "references/skills/domain-driven-design/INSTRUCTIONS.md",
+   "triggers": [
+    "domain-driven-design",
+    "domain driven design",
+    "web development domain driven design",
+    "Model software around the business domain using bounded cont",
+    "Model software around the business domain using bounded contexts, aggregates, and ubiquitous language. Use when the user mentions \"domain modeling\", \"bounded co"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "drive-motivation",
+   "domain": "business-sales",
+   "source_path": "references/skills/drive-motivation/INSTRUCTIONS.md",
+   "triggers": [
+    "drive-motivation",
+    "drive motivation",
+    "business sales drive motivation",
+    "Design motivation systems using Autonomy, Mastery, and Purpo",
+    "Design motivation systems using Autonomy, Mastery, and Purpose (AMP) for products and teams. Use when the user mentions \"intrinsic motivation\", \"gamification is"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "good-strategy-bad-strategy",
+   "domain": "business-sales",
+   "source_path": "references/skills/good-strategy-bad-strategy/INSTRUCTIONS.md",
+   "triggers": [
+    "good-strategy-bad-strategy",
+    "good strategy bad strategy",
+    "business sales good strategy bad strategy",
+    "Formulate and audit real strategy using Richard Rumelt's \"Go",
+    "Formulate and audit real strategy using Richard Rumelt's \"Good Strategy Bad Strategy\": an honest diagnosis, a guiding policy, and coherent action instead of goa"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "grow-app",
+   "domain": "product-design",
+   "source_path": "references/skills/grow-app/INSTRUCTIONS.md",
+   "triggers": [
+    "grow-app",
+    "grow app",
+    "product design grow app",
+    "Guided journey from an app people sign up for and then quiet",
+    "Guided journey from an app people sign up for and then quietly abandon to a sealed retention engine with a habit loop, an activated first run, and one metric th"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "grow-business",
+   "domain": "business-sales",
+   "source_path": "references/skills/grow-business/INSTRUCTIONS.md",
+   "triggers": [
+    "grow-business",
+    "grow business",
+    "business sales grow business",
+    "Guided journey from a business with lucky months to a repeat",
+    "Guided journey from a business with lucky months to a repeatable growth engine that produces a forecast. Orchestrates nine skills phase by phase - one-page-mark"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "grow-website",
+   "domain": "business-sales",
+   "source_path": "references/skills/grow-website/INSTRUCTIONS.md",
+   "triggers": [
+    "grow-website",
+    "grow website",
+    "business sales grow website",
+    "Guided journey from a website with traffic it under-converts",
+    "Guided journey from a website with traffic it under-converts to a research-driven growth engine that captures more leads, persuades more buyers, sells a sharper"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "harness-audit",
+   "domain": "web-development",
+   "source_path": "references/skills/harness-audit/INSTRUCTIONS.md",
+   "triggers": [
+    "harness-audit",
+    "harness audit",
+    "web development harness audit",
+    "Audit and harden a repository's AI coding agent harness acro",
+    "Audit and harden a repository's AI coding agent harness across the 6 Software Factory Stations (Intent, Harness, Loop, Graph, Verification, Release) and place i"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "high-output-management",
+   "domain": "business-sales",
+   "source_path": "references/skills/high-output-management/INSTRUCTIONS.md",
+   "triggers": [
+    "high-output-management",
+    "high output management",
+    "business sales high output management",
+    "Manage for output using Grove's \"High Output Management\": a ",
+    "Manage for output using Grove's \"High Output Management\": a manager's output is their organization's output, raised by high-leverage activities. Use when the us"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "high-perf-browser",
+   "domain": "web-development",
+   "source_path": "references/skills/high-perf-browser/INSTRUCTIONS.md",
+   "triggers": [
+    "high-perf-browser",
+    "high perf browser",
+    "web development high perf browser",
+    "Optimize web performance through network protocols, resource",
+    "Optimize web performance through network protocols, resource loading, and browser rendering internals. Use when the user mentions \"my site is slow\", \"Core Web V"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "hooked-ux",
+   "domain": "product-design",
+   "source_path": "references/skills/hooked-ux/INSTRUCTIONS.md",
+   "triggers": [
+    "hooked-ux",
+    "hooked ux",
+    "product design hooked ux",
+    "Design habit-forming product loops using the Hook Model (Tri",
+    "Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions \"users arent coming back\", \"h"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "hundred-million-offers",
+   "domain": "business-sales",
+   "source_path": "references/skills/hundred-million-offers/INSTRUCTIONS.md",
+   "triggers": [
+    "hundred-million-offers",
+    "hundred million offers",
+    "business sales hundred million offers",
+    "Create irresistible offers using the Value Equation, bonus s",
+    "Create irresistible offers using the Value Equation, bonus stacking, risk-reversing guarantees, and ethical scarcity. Use when the user mentions \"grand slam off"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "improve-app",
+   "domain": "product-design",
+   "source_path": "references/skills/improve-app/INSTRUCTIONS.md",
+   "triggers": [
+    "improve-app",
+    "improve app",
+    "product design improve app",
+    "Guided journey from a shipped app that works but feels rough",
+    "Guided journey from a shipped app that works but feels rough to a product that fits the job, flows without friction, reads clearly, and persuades honestly. Orch"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "improve-business",
+   "domain": "business-sales",
+   "source_path": "references/skills/improve-business/INSTRUCTIONS.md",
+   "triggers": [
+    "improve-business",
+    "improve business",
+    "business sales improve business",
+    "Guided journey from a stalled, plateaued business to one wit",
+    "Guided journey from a stalled, plateaued business to one with an honest diagnosis, a working operating rhythm, and offers repriced to real value. Orchestrates e"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "improve-code-quality",
+   "domain": "web-development",
+   "source_path": "references/skills/improve-code-quality/INSTRUCTIONS.md",
+   "triggers": [
+    "improve-code-quality",
+    "improve code quality",
+    "web development improve code quality",
+    "Guided journey from a working-but-untested vibe-coded protot",
+    "Guided journey from a working-but-untested vibe-coded prototype to a production-ready product with tests, clean structure, a business-rules boundary, and resili"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "improve-retention",
+   "domain": "product-design",
+   "source_path": "references/skills/improve-retention/INSTRUCTIONS.md",
+   "triggers": [
+    "improve-retention",
+    "improve retention",
+    "product design improve retention",
+    "Diagnose and fix retention problems using behavior design (B",
+    "Diagnose and fix retention problems using behavior design (B=MAP). Use when the user mentions \"users sign up but dont stick around\", \"activation rate\", \"onboard"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "improve-website",
+   "domain": "business-sales",
+   "source_path": "references/skills/improve-website/INSTRUCTIONS.md",
+   "triggers": [
+    "improve-website",
+    "improve website",
+    "business sales improve website",
+    "Guided journey from a live website that underperforms to a p",
+    "Guided journey from a live website that underperforms to a prioritized, evidence-backed backlog of conversion, usability, message, and speed fixes - each shippe"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "influence-psychology",
+   "domain": "business-sales",
+   "source_path": "references/skills/influence-psychology/INSTRUCTIONS.md",
+   "triggers": [
+    "influence-psychology",
+    "influence psychology",
+    "business sales influence psychology",
+    "Apply the seven principles of ethical persuasion (reciprocit",
+    "Apply the seven principles of ethical persuasion (reciprocity, commitment, social proof, authority, liking, scarcity, unity) to product design, copy, and sales."
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "inspired-product",
+   "domain": "product-design",
+   "source_path": "references/skills/inspired-product/INSTRUCTIONS.md",
+   "triggers": [
+    "inspired-product",
+    "inspired product",
+    "product design inspired product",
+    "Build empowered product teams using discovery and delivery d",
+    "Build empowered product teams using discovery and delivery dual-track. Use when the user mentions \"product discovery\", \"empowered teams\", \"feature factory\", \"op"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "ios-hig-design",
+   "domain": "graphic-design",
+   "source_path": "references/skills/ios-hig-design/INSTRUCTIONS.md",
+   "triggers": [
+    "ios-hig-design",
+    "ios hig design",
+    "graphic design ios hig design",
+    "Design native iOS interfaces following Apple Human Interface",
+    "Design native iOS interfaces following Apple Human Interface Guidelines. Use when the user mentions \"iPhone app\", \"iPad layout\", \"SwiftUI\", \"UIKit\", \"Dynamic Is"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "jobs-to-be-done",
+   "domain": "business-sales",
+   "source_path": "references/skills/jobs-to-be-done/INSTRUCTIONS.md",
+   "triggers": [
+    "jobs-to-be-done",
+    "jobs to be done",
+    "business sales jobs to be done",
+    "Discover what customers truly need by analyzing the \"job\" th",
+    "Discover what customers truly need by analyzing the \"job\" they hire your product to do. Use when the user mentions \"customer discovery\", \"why customers churn\", "
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "lean-analytics",
+   "domain": "business-sales",
+   "source_path": "references/skills/lean-analytics/INSTRUCTIONS.md",
+   "triggers": [
+    "lean-analytics",
+    "lean analytics",
+    "business sales lean analytics",
+    "Choose and audit startup metrics using Croll and Yoskovitz's",
+    "Choose and audit startup metrics using Croll and Yoskovitz's \"Lean Analytics\". Use when the user mentions \"what metrics should we track\", \"KPIs\", \"north star me"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "lean-startup",
+   "domain": "business-sales",
+   "source_path": "references/skills/lean-startup/INSTRUCTIONS.md",
+   "triggers": [
+    "lean-startup",
+    "lean startup",
+    "business sales lean startup",
+    "Design MVPs, validated learning experiments, and pivot-or-pe",
+    "Design MVPs, validated learning experiments, and pivot-or-persevere decisions using Build-Measure-Learn. Use when the user mentions \"MVP scope\", \"validated lear"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "lean-ux",
+   "domain": "product-design",
+   "source_path": "references/skills/lean-ux/INSTRUCTIONS.md",
+   "triggers": [
+    "lean-ux",
+    "lean ux",
+    "product design lean ux",
+    "Apply lean thinking to UX: hypothesis-driven design, collabo",
+    "Apply lean thinking to UX: hypothesis-driven design, collaborative sketching, and rapid experiments instead of heavy deliverables. Use when the user mentions \"L"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "made-to-stick",
+   "domain": "business-sales",
+   "source_path": "references/skills/made-to-stick/INSTRUCTIONS.md",
+   "triggers": [
+    "made-to-stick",
+    "made to stick",
+    "business sales made to stick",
+    "Craft messages that are understood, remembered, and drive ac",
+    "Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use w"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "microinteractions",
+   "domain": "graphic-design",
+   "source_path": "references/skills/microinteractions/INSTRUCTIONS.md",
+   "triggers": [
+    "microinteractions",
+    "graphic design microinteractions",
+    "Design the small details -- triggers, rules, feedback, loops",
+    "Design the small details -- triggers, rules, feedback, loops and modes -- that separate good products from great ones. Use when the user mentions \"microinteract"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "mom-test",
+   "domain": "business-sales",
+   "source_path": "references/skills/mom-test/INSTRUCTIONS.md",
+   "triggers": [
+    "mom-test",
+    "mom test",
+    "business sales mom test",
+    "Talk to customers without leading them using Mom Test rules:",
+    "Talk to customers without leading them using Mom Test rules: discuss their life not your idea, ask about specifics in the past, and talk less. Use when the user"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "monetizing-innovation",
+   "domain": "business-sales",
+   "source_path": "references/skills/monetizing-innovation/INSTRUCTIONS.md",
+   "triggers": [
+    "monetizing-innovation",
+    "monetizing innovation",
+    "business sales monetizing innovation",
+    "Design products and pricing around validated willingness to ",
+    "Design products and pricing around validated willingness to pay, from Ramanujam & Tacke's \"Monetizing Innovation\". Use when the user mentions \"pricing\", \"how mu"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "negotiation",
+   "domain": "business-sales",
+   "source_path": "references/skills/negotiation/INSTRUCTIONS.md",
+   "triggers": [
+    "negotiation",
+    "business sales negotiation",
+    "Prepare and execute negotiations using tactical empathy, cal",
+    "Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. Use when the user mentions \"salary negotiation\", \"contra"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "obviously-awesome",
+   "domain": "business-sales",
+   "source_path": "references/skills/obviously-awesome/INSTRUCTIONS.md",
+   "triggers": [
+    "obviously-awesome",
+    "obviously awesome",
+    "business sales obviously awesome",
+    "Define product positioning by mapping competitive alternativ",
+    "Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentio"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "one-page-marketing",
+   "domain": "business-sales",
+   "source_path": "references/skills/one-page-marketing/INSTRUCTIONS.md",
+   "triggers": [
+    "one-page-marketing",
+    "one page marketing",
+    "business sales one page marketing",
+    "Build a complete marketing plan covering the full customer j",
+    "Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user mentions \"marketing plan\", \"marketing strategy"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "pragmatic-programmer",
+   "domain": "web-development",
+   "source_path": "references/skills/pragmatic-programmer/INSTRUCTIONS.md",
+   "triggers": [
+    "pragmatic-programmer",
+    "pragmatic programmer",
+    "web development pragmatic programmer",
+    "Apply meta-principles of software craftsmanship: DRY, orthog",
+    "Apply meta-principles of software craftsmanship: DRY, orthogonality, tracer bullets, and design by contract. Use when the user mentions \"best practices\", \"pragm"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "predictable-revenue",
+   "domain": "business-sales",
+   "source_path": "references/skills/predictable-revenue/INSTRUCTIONS.md",
+   "triggers": [
+    "predictable-revenue",
+    "predictable revenue",
+    "business sales predictable revenue",
+    "Build a scalable outbound B2B sales machine with specialized",
+    "Build a scalable outbound B2B sales machine with specialized roles (SDR, AE, CSM). Use when the user mentions \"outbound sales\", \"Cold Calling 2.0\", \"cold email "
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "refactoring-patterns",
+   "domain": "web-development",
+   "source_path": "references/skills/refactoring-patterns/INSTRUCTIONS.md",
+   "triggers": [
+    "refactoring-patterns",
+    "refactoring patterns",
+    "web development refactoring patterns",
+    "Apply named refactoring transformations to improve code stru",
+    "Apply named refactoring transformations to improve code structure without changing behavior. Use when the user mentions \"refactor this\", \"code smells\", \"extract"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "refactoring-ui",
+   "domain": "graphic-design",
+   "source_path": "references/skills/refactoring-ui/INSTRUCTIONS.md",
+   "triggers": [
+    "refactoring-ui",
+    "refactoring ui",
+    "graphic design refactoring ui",
+    "Audit and fix visual hierarchy, spacing, color, and depth in",
+    "Audit and fix visual hierarchy, spacing, color, and depth in web UIs. Use when the user mentions \"my UI looks off\" (or amateur/unprofessional), \"fix the design\""
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "release-it",
+   "domain": "web-development",
+   "source_path": "references/skills/release-it/INSTRUCTIONS.md",
+   "triggers": [
+    "release-it",
+    "release it",
+    "web development release it",
+    "Build production-ready systems with stability patterns: circ",
+    "Build production-ready systems with stability patterns: circuit breakers, bulkheads, timeouts, and retry logic. Use when the user mentions \"production outage\", "
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "remove-technical-debt",
+   "domain": "web-development",
+   "source_path": "references/skills/remove-technical-debt/INSTRUCTIONS.md",
+   "triggers": [
+    "remove-technical-debt",
+    "remove technical debt",
+    "web development remove technical debt",
+    "Guided journey from a large aged codebase everyone fears to ",
+    "Guided journey from a large aged codebase everyone fears to touch to one that is safe to change, legible, bounded, and resilient - paid down in place without a "
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "scorecard-marketing",
+   "domain": "business-sales",
+   "source_path": "references/skills/scorecard-marketing/INSTRUCTIONS.md",
+   "triggers": [
+    "scorecard-marketing",
+    "scorecard marketing",
+    "business sales scorecard marketing",
+    "Build quiz and assessment funnels that generate qualified le",
+    "Build quiz and assessment funnels that generate qualified leads at 30-50% conversion. Use when the user mentions \"quiz funnel\", \"scorecard\", \"lead magnet\", \"sco"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "software-design-philosophy",
+   "domain": "web-development",
+   "source_path": "references/skills/software-design-philosophy/INSTRUCTIONS.md",
+   "triggers": [
+    "software-design-philosophy",
+    "software design philosophy",
+    "web development software design philosophy",
+    "Manage software complexity through deep modules, information",
+    "Manage software complexity through deep modules, information hiding, and strategic programming. Use when the user mentions \"module design\", \"API too complex\", \""
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "steve-jobs-design-review",
+   "domain": "product-design",
+   "source_path": "references/skills/steve-jobs-design-review/INSTRUCTIONS.md",
+   "triggers": [
+    "steve-jobs-design-review",
+    "steve jobs design review",
+    "product design steve jobs design review",
+    "Review designs, products, and features with Steve Jobs' stan",
+    "Review designs, products, and features with Steve Jobs' standards: ruthless simplicity, focus, and end-to-end excellence. Use when the user mentions \"Steve Jobs"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "storybrand-messaging",
+   "domain": "business-sales",
+   "source_path": "references/skills/storybrand-messaging/INSTRUCTIONS.md",
+   "triggers": [
+    "storybrand-messaging",
+    "storybrand messaging",
+    "business sales storybrand messaging",
+    "Clarify brand messaging using narrative structure that posit",
+    "Clarify brand messaging using narrative structure that positions the customer as hero. Use when the user mentions \"brand message\", \"website copy\", \"elevator pit"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "system-design",
+   "domain": "web-development",
+   "source_path": "references/skills/system-design/INSTRUCTIONS.md",
+   "triggers": [
+    "system-design",
+    "system design",
+    "web development system design",
+    "Design scalable distributed systems using structured approac",
+    "Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions \"s"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "team-topologies",
+   "domain": "business-sales",
+   "source_path": "references/skills/team-topologies/INSTRUCTIONS.md",
+   "triggers": [
+    "team-topologies",
+    "team topologies",
+    "business sales team topologies",
+    "Organize business and technology teams for fast flow using S",
+    "Organize business and technology teams for fast flow using Skelton & Pais's \"Team Topologies\". Use when the user mentions \"team topologies\", \"Conway's law\", \"pl"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "technical-documentation",
+   "domain": "web-development",
+   "source_path": "references/skills/technical-documentation/INSTRUCTIONS.md",
+   "triggers": [
+    "technical-documentation",
+    "technical documentation",
+    "web development technical documentation",
+    "Audit, write, and improve developer documentation using Goog",
+    "Audit, write, and improve developer documentation using Google's Developer Documentation Style Guide and Technical Writing courses. Use this skill for any docum"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "top-design",
+   "domain": "graphic-design",
+   "source_path": "references/skills/top-design/INSTRUCTIONS.md",
+   "triggers": [
+    "top-design",
+    "top design",
+    "graphic design top design",
+    "Create award-winning, immersive web experiences at the level",
+    "Create award-winning, immersive web experiences at the level of Awwwards-featured agencies. Use when the user mentions \"Awwwards quality\", \"make my site stunnin"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "traction-eos",
+   "domain": "business-sales",
+   "source_path": "references/skills/traction-eos/INSTRUCTIONS.md",
+   "triggers": [
+    "traction-eos",
+    "traction eos",
+    "business sales traction eos",
+    "Implement the Entrepreneurial Operating System (EOS) to alig",
+    "Implement the Entrepreneurial Operating System (EOS) to align vision and execution across a company. Use when the user mentions \"EOS\", \"Entrepreneurial Operatin"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "ux-heuristics",
+   "domain": "product-design",
+   "source_path": "references/skills/ux-heuristics/INSTRUCTIONS.md",
+   "triggers": [
+    "ux-heuristics",
+    "ux heuristics",
+    "product design ux heuristics",
+    "Evaluate and improve interface usability using heuristic ana",
+    "Evaluate and improve interface usability using heuristic analysis. Use when the user mentions \"usability audit\", \"users are confused\", \"form usability\", \"naviga"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "web-typography",
+   "domain": "graphic-design",
+   "source_path": "references/skills/web-typography/INSTRUCTIONS.md",
+   "triggers": [
+    "web-typography",
+    "web typography",
+    "graphic design web typography",
+    "Select, pair, and implement typefaces for web projects. Use ",
+    "Select, pair, and implement typefaces for web projects. Use when the user mentions \"font pairing\", \"which typeface\", \"line height\", \"responsive typography\", \"we"
+   ],
+   "origin": "github"
+  },
+  {
+   "name": "working-with-legacy-code",
+   "domain": "web-development",
+   "source_path": "references/skills/working-with-legacy-code/INSTRUCTIONS.md",
+   "triggers": [
+    "working-with-legacy-code",
+    "working with legacy code",
+    "web development working with legacy code",
+    "Safely change and test untested codebases using Feathers' \"W",
+    "Safely change and test untested codebases using Feathers' \"Working Effectively with Legacy Code\". Use when the user mentions \"legacy code\", \"no tests\", \"unteste"
    ],
    "origin": "github"
   },

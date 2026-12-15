@@ -82,6 +82,36 @@ class RouterRankingTest(unittest.TestCase):
         self.assertEqual((ROOT / "library/github-skills/_licenses" / license_name).read_bytes(),
                          (COPIES["plugin"] / "references/licenses" / license_name).read_bytes())
 
+    def test_wondelai_pack_survives_canonical_portable_synchronization(self):
+        github = json.loads((ROOT / "library/github-skills/INDEX.json").read_text())
+        pack = {s["name"] for s in github if s["repo"] == "wondelai/skills"}
+        self.assertEqual(len(pack), 66)
+        self.assertTrue({"jobs-to-be-done", "refactoring-ui", "design-sprint", "clean-code"} <= pack)
+        self.assertTrue(all(not s["incomplete"] for s in github if s["repo"] == "wondelai/skills"))
+        for directory in COPIES.values():
+            index = json.loads((directory / "references/triggers.json").read_text())
+            self.assertTrue(pack <= {s["name"] for s in index["skills"]})
+        for name in pack:
+            canonical = ROOT / "library/github-skills" / name / "SKILL.md"
+            portable = COPIES["plugin"] / "references/skills" / name / "INSTRUCTIONS.md"
+            self.assertEqual(canonical.read_bytes(), portable.read_bytes())
+            self.assertTrue((canonical.parent / "SOURCE.md").is_file(), name)
+            for companion in canonical.parent.rglob("*.md"):
+                if companion.name == "SKILL.md":
+                    continue
+                target = portable.parent / companion.relative_to(canonical.parent)
+                self.assertEqual(target.read_bytes(), companion.read_bytes(), str(target))
+        license_name = "wondelai__skills__LICENSE"
+        self.assertEqual((ROOT / "library/github-skills/_licenses" / license_name).read_bytes(),
+                         (COPIES["plugin"] / "references/licenses" / license_name).read_bytes())
+
+    def test_wondelai_pack_is_routable_by_its_own_name(self):
+        for copy in COPIES:
+            with self.subTest(copy=copy):
+                self.assertEqual(self.search(copy, "jobs to be done")[0], "jobs-to-be-done")
+                self.assertEqual(self.search(copy, "design sprint")[0], "design-sprint")
+                self.assertEqual(self.search(copy, "refactoring UI visual hierarchy")[0], "refactoring-ui")
+
     def test_indexed_paths_exist(self):
         project = _load(COPIES["project"])
         results = project.search_index(COPIES["project"] / "references" / "triggers.json", "code", min_score=0.0)

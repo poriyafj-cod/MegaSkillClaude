@@ -31317,5 +31317,599 @@
   "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
   "url": "https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/writing-for-agents",
   "incomplete": false
+ },
+ {
+  "name": "37signals-way",
+  "repo": "wondelai/skills",
+  "path": "37signals-way",
+  "license": "MIT",
+  "description": "Build lean, opinionated products using the 37signals philosophy from \"Getting Real\", \"Rework\", and \"Shape Up\". Use when the user mentions \"Getting Real\", \"Rework\", \"Shape Up\", \"37signals\", \"Basecamp method\", \"six-week cycles\", \"fixed time variable scope\", \"appetite vs estimates\", \"betting table\", \"b",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/37signals-way",
+  "incomplete": false
+ },
+ {
+  "name": "architecture-optimization",
+  "repo": "wondelai/skills",
+  "path": "architecture-optimization",
+  "license": "MIT",
+  "description": "Guided journey from a working codebase grown slow and tangled to one measurably fast, cleanly bounded, and readable. Orchestrates eight skills phase by phase - working-with-legacy-code, clean-architecture, software-design-philosophy, refactoring-patterns, system-design, ddia-systems, release-it, pra",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/architecture-optimization",
+  "incomplete": false
+ },
+ {
+  "name": "blue-ocean-strategy",
+  "repo": "wondelai/skills",
+  "path": "blue-ocean-strategy",
+  "license": "MIT",
+  "description": "Create uncontested market space using value innovation instead of competing head-to-head. Use when the user mentions \"blue ocean\", \"red ocean\", \"strategy canvas\", \"ERRC framework\", \"value innovation\", \"non-customers\", \"buyer utility map\", \"the market is too crowded\", \"how do we stand out\", or \"escap",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/blue-ocean-strategy",
+  "incomplete": false
+ },
+ {
+  "name": "clean-architecture",
+  "repo": "wondelai/skills",
+  "path": "clean-architecture",
+  "license": "MIT",
+  "description": "Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions \"architecture layers\", \"dependency rule\", \"ports and adapters (hexagonal)\", \"onion architecture\", \"screaming architecture\", \"where should business",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/clean-architecture",
+  "incomplete": false
+ },
+ {
+  "name": "clean-code",
+  "repo": "wondelai/skills",
+  "path": "clean-code",
+  "license": "MIT",
+  "description": "Write readable, maintainable code through disciplined naming, small functions, and clean error handling. Use when the user mentions \"clean up this code\", \"this function is too long\", \"code smells\", \"naming conventions\", \"boy scout rule\", \"single responsibility\", or \"unit test quality\". Also trigger ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/clean-code",
+  "incomplete": false
+ },
+ {
+  "name": "cold-start-problem",
+  "repo": "wondelai/skills",
+  "path": "cold-start-problem",
+  "license": "MIT",
+  "description": "Start and scale networked products using Andrew Chen's \"The Cold Start Problem\" framework for network effects. Use when the user mentions \"network effects\", \"chicken and egg\", \"cold start\", \"two-sided marketplace\", \"atomic network\", \"hard side\", \"liquidity\", \"critical mass\", \"invite-only launch\", \"h",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/cold-start-problem",
+  "incomplete": false
+ },
+ {
+  "name": "contagious",
+  "repo": "wondelai/skills",
+  "path": "contagious",
+  "license": "MIT",
+  "description": "Engineer word-of-mouth and virality using the STEPPS framework (Social Currency, Triggers, Emotion, Public, Practical Value, Stories). Use when the user mentions \"go viral\", \"word of mouth\", \"shareable content\", \"social currency\", \"why people share\", \"referral program\", \"nobody is sharing it\", or \"m",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/contagious",
+  "incomplete": false
+ },
+ {
+  "name": "continuous-discovery",
+  "repo": "wondelai/skills",
+  "path": "continuous-discovery",
+  "license": "MIT",
+  "description": "Build a weekly cadence of customer touchpoints using Opportunity Solution Trees, assumption mapping, and interview snapshots. Use when the user mentions \"continuous discovery\", \"opportunity solution tree\", \"weekly interviews\", \"assumption testing\", \"discovery habits\", \"product trio\", \"outcome-based ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/continuous-discovery",
+  "incomplete": false
+ },
+ {
+  "name": "conversion-optimization",
+  "repo": "wondelai/skills",
+  "path": "conversion-optimization",
+  "license": "MIT",
+  "description": "Guided journey from a leaking conversion flow - landing page, signup, checkout, or in-app onboarding - to a measured, tested funnel. Orchestrates six skills phase by phase - lean-analytics, cro-methodology, storybrand-messaging, hundred-million-offers, influence-psychology, design-everyday-things - ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/conversion-optimization",
+  "incomplete": false
+ },
+ {
+  "name": "create-app",
+  "repo": "wondelai/skills",
+  "path": "create-app",
+  "license": "MIT",
+  "description": "Guided journey from a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence. Orchestrates ten skills phase by phase - lean-startup, design-sprint, clean-architecture, domain-driven-design, clean-code, pragmatic-programmer, system-design, ios-hig-design, 3",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/create-app",
+  "incomplete": false
+ },
+ {
+  "name": "create-business",
+  "repo": "wondelai/skills",
+  "path": "create-business",
+  "license": "MIT",
+  "description": "Guided journey from raw idea to a validated, positioned, priced business with a chosen beachhead. Orchestrates ten skills phase by phase - jobs-to-be-done, mom-test, design-sprint, lean-startup, good-strategy-bad-strategy, blue-ocean-strategy, obviously-awesome, hundred-million-offers, monetizing-in",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/create-business",
+  "incomplete": false
+ },
+ {
+  "name": "create-website",
+  "repo": "wondelai/skills",
+  "path": "create-website",
+  "license": "MIT",
+  "description": "Guided journey from a blank page to a live, high-converting website, built message-first, then design, then conversion. Orchestrates ten skills phase by phase - one-page-marketing, storybrand-messaging, made-to-stick, top-design, web-typography, refactoring-ui, ux-heuristics, cro-methodology, scorec",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/create-website",
+  "incomplete": false
+ },
+ {
+  "name": "cro-methodology",
+  "repo": "wondelai/skills",
+  "path": "cro-methodology",
+  "license": "MIT",
+  "description": "Audit websites and landing pages for conversion issues and design evidence-based A/B tests. Use when the user mentions \"landing page isnt converting\", \"conversion rate\", \"A/B test\", \"why visitors leave\", \"objection handling\", \"bounce rate\", \"conversion funnel\", \"increase signups\", or \"people add to ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/cro-methodology",
+  "incomplete": false
+ },
+ {
+  "name": "crossing-the-chasm",
+  "repo": "wondelai/skills",
+  "path": "crossing-the-chasm",
+  "license": "MIT",
+  "description": "Navigate the technology adoption lifecycle from early adopters to mainstream market. Use when the user mentions \"crossing the chasm\", \"beachhead segment\", \"whole product\", \"early adopters vs mainstream\", \"tech go-to-market\", \"bowling pin strategy\", \"technology adoption lifecycle\", \"pragmatist buyers",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/crossing-the-chasm",
+  "incomplete": false
+ },
+ {
+  "name": "ddia-systems",
+  "repo": "wondelai/skills",
+  "path": "ddia-systems",
+  "license": "MIT",
+  "description": "Design data systems by understanding storage engines, replication, partitioning, transactions, and consistency models. Use when the user mentions \"database choice\", \"which database should I use\", \"SQL or NoSQL\", \"replication lag\", \"partitioning strategy\", \"consistency vs availability\", \"stream proce",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/ddia-systems",
+  "incomplete": false
+ },
+ {
+  "name": "design-code-architecture",
+  "repo": "wondelai/skills",
+  "path": "design-code-architecture",
+  "license": "MIT",
+  "description": "Guided journey from an app idea to a deliberate architecture: boundaries, domain model, data decisions, and resilience, making only the expensive-to-reverse decisions and deferring the rest. Orchestrates eight skills phase by phase - clean-architecture, domain-driven-design, system-design, ddia-syst",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/design-code-architecture",
+  "incomplete": false
+ },
+ {
+  "name": "design-everyday-things",
+  "repo": "wondelai/skills",
+  "path": "design-everyday-things",
+  "license": "MIT",
+  "description": "Apply foundational design principles: affordances, signifiers, constraints, feedback, and conceptual models. Use when the user mentions \"why is this confusing\", \"affordance\", \"error prevention\", \"discoverability\", \"human-centered design\", \"mental model\", \"mapping\", \"seven stages of action\", \"users k",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/design-everyday-things",
+  "incomplete": false
+ },
+ {
+  "name": "design-sprint",
+  "repo": "wondelai/skills",
+  "path": "design-sprint",
+  "license": "MIT",
+  "description": "Run a structured 5-day process to prototype, test, and validate product ideas with real users. Use when the user mentions \"design sprint\", \"validate before we build\", \"rapid prototype\", \"test with users\", or \"should we build this\". Also trigger when a team is stuck in endless debate over a high-stak",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/design-sprint",
+  "incomplete": false
+ },
+ {
+  "name": "domain-driven-design",
+  "repo": "wondelai/skills",
+  "path": "domain-driven-design",
+  "license": "MIT",
+  "description": "Model software around the business domain using bounded contexts, aggregates, and ubiquitous language. Use when the user mentions \"domain modeling\", \"bounded context\", \"aggregate root\", \"ubiquitous language\", \"anti-corruption layer\", \"context mapping\", \"domain events\", \"strategic design\", \"the code ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/domain-driven-design",
+  "incomplete": false
+ },
+ {
+  "name": "drive-motivation",
+  "repo": "wondelai/skills",
+  "path": "drive-motivation",
+  "license": "MIT",
+  "description": "Design motivation systems using Autonomy, Mastery, and Purpose (AMP) for products and teams. Use when the user mentions \"intrinsic motivation\", \"gamification isnt working\", \"rewards arent working\", \"autonomy\", \"mastery\", \"purpose-driven\", \"my team is disengaged\", or \"how do I motivate people\". Also ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/drive-motivation",
+  "incomplete": false
+ },
+ {
+  "name": "good-strategy-bad-strategy",
+  "repo": "wondelai/skills",
+  "path": "good-strategy-bad-strategy",
+  "license": "MIT",
+  "description": "Formulate and audit real strategy using Richard Rumelt's \"Good Strategy Bad Strategy\": an honest diagnosis, a guiding policy, and coherent action instead of goals, vision, and wishful thinking. Use when the user mentions \"good strategy bad strategy\", \"strategy kernel\", \"diagnosis guiding policy cohe",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/good-strategy-bad-strategy",
+  "incomplete": false
+ },
+ {
+  "name": "grow-app",
+  "repo": "wondelai/skills",
+  "path": "grow-app",
+  "license": "MIT",
+  "description": "Guided journey from an app people sign up for and then quietly abandon to a sealed retention engine with a habit loop, an activated first run, and one metric the whole team trusts. Orchestrates eight skills phase by phase - hooked-ux, improve-retention, continuous-discovery, lean-ux, inspired-produc",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/grow-app",
+  "incomplete": false
+ },
+ {
+  "name": "grow-business",
+  "repo": "wondelai/skills",
+  "path": "grow-business",
+  "license": "MIT",
+  "description": "Guided journey from a business with lucky months to a repeatable growth engine that produces a forecast. Orchestrates nine skills phase by phase - one-page-marketing, hundred-million-offers, predictable-revenue, contagious, influence-psychology, crossing-the-chasm, cold-start-problem, lean-analytics",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/grow-business",
+  "incomplete": false
+ },
+ {
+  "name": "grow-website",
+  "repo": "wondelai/skills",
+  "path": "grow-website",
+  "license": "MIT",
+  "description": "Guided journey from a website with traffic it under-converts to a research-driven growth engine that captures more leads, persuades more buyers, sells a sharper offer, and earns referrals. Orchestrates eight skills phase by phase - cro-methodology, scorecard-marketing, storybrand-messaging, made-to-",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/grow-website",
+  "incomplete": false
+ },
+ {
+  "name": "harness-audit",
+  "repo": "wondelai/skills",
+  "path": "harness-audit",
+  "license": "MIT",
+  "description": "Audit and harden a repository's AI coding agent harness across the 6 Software Factory Stations (Intent, Harness, Loop, Graph, Verification, Release) and place it on the Autonomy Ladder (Level 0–5). Use when you need to: (1) audit a repo's readiness for Claude Code, Codex, or Cursor using `@wondelai/",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/harness-audit",
+  "incomplete": false
+ },
+ {
+  "name": "high-output-management",
+  "repo": "wondelai/skills",
+  "path": "high-output-management",
+  "license": "MIT",
+  "description": "Manage for output using Grove's \"High Output Management\": a manager's output is their organization's output, raised by high-leverage activities. Use when the user mentions \"high output management\", \"managerial leverage\", \"one-on-ones\", \"1:1 agenda\", \"OKRs\", \"performance review\", \"task-relevant matur",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/high-output-management",
+  "incomplete": false
+ },
+ {
+  "name": "high-perf-browser",
+  "repo": "wondelai/skills",
+  "path": "high-perf-browser",
+  "license": "MIT",
+  "description": "Optimize web performance through network protocols, resource loading, and browser rendering internals. Use when the user mentions \"my site is slow\", \"Core Web Vitals\", \"HTTP/2 or HTTP/3\", \"resource hints\", \"network latency\", \"render blocking\", \"TCP/TLS optimization\", \"service worker\", \"Cache-Control",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/high-perf-browser",
+  "incomplete": false
+ },
+ {
+  "name": "hooked-ux",
+  "repo": "wondelai/skills",
+  "path": "hooked-ux",
+  "license": "MIT",
+  "description": "Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions \"users arent coming back\", \"habit formation\", \"engagement loops\", \"habit zone\", or \"the manipulation matrix\". Also trigger when designing notification or re-engagement s",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/hooked-ux",
+  "incomplete": false
+ },
+ {
+  "name": "hundred-million-offers",
+  "repo": "wondelai/skills",
+  "path": "hundred-million-offers",
+  "license": "MIT",
+  "description": "Create irresistible offers using the Value Equation, bonus stacking, risk-reversing guarantees, and ethical scarcity. Use when the user mentions \"grand slam offer\", \"make my offer more compelling\", \"what bonuses should I add\", \"guarantee strategy\", \"offer naming\", or \"people say its too expensive\". ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/hundred-million-offers",
+  "incomplete": false
+ },
+ {
+  "name": "improve-app",
+  "repo": "wondelai/skills",
+  "path": "improve-app",
+  "license": "MIT",
+  "description": "Guided journey from a shipped app that works but feels rough to a product that fits the job, flows without friction, reads clearly, and persuades honestly. Orchestrates nine skills phase by phase - jobs-to-be-done, ux-heuristics, design-everyday-things, refactoring-ui, microinteractions, made-to-sti",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/improve-app",
+  "incomplete": false
+ },
+ {
+  "name": "improve-business",
+  "repo": "wondelai/skills",
+  "path": "improve-business",
+  "license": "MIT",
+  "description": "Guided journey from a stalled, plateaued business to one with an honest diagnosis, a working operating rhythm, and offers repriced to real value. Orchestrates eight skills phase by phase - good-strategy-bad-strategy, traction-eos, high-output-management, team-topologies, drive-motivation, lean-analy",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/improve-business",
+  "incomplete": false
+ },
+ {
+  "name": "improve-code-quality",
+  "repo": "wondelai/skills",
+  "path": "improve-code-quality",
+  "license": "MIT",
+  "description": "Guided journey from a working-but-untested vibe-coded prototype to a production-ready product with tests, clean structure, a business-rules boundary, and resilience at scale. Orchestrates nine skills phase by phase - working-with-legacy-code, clean-code, refactoring-patterns, software-design-philoso",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/improve-code-quality",
+  "incomplete": false
+ },
+ {
+  "name": "improve-retention",
+  "repo": "wondelai/skills",
+  "path": "improve-retention",
+  "license": "MIT",
+  "description": "Diagnose and fix retention problems using behavior design (B=MAP). Use when the user mentions \"users sign up but dont stick around\", \"activation rate\", \"onboarding friction\", \"retention metrics\", \"why users dont complete\", \"churn analysis\", or \"aha moment\". Also trigger when analyzing cohort retenti",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/improve-retention",
+  "incomplete": false
+ },
+ {
+  "name": "improve-website",
+  "repo": "wondelai/skills",
+  "path": "improve-website",
+  "license": "MIT",
+  "description": "Guided journey from a live website that underperforms to a prioritized, evidence-backed backlog of conversion, usability, message, and speed fixes - each shipped as a testable experiment. Orchestrates eight skills phase by phase - cro-methodology, ux-heuristics, refactoring-ui, web-typography, story",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/improve-website",
+  "incomplete": false
+ },
+ {
+  "name": "influence-psychology",
+  "repo": "wondelai/skills",
+  "path": "influence-psychology",
+  "license": "MIT",
+  "description": "Apply the seven principles of ethical persuasion (reciprocity, commitment, social proof, authority, liking, scarcity, unity) to product design, copy, and sales. Use when the user mentions \"social proof\", \"persuasive copy\", \"why users dont convert\", \"ethical persuasion\", \"reciprocity\", \"scarcity tact",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/influence-psychology",
+  "incomplete": false
+ },
+ {
+  "name": "inspired-product",
+  "repo": "wondelai/skills",
+  "path": "inspired-product",
+  "license": "MIT",
+  "description": "Build empowered product teams using discovery and delivery dual-track. Use when the user mentions \"product discovery\", \"empowered teams\", \"feature factory\", \"opportunity assessment\", \"product vision\", \"product strategy\", \"what should we build\", or \"our roadmap is just a feature list\". Also trigger w",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/inspired-product",
+  "incomplete": false
+ },
+ {
+  "name": "ios-hig-design",
+  "repo": "wondelai/skills",
+  "path": "ios-hig-design",
+  "license": "MIT",
+  "description": "Design native iOS interfaces following Apple Human Interface Guidelines. Use when the user mentions \"iPhone app\", \"iPad layout\", \"SwiftUI\", \"UIKit\", \"Dynamic Island\", \"safe areas\", \"HIG compliance\", \"SF Symbols\", \"haptic feedback\", \"iOS accessibility\", \"make my app feel native\", or \"follow Apple des",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/ios-hig-design",
+  "incomplete": false
+ },
+ {
+  "name": "jobs-to-be-done",
+  "repo": "wondelai/skills",
+  "path": "jobs-to-be-done",
+  "license": "MIT",
+  "description": "Discover what customers truly need by analyzing the \"job\" they hire your product to do. Use when the user mentions \"customer discovery\", \"why customers churn\", \"what job does this solve\", \"competing against luck\", \"product-market fit\", \"switching behavior\", \"milkshake moment\", or \"functional vs emot",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/jobs-to-be-done",
+  "incomplete": false
+ },
+ {
+  "name": "lean-analytics",
+  "repo": "wondelai/skills",
+  "path": "lean-analytics",
+  "license": "MIT",
+  "description": "Choose and audit startup metrics using Croll and Yoskovitz's \"Lean Analytics\". Use when the user mentions \"what metrics should we track\", \"KPIs\", \"north star metric\", \"One Metric That Matters (OMTM)\", \"vanity metrics\", \"analytics dashboard\", \"DAU/MAU\", \"churn benchmark\", or \"measure product-market f",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/lean-analytics",
+  "incomplete": false
+ },
+ {
+  "name": "lean-startup",
+  "repo": "wondelai/skills",
+  "path": "lean-startup",
+  "license": "MIT",
+  "description": "Design MVPs, validated learning experiments, and pivot-or-persevere decisions using Build-Measure-Learn. Use when the user mentions \"MVP scope\", \"validated learning\", \"pivot or persevere\", \"vanity metrics\", \"test assumptions\", \"innovation accounting\", \"build-measure-learn\", \"minimum viable experimen",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/lean-startup",
+  "incomplete": false
+ },
+ {
+  "name": "lean-ux",
+  "repo": "wondelai/skills",
+  "path": "lean-ux",
+  "license": "MIT",
+  "description": "Apply lean thinking to UX: hypothesis-driven design, collaborative sketching, and rapid experiments instead of heavy deliverables. Use when the user mentions \"Lean UX\", \"design hypothesis\", \"outcome over output\", \"design studio method\", \"assumption mapping\", \"lightweight research\", \"too much design ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/lean-ux",
+  "incomplete": false
+ },
+ {
+  "name": "made-to-stick",
+  "repo": "wondelai/skills",
+  "path": "made-to-stick",
+  "license": "MIT",
+  "description": "Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use when the user mentions \"make it memorable\", \"no one remembers our pitch\", \"tagline\", \"value proposition\", \"why the message isnt landing\", \"cu",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/made-to-stick",
+  "incomplete": false
+ },
+ {
+  "name": "microinteractions",
+  "repo": "wondelai/skills",
+  "path": "microinteractions",
+  "license": "MIT",
+  "description": "Design the small details -- triggers, rules, feedback, loops and modes -- that separate good products from great ones. Use when the user mentions \"microinteraction\", \"button feedback\", \"loading state\", \"toggle design\", \"animation detail\", \"state transitions\", \"input feedback\", \"the interface feels d",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/microinteractions",
+  "incomplete": false
+ },
+ {
+  "name": "mom-test",
+  "repo": "wondelai/skills",
+  "path": "mom-test",
+  "license": "MIT",
+  "description": "Talk to customers without leading them using Mom Test rules: discuss their life not your idea, ask about specifics in the past, and talk less. Use when the user mentions \"customer interviews\", \"validate my idea\", \"users say they want it but dont buy\", \"leading questions\", \"The Mom Test\", \"customer f",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/mom-test",
+  "incomplete": false
+ },
+ {
+  "name": "monetizing-innovation",
+  "repo": "wondelai/skills",
+  "path": "monetizing-innovation",
+  "license": "MIT",
+  "description": "Design products and pricing around validated willingness to pay, from Ramanujam & Tacke's \"Monetizing Innovation\". Use when the user mentions \"pricing\", \"how much should we charge\", \"willingness to pay\", \"pricing page\", \"packaging\", \"freemium vs free trial\", \"are we leaving money on the table\", \"nob",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/monetizing-innovation",
+  "incomplete": false
+ },
+ {
+  "name": "negotiation",
+  "repo": "wondelai/skills",
+  "path": "negotiation",
+  "license": "MIT",
+  "description": "Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. Use when the user mentions \"salary negotiation\", \"contract terms\", \"handling objections\", \"mirroring and labeling\", \"difficult conversation\", \"deal terms\", \"BATNA\", \"anchoring\", \"how do I ask for ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/negotiation",
+  "incomplete": false
+ },
+ {
+  "name": "obviously-awesome",
+  "repo": "wondelai/skills",
+  "path": "obviously-awesome",
+  "license": "MIT",
+  "description": "Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions \"positioning\", \"competitive alternatives\", \"how to position\", \"market category\", \"positioning canvas\", \"repositioning\", \"category creatio",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/obviously-awesome",
+  "incomplete": false
+ },
+ {
+  "name": "one-page-marketing",
+  "repo": "wondelai/skills",
+  "path": "one-page-marketing",
+  "license": "MIT",
+  "description": "Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user mentions \"marketing plan\", \"marketing strategy\", \"target market\", \"USP\", \"lead nurture\", \"customer lifetime value\", \"PVP Index\", or \"I dont know where to start with marketing\". Also trig",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/one-page-marketing",
+  "incomplete": false
+ },
+ {
+  "name": "pragmatic-programmer",
+  "repo": "wondelai/skills",
+  "path": "pragmatic-programmer",
+  "license": "MIT",
+  "description": "Apply meta-principles of software craftsmanship: DRY, orthogonality, tracer bullets, and design by contract. Use when the user mentions \"best practices\", \"pragmatic approach\", \"broken windows\", \"tracer bullet\", \"software craftsmanship\", \"avoid technical debt\", \"code ownership\", or \"how do I become a",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/pragmatic-programmer",
+  "incomplete": false
+ },
+ {
+  "name": "predictable-revenue",
+  "repo": "wondelai/skills",
+  "path": "predictable-revenue",
+  "license": "MIT",
+  "description": "Build a scalable outbound B2B sales machine with specialized roles (SDR, AE, CSM). Use when the user mentions \"outbound sales\", \"Cold Calling 2.0\", \"cold email sequences\", \"sales pipeline\", \"SDR process\", \"sales development\", \"build an outbound sales team\", or \"fill my pipeline\". Also trigger when s",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/predictable-revenue",
+  "incomplete": false
+ },
+ {
+  "name": "refactoring-patterns",
+  "repo": "wondelai/skills",
+  "path": "refactoring-patterns",
+  "license": "MIT",
+  "description": "Apply named refactoring transformations to improve code structure without changing behavior. Use when the user mentions \"refactor this\", \"code smells\", \"extract method\", \"replace conditional\", \"technical debt\", \"move method\", \"inline variable\", \"decompose conditional\", or \"clean up this messy code\".",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/refactoring-patterns",
+  "incomplete": false
+ },
+ {
+  "name": "refactoring-ui",
+  "repo": "wondelai/skills",
+  "path": "refactoring-ui",
+  "license": "MIT",
+  "description": "Audit and fix visual hierarchy, spacing, color, and depth in web UIs. Use when the user mentions \"my UI looks off\" (or amateur/unprofessional), \"fix the design\", \"Tailwind styling\", \"color palette\", \"visual hierarchy\", \"design system\", \"spacing scale\", or \"component styling\". Also trigger when build",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/refactoring-ui",
+  "incomplete": false
+ },
+ {
+  "name": "release-it",
+  "repo": "wondelai/skills",
+  "path": "release-it",
+  "license": "MIT",
+  "description": "Build production-ready systems with stability patterns: circuit breakers, bulkheads, timeouts, and retry logic. Use when the user mentions \"production outage\", \"circuit breaker\", \"deployment pipeline\", \"chaos engineering\", \"retry storm\", \"health checks\", \"my service keeps crashing\", \"prevent cascadi",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/release-it",
+  "incomplete": false
+ },
+ {
+  "name": "remove-technical-debt",
+  "repo": "wondelai/skills",
+  "path": "remove-technical-debt",
+  "license": "MIT",
+  "description": "Guided journey from a large aged codebase everyone fears to touch to one that is safe to change, legible, bounded, and resilient - paid down in place without a rewrite. Orchestrates eight skills phase by phase - working-with-legacy-code, refactoring-patterns, clean-code, software-design-philosophy, ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/remove-technical-debt",
+  "incomplete": false
+ },
+ {
+  "name": "scorecard-marketing",
+  "repo": "wondelai/skills",
+  "path": "scorecard-marketing",
+  "license": "MIT",
+  "description": "Build quiz and assessment funnels that generate qualified leads at 30-50% conversion. Use when the user mentions \"quiz funnel\", \"scorecard\", \"lead magnet\", \"score-based segmentation\", or \"lead qualification\". Also trigger when designing self-assessment tools, building calculators or graders for mark",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/scorecard-marketing",
+  "incomplete": false
+ },
+ {
+  "name": "software-design-philosophy",
+  "repo": "wondelai/skills",
+  "path": "software-design-philosophy",
+  "license": "MIT",
+  "description": "Manage software complexity through deep modules, information hiding, and strategic programming. Use when the user mentions \"module design\", \"API too complex\", \"shallow class\", \"complexity budget\", \"strategic vs tactical\", \"deep module\", \"information leakage\", \"pass-through method\", \"this code is ove",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/software-design-philosophy",
+  "incomplete": false
+ },
+ {
+  "name": "steve-jobs-design-review",
+  "repo": "wondelai/skills",
+  "path": "steve-jobs-design-review",
+  "license": "MIT",
+  "description": "Review designs, products, and features with Steve Jobs' standards: ruthless simplicity, focus, and end-to-end excellence. Use when the user mentions \"Steve Jobs review\", \"design review\", \"product review\", \"what would Steve do\", \"insanely great\", \"this feels too complicated\", \"too many features\", \"pr",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/steve-jobs-design-review",
+  "incomplete": false
+ },
+ {
+  "name": "storybrand-messaging",
+  "repo": "wondelai/skills",
+  "path": "storybrand-messaging",
+  "license": "MIT",
+  "description": "Clarify brand messaging using narrative structure that positions the customer as hero. Use when the user mentions \"brand message\", \"website copy\", \"elevator pitch\", \"one-liner\", \"brand script\", \"StoryBrand framework\", \"customer as hero\", or \"my messaging isnt resonating\". Also trigger when rewriting",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/storybrand-messaging",
+  "incomplete": false
+ },
+ {
+  "name": "system-design",
+  "repo": "wondelai/skills",
+  "path": "system-design",
+  "license": "MIT",
+  "description": "Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions \"system design\", \"scale this\", \"high availability\", \"rate limiter\", \"design a URL shortener\", \"design Twitter\", \"design Uber\", \"design a news ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/system-design",
+  "incomplete": false
+ },
+ {
+  "name": "team-topologies",
+  "repo": "wondelai/skills",
+  "path": "team-topologies",
+  "license": "MIT",
+  "description": "Organize business and technology teams for fast flow using Skelton & Pais's \"Team Topologies\". Use when the user mentions \"team topologies\", \"Conway's law\", \"platform team\", \"stream-aligned team\", \"team boundaries\", \"cognitive load\", \"how should we split teams\", \"who owns this service\", \"team depend",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/team-topologies",
+  "incomplete": false
+ },
+ {
+  "name": "technical-documentation",
+  "repo": "wondelai/skills",
+  "path": "technical-documentation",
+  "license": "MIT",
+  "description": "Audit, write, and improve developer documentation using Google's Developer Documentation Style Guide and Technical Writing courses. Use this skill for any documentation work, even when the user names no style guide: \"audit our docs\", \"review this README\", \"write a README\", \"getting started guide\", \"",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/technical-documentation",
+  "incomplete": false
+ },
+ {
+  "name": "top-design",
+  "repo": "wondelai/skills",
+  "path": "top-design",
+  "license": "MIT",
+  "description": "Create award-winning, immersive web experiences at the level of Awwwards-featured agencies. Use when the user mentions \"Awwwards quality\", \"make my site stunning\", \"scroll animations\", \"parallax storytelling\", \"cinematic web design\", \"portfolio site\", or \"brand experience\". Also trigger when elevati",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/top-design",
+  "incomplete": false
+ },
+ {
+  "name": "traction-eos",
+  "repo": "wondelai/skills",
+  "path": "traction-eos",
+  "license": "MIT",
+  "description": "Implement the Entrepreneurial Operating System (EOS) to align vision and execution across a company. Use when the user mentions \"EOS\", \"Entrepreneurial Operating System\", \"V/TO\", \"quarterly rocks\", \"Level 10 meetings\", \"accountability chart\", \"IDS process\", \"my company feels chaotic\", \"we keep havin",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/traction-eos",
+  "incomplete": false
+ },
+ {
+  "name": "ux-heuristics",
+  "repo": "wondelai/skills",
+  "path": "ux-heuristics",
+  "license": "MIT",
+  "description": "Evaluate and improve interface usability using heuristic analysis. Use when the user mentions \"usability audit\", \"users are confused\", \"form usability\", \"navigation problems\", \"Nielsen heuristics\", \"cognitive walkthrough\", or \"is this easy to use\". Also trigger when reviewing a design for usability ",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/ux-heuristics",
+  "incomplete": false
+ },
+ {
+  "name": "web-typography",
+  "repo": "wondelai/skills",
+  "path": "web-typography",
+  "license": "MIT",
+  "description": "Select, pair, and implement typefaces for web projects. Use when the user mentions \"font pairing\", \"which typeface\", \"line height\", \"responsive typography\", \"web font loading\", \"type hierarchy\", \"variable fonts\", \"FOUT/FOIT\", \"typographic scale\", or \"the text is hard to read\". Also trigger when choo",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/web-typography",
+  "incomplete": false
+ },
+ {
+  "name": "working-with-legacy-code",
+  "repo": "wondelai/skills",
+  "path": "working-with-legacy-code",
+  "license": "MIT",
+  "description": "Safely change and test untested codebases using Feathers' \"Working Effectively with Legacy Code\". Use when the user mentions \"legacy code\", \"no tests\", \"untested codebase\", \"how do I test this\", \"seams\", \"characterization tests\", \"golden master\", \"sprout method\", \"afraid to change this code\", \"monst",
+  "url": "https://github.com/wondelai/skills/tree/HEAD/working-with-legacy-code",
+  "incomplete": false
  }
 ]
