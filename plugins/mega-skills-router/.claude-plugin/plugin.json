@@ -1,0 +1,10 @@
+{
+  "name": "mega-skills-router",
+  "version": "1.0.1",
+  "description": "Routes Persian, Finglish and English requests to the relevant skills among 6,086 (3,000 PSK skills, 9 curated project skills and 3,077 MIT-licensed GitHub skills) through 15 domain indexes and 30,413 triggers, loading only the matched skills.",
+  "author": { "name": "Puria Salimi" },
+  "homepage": "https://github.com/salimipuria-blip/MegaSkillClaude",
+  "repository": "https://github.com/salimipuria-blip/MegaSkillClaude",
+  "license": "MIT",
+  "keywords": ["skills", "router", "persian", "farsi", "productivity"]
+}

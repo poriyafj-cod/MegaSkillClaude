@@ -87,3 +87,7 @@ done
 - `ux-heuristics`
 - `web-typography`
 - `working-with-legacy-code`
+
+## Upstream agent-skill ecosystem
+
+Eight commit-pinned GitHub source snapshots (archives, checksums, manifest, and extraction instructions) are cataloged in [`upstreams/agent-skill-repositories/README.md`](upstreams/agent-skill-repositories/README.md). They are kept separate from active skills and are not auto-installed or executed.
