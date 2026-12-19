@@ -1,0 +1,28 @@
+{
+  "name": "mostafa-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "مصطفی — پورتفولیوی مدلینگ (سایت استاتیک بدون بیلد، سه‌بعدی و RTL)",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/verify.mjs",
+    "verify": "node scripts/verify.mjs",
+    "smoke": "node scripts/dom-smoke.mjs",
+    "test": "node scripts/verify.mjs && node scripts/dom-smoke.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "keywords": [
+    "portfolio",
+    "model",
+    "rtl",
+    "persian",
+    "static-site",
+    "3d"
+  ],
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "jsdom": "^30.1.3"
+  }
+}

@@ -1,0 +1,104 @@
+/* ==========================================================================
+   MOSTAFA — Design Tokens v1 · "Midnight Portrait"
+   Contract: storefronts/design-system/MASTER.md
+   3 brand colours (night ink · bone light · bronze accent) + one status colour.
+   Nothing in base.css / site.css / 3d.css may hard-code a colour, radius or duration.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("../fonts/Vazirmatn-variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Mostafa Latin";
+  src: url("../fonts/Anton-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+
+:root {
+  /* ---------- 1. Surface ramp ---------- */
+  --bg: #0a0a0c;
+  --surface: #121216;
+  --surface-2: #191920;
+  --surface-3: #212129;
+  --fg: #f4f1ea;
+  --fg-muted: #b3aea4;
+  --fg-subtle: #7c7872;
+
+  /* ---------- 2. The single accent (bronze / studio light) ---------- */
+  --accent: #d9a24a;
+  --accent-strong: #f0bc68;
+  --on-accent: #0a0a0c;
+  --accent-soft: rgba(217, 162, 74, 0.14);
+
+  /* ---------- 3. Lines, fills, glass ---------- */
+  --border: #2a2a33;
+  --border-strong: #3a3a46;
+  --ring: #f0bc68;
+  --glass: rgba(18, 18, 22, 0.72);
+  --scrim: rgba(6, 6, 8, 0.72);
+
+  /* ---------- 4. Status ---------- */
+  --good: #57c08a;
+  --warn: #e6b567;
+  --bad: #e08a80;
+
+  /* ---------- 5. Geometry ---------- */
+  --radius: 18px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+  --space: 16px;
+  --maxw: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --section: clamp(56px, 8vw, 116px);
+
+  /* ---------- 6. Type ---------- */
+  --font: "Vazirmatn", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Vazirmatn", system-ui, sans-serif;
+  --font-latin: "Mostafa Latin", "Arial Narrow", sans-serif;
+
+  --fs-hero: clamp(2.4rem, 6vw, 5rem);
+  --fs-h2: clamp(1.5rem, 3vw, 2.5rem);
+  --fs-h3: clamp(1.1rem, 1.6vw, 1.35rem);
+  --fs-body: 1rem;
+  --fs-label: 0.8125rem;
+  --lh-hero: 1.05;
+  --lh-body: 1.85;
+
+  /* ---------- 7. Depth ---------- */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-2: 0 18px 40px -22px rgba(0, 0, 0, 0.9);
+  --shadow-3: 0 40px 90px -40px rgba(0, 0, 0, 0.95);
+  --glow: 0 0 0 1px rgba(240, 188, 104, 0.35), 0 24px 70px -30px rgba(217, 162, 74, 0.55);
+
+  /* ---------- 8. Motion ---------- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-1: 160ms;
+  --dur-2: 320ms;
+  --dur-3: 620ms;
+
+  /* ---------- 9. Layered depth colours for the WebGL stage (grey→bronze ramp) ---------- */
+  --depth-ink: #08080a;
+  --depth-1: #2a2a30;
+  --depth-2: #4a4a52;
+  --depth-3: #7b7b84;
+  --depth-4: #b8b6b0;
+  --depth-5: #efece4;
+
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0.01ms;
+    --dur-2: 0.01ms;
+    --dur-3: 0.01ms;
+  }
+}

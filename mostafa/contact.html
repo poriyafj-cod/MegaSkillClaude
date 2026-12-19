@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>رزرو جلسهٔ عکاسی | مصطفی — پرتره و ادیتوریال</title>
+    <meta
+      name="description"
+      content="فرم رزرو جلسهٔ عکاسی با مصطفی: نوع جلسه، تاریخ پیشنهادی و راه تماس. پاسخ تا ۲۴ ساعت؛ هماهنگی لوکیشن، نور و استفادهٔ تجاری پیش از تأیید."
+    />
+    <meta name="theme-color" content="#0a0a0c" />
+    <link rel="canonical" href="https://mostafa-model.vercel.app/contact" />
+    <meta property="og:site_name" content="مصطفی | MOSTAFA" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mostafa-model.vercel.app/contact" />
+    <meta property="og:title" content="رزرو جلسهٔ عکاسی | مصطفی" />
+    <meta property="og:description" content="فرم رزرو: نوع جلسه، تاریخ پیشنهادی و راه تماس. پاسخ تا ۲۴ ساعت." />
+    <meta property="og:image" content="https://mostafa-model.vercel.app/assets/img/brand/mostafa-og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://mostafa-model.vercel.app/assets/img/brand/mostafa-og.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "مصطفی",
+          "email": "booking@mostafa.studio",
+          "address": { "@type": "PostalAddress", "addressLocality": "ایروان", "addressCountry": "AM" }
+        }
+      }
+    </script>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" href="/assets/fonts/Vazirmatn-variable.woff2" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/tokens.css" />
+    <link rel="stylesheet" href="/assets/css/base.css" />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script type="module" src="/assets/js/site.js"></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+
+    <main id="main">
+      <section class="page-head">
+        <div class="container page-head__grid">
+          <span class="eyebrow">BOOK · رزرو</span>
+          <h1 class="h-hero" style="font-size:clamp(2rem,4.6vw,3.6rem)">تاریخ جلسه را پیشنهاد بدهید</h1>
+          <p class="lead">
+            فرم کوتاه است. اگر جزئیات دقیق ندارید، فقط نوع جلسه و بازهٔ زمانی را بنویسید؛ بقیه را با
+            هم هماهنگ می‌کنیم.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <form class="panel form" data-booking-form novalidate data-reveal>
+            <h2 style="grid-column:1/-1">فرم رزرو</h2>
+            <div class="field">
+              <label for="name">اسم یا نام هنری</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="مثلاً سارا / استودیو نور" required />
+              <span class="field__error" data-error-for="name" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="phone">راه تماس (تلفن یا آیدی)</label>
+              <input id="phone" name="phone" type="text" inputmode="tel" autocomplete="tel" placeholder="+374 …" required />
+              <span class="field__error" data-error-for="phone" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="type">نوع جلسه</label>
+              <select id="type" name="type" required>
+                <option value="">انتخاب کنید</option>
+                <option value="پرترهٔ سیاه‌وسفید">پرترهٔ سیاه‌وسفید</option>
+                <option value="ادیتوریال برند">ادیتوریال برند</option>
+                <option value="کاتالوگ و e-commerce">کاتالوگ و e-commerce</option>
+                <option value="موشن و ویدیوی کوتاه">موشن و ویدیوی کوتاه</option>
+                <option value="کارگاه ژست">کارگاه ژست</option>
+              </select>
+              <span class="field__error" data-error-for="type" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="date">تاریخ پیشنهادی</label>
+              <input id="date" name="date" type="text" placeholder="مثلاً ۲۵ آذر، عصر" />
+              <span class="field__hint">تاریخ دقیق لازم نیست؛ بازه هم کافی است.</span>
+            </div>
+            <div class="field form__row--full">
+              <label for="note">توضیح پروژه</label>
+              <textarea id="note" name="note" placeholder="لوکیشن، تعداد فریم، استفادهٔ نهایی، مرجع بصری…"></textarea>
+            </div>
+            <div class="form__actions form__row--full">
+              <button class="btn btn--primary" type="submit">ارسال درخواست</button>
+              <span class="form__note" data-form-status role="status" aria-live="polite"></span>
+            </div>
+            <p class="form__note form__row--full">
+              این فرم بی‌نام و بدون ردیابی است. اگر ارسال خودکار ممکن نباشد، درخواست با ایمیل خودتان باز
+              می‌شود تا خودتان بفرستید.
+            </p>
+          </form>
+
+          <aside class="panel" data-reveal data-reveal-delay="80">
+            <h2>راه‌های مستقیم</h2>
+            <div class="panel__row">
+              <span class="dot" aria-hidden="true"></span>
+              <div>
+                <strong>ایمیل</strong>
+                <a href="mailto:booking@mostafa.studio">booking@mostafa.studio</a>
+              </div>
+            </div>
+            <div class="panel__row">
+              <span class="dot" aria-hidden="true"></span>
+              <div>
+                <strong>اینستاگرام</strong>
+                <span>instagram.com/mostafa.portrait</span>
+              </div>
+            </div>
+            <div class="panel__row">
+              <span class="dot" aria-hidden="true"></span>
+              <div>
+                <strong>شهر و سفر</strong>
+                <span>ایروان؛ سفر برای پروژه با هماهنگی قبلی</span>
+              </div>
+            </div>
+            <div class="panel__row">
+              <span class="dot" aria-hidden="true"></span>
+              <div>
+                <strong>ساعت پاسخ</strong>
+                <span>شنبه تا پنجشنبه، ۱۰ تا ۲۰ · پاسخ تا ۲۴ ساعت</span>
+              </div>
+            </div>
+            <hr style="border:0;border-top:1px solid var(--border);margin:6px 0" />
+            <h3 class="h-3">قبل از رزرو</h3>
+            <ul class="split__list">
+              <li>دو یا سه عکس مرجع بفرستید تا زبان بصری یکی باشد.</li>
+              <li>استفادهٔ تجاری را همان اول بگویید؛ در پیشنهاد لحاظ می‌شود.</li>
+              <li>لغو تا ۴۸ ساعت قبل بدون هزینه است.</li>
+            </ul>
+            <a class="btn btn--ghost" href="/shipping">شرایط کامل رزرو</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">پرسش‌های پرتکرار</span>
+            <h2 class="h-2">کوتاه و روشن</h2>
+          </div>
+          <div class="faq" data-reveal>
+            <details open>
+              <summary>پیش‌پرداخت لازم است؟</summary>
+              <p>بعد از تأیید کتبی و تاریخ قطعی، بخشی به‌عنوان تضمین تاریخ گرفته می‌شود. رقم و شرط در همان پیام نوشته می‌شود.</p>
+            </details>
+            <details>
+              <summary>پرتره‌ها ریتوش می‌شوند؟</summary>
+              <p>اصلاح رنگ و نور بله؛ تغییر چهره نه. اگر ریتوش سنگین لازم است، از اول بگویید.</p>
+            </details>
+            <details>
+              <summary>می‌توانم عکاس خودم را بیاورم؟</summary>
+              <p>بله، با هماهنگی قبلی. برای پروژه‌های برند، انتخاب عکاس با توافق دو طرف است.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

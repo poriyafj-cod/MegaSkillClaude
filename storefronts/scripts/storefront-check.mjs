@@ -16,6 +16,12 @@ const STOREFRONTS = path.join(ROOT, 'storefronts');
 
 const PAGES = ['index.html', 'shop.html', 'product.html', 'about.html', 'contact.html'];
 const POLICY = ['shipping.html', 'returns.html', 'privacy.html', 'terms.html'];
+// Required page sets per site kind. A portfolio (personal modelling/photography site) has no shop or
+// product route, so it is audited against its own page set instead of being failed for missing ones.
+const REQUIRED = {
+  storefront: PAGES,
+  portfolio: ['index.html', 'about.html', 'contact.html'],
+};
 const TOKENS = ['--bg', '--surface', '--fg', '--accent', '--on-accent', '--border', '--radius', '--font'];
 const FONT_HOSTS = /fonts\.(googleapis|gstatic)\.com|use\.typekit\.net|fonts\.cdnfonts\.com/i;
 
@@ -80,9 +86,11 @@ function types(blocks) {
 
 /**
  * @param {string} dir site directory
- * @param {{brand?: string, kind?: 'storefront'|'app'}} options
- *   kind 'app'  = single-page web app built with the same design tokens (e.g. the CHAM admin SPA);
- *                 it gets the token/a11y/perf contract but not the multi-page commerce routes.
+ * @param {{brand?: string, kind?: 'storefront'|'app'|'portfolio'}} options
+ *   kind 'app'       = single-page web app built with the same design tokens (e.g. the CHAM admin SPA);
+ *                      it gets the token/a11y/perf contract but not the multi-page commerce routes.
+ *   kind 'portfolio' = personal portfolio site (no shop/product routes); same token/type/a11y/SEO
+ *                      contract, its own page set, no cart expectations.
  */
 export function auditSite(dir, {brand = path.basename(dir), kind = 'storefront'} = {}) {
   if (kind === 'app') return auditApp(dir, brand);
@@ -90,7 +98,8 @@ export function auditSite(dir, {brand = path.basename(dir), kind = 'storefront'}
   const warnings = [];
   const info = {};
   const pages = new Map();
-  for (const name of PAGES.concat(POLICY)) {
+  const commerce = kind === 'storefront';
+  for (const name of (REQUIRED[kind] || PAGES).concat(POLICY)) {
     const html = read(path.join(dir, name));
     if (html === null) errors.push(`${name}: missing required page`);
     else pages.set(name, html);
@@ -119,7 +128,7 @@ export function auditSite(dir, {brand = path.basename(dir), kind = 'storefront'}
 
   // 3. commerce flow contracts
   const index = pages.get('index.html') || '';
-  if (pages.size) {
+  if (pages.size && commerce) {
     if (!/localStorage/.test(allHtml + css)) warnings.push('cart: no localStorage persistence found');
     if (/href=["']#["']/.test(allHtml)) errors.push('links: dead href="#" found (use a real route)');
     if (/lorem ipsum/i.test(allHtml)) errors.push('copy: lorem ipsum in shipped pages');
@@ -137,8 +146,10 @@ export function auditSite(dir, {brand = path.basename(dir), kind = 'storefront'}
   // 5. schema
   const indexTypes = types(jsonLd(index));
   info.schema = [...indexTypes];
-  if (pages.size && !indexTypes.has('Organization')) warnings.push('seo: Organization JSON-LD missing on home');
-  const product = pages.get('product.html');
+  // a shop describes itself as an Organization; a personal portfolio describes its owner as a Person
+  const homeEntity = commerce ? 'Organization' : 'Person';
+  if (pages.size && !indexTypes.has(homeEntity)) warnings.push(`seo: ${homeEntity} JSON-LD missing on home`);
+  const product = commerce ? pages.get('product.html') : null;
   if (product) {
     const productTypes = types(jsonLd(product));
     info.productSchema = [...productTypes];
@@ -176,6 +187,7 @@ export function auditSite(dir, {brand = path.basename(dir), kind = 'storefront'}
 
   info.pages = [...pages.keys()];
   info.brand = brand;
+  info.kind = kind;
   return {brand, errors, warnings, info, ok: errors.length === 0};
 }
 
