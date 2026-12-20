@@ -73,3 +73,9 @@ node scripts/doctor.mjs storefronts router repo
   لوک‌بوک/پشت‌صحنه از کراپ صادقانه همان‌هاست (کپشن منطبق)؛ دو محصول tee حذف شدند (باز در open_findings).
   **Lighthouse در sandbox قابل اجرا نیست** (کروم نصب نیست)؛ گیت Performance با بودجه‌های بایتی
   مستند شده و گیت‌های A11y/BP/SEO با storefront-check سبزند. پیش‌نمایش: vite preview روی پورت ۴۱۷۳.
+  **استقرار:** `create_deployment` با git_source از شاخهٔ `arena/2651c64b-megaskillclaude` →
+  `dpl_8JoZfBWJUyUUoEKzhPUvevXpx1NY`، target=production، **READY/PROMOTED در ۱۶٫۵ ثانیه**،
+  aliasها `ara-store-fj-cod.vercel.app` و `ara-store-git-arena-...`؛ هدرهای `vercel.json` در routes
+  اعمال شدند. **بند باز:** `ssoProtection=all_except_custom_domains` روی پروژه است (تنظیم تیم/پروژه
+  که connector توانایی تغییرش را ندارد)؛ بدون custom domain، دامنه دیوار ورود Vercel نشان می‌دهد —
+  تا غیرفعال‌شدنش در داشبورد، `status` سایت `in-repo` می‌ماند.
