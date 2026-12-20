@@ -642,9 +642,8 @@ p {
     radial-gradient(60% 50% at 50% 42%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%),
     var(--surface);
   aspect-ratio: 4 / 5;
-  max-height: 72svh;
   justify-self: center;
-  width: min(560px, 100%);
+  width: min(560px, 100%, calc(72svh * 0.8));
 }
 .hero-visual .scene-fallback {
   position: absolute;
@@ -652,6 +651,7 @@ p {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 .scene-canvas {
   position: absolute;
