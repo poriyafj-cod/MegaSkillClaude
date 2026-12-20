@@ -119,7 +119,7 @@ const body = (p) => `
     <div class="p-info">
       ${crumbs(p)}
       <h1 data-p-name>${p.name}</h1>
-      <p class="p-cat" data-p-cat>${p.cat_fa} · کد ${fa(p.slug.replace(/[^a-z0-9]/g, '').slice(0, 6).replace(/[a-z]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)))}</p>
+      <p class="p-cat" data-p-cat>${p.cat_fa} · کد ${fa(p.slug.replace(/[^a-z0-9]/g, '').slice(0, 6).replace(/[a-z]/g, (c) => String(c.charCodeAt(0) - 96)))}</p>
       <div class="p-price" data-p-price>${priceHtml(p, { big: true })}</div>
       <p class="p-desc" data-p-desc>${p.desc}</p>
 

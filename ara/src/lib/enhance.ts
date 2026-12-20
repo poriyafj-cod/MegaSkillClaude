@@ -276,7 +276,8 @@ const productCode = (slug: string): string =>
   slug
     .replace(/[^a-z0-9]/g, '')
     .slice(0, 6)
-    .replace(/[a-z]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96));
+    .replace(/[a-z]/g, (c) => String(c.charCodeAt(0) - 96))
+    .replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
 
 function swapProduct(p: Product): void {
   const page = qs<HTMLElement>('[data-product-page]');
