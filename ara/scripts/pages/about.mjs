@@ -23,10 +23,10 @@ const body = () => `
       <a class="btn btn-primary" href="shop.html">دیدن محصولات</a>
     </div>
     <figure class="about-photo" data-reveal style="--d:80ms" data-parallax="0.05">
-      <img src="/img/look/about-768.webp" alt="جزئیات درخشش پارچهٔ تاپ ابریشمی نقره‌ای زیر نور مرجانی" width="768" height="960" loading="lazy" decoding="async"
+      <img src="/img/look/about-768.webp" alt="میز بسته‌بندی آرا: تاپ‌های تا‌شده کرم و مشکی کنار جعبه‌های کرافت زیر نور مرجانی" width="768" height="960" loading="lazy" decoding="async"
         srcset="/img/look/about-480.webp 480w, /img/look/about-768.webp 768w, /img/look/about-1080.webp 1080w"
         sizes="(min-width:900px) 45vw, 92vw" onerror="this.classList.add('img-failed')">
-      <figcaption>پارچهٔ ابریشمی، جزئیات — عکس نمونه</figcaption>
+      <figcaption>پشت صحنهٔ بسته‌بندی سفارش‌ها — عکس نمونه</figcaption>
     </figure>
   </div>
 </section>
