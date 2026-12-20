@@ -86,3 +86,7 @@ node scripts/doctor.mjs storefronts router repo
   **`ara-store-sigma.vercel.app`** است (دامنهٔ fj-cod سوی SSO پوشانده می‌شود؛ apex تخصیص نیافته) —
   `site.json`، `sitemap` و `robots` به آن تنظیم شد. گیت تازه: **ok:true، ۰ خطا/۰ هشدار،
   ۴۴۹ لینک، سنگین‌ترین تصویر ۱۰۲KB**؛ status سایت در sites.json به `live` تغییر کرد.
+  **استقرار نهایی:** `dpl_535LBZXg7Zf6PNJ85p1w5SctHUCJ` از کامیت `fe1840fb` — READY/PROMOTED
+  در ۱۵٫۷ ثانیه، alias `ara-store-sigma.vercel.app` اعمال شد؛ باگ «کد محصول» (کاراکتر کنترلی
+  به‌جای رقم فارسی) در همین کامیت تعمیر و زنده‌سازی شد. راستی‌آزمایی زنده با fetch_page:
+  ۱۲ محصول، کپشن‌های اصلی لوک‌بوک، کد فارسی `۳۱۸۱۵۱۶۱۴۹`، canonical/og روی دامنهٔ sigma.
