@@ -1,0 +1,43 @@
+{
+  "brand": "ARA",
+  "brand_fa": "آرا",
+  "domain": "ara-store.vercel.app",
+  "url": "https://ara-store.vercel.app",
+  "tagline": "کراپ و تاپ زنانه، اندازهٔ واقعی تو",
+  "category_fa": "کراپ‌تاپ و تاپ زنانه",
+  "sample": true,
+  "announcement": {
+    "text": "ارسال رایگان سفارش‌های بالای ۱٬۵۰۰٬۰۰۰ تومان + کد خوش‌آمد = ۱۰٪ تخفیف",
+    "code": "SALAM10"
+  },
+  "commerce": {
+    "currency": "IRT",
+    "currency_fa": "تومان",
+    "freeShipThreshold": 1500000,
+    "shipFee": 99000,
+    "couponCode": "SALAM10",
+    "couponPercent": 10,
+    "tiers": [
+      { "minItems": 3, "percent": 10 },
+      { "minItems": 2, "percent": 5 }
+    ],
+    "tierNote": "۲ قلم → ۵٪ و ۳ قلم به بالا → ۱۰٪ تخفیف خودکار روی کل سبد"
+  },
+  "contact": {
+    "phone_display": "۰۲۱-۹۱۲۰۰۰۰۰ (نمونه)",
+    "phone_href": "+982191200000",
+    "email": "salam@ara-shop.example",
+    "telegram": "@ara_shop_sample",
+    "hours": "شنبه تا چهارشنبه، ۱۰ تا ۱۸",
+    "sample_note": "کانال‌های بالا نمونه‌اند؛ در انتشار واقعی با اطلاعات برند جایگزین می‌شوند."
+  },
+  "campaign": {
+    "title": "کالکشن «نیمه‌شب»",
+    "text": "۴ مدل کراپ و تاپ مشکی، تا پایان کمپین با ۱۵٪ تخفیف ویژهٔ کالکشن",
+    "endIso": "2027-01-01T00:00:00+03:30",
+    "action_label": "دیدن کالکشن",
+    "action_href": "shop.html?tag=sale"
+  },
+  "review_sample_note": "نظرهای این بخش «نمونه»اند و به محصول واقعی تعلق ندارند.",
+  "lastReviewed": "۱۴۰۵/۰۹/۲۹"
+}

@@ -1,6 +1,6 @@
 # Storefront Studio — دفتر جریان
 
-> دفتر اختصاصی استاندارد طراحی فروشگاه‌ها. آخرین به‌روزرسانی: **۲۰۲۶-۱۱-۰۶**.
+> دفتر اختصاصی استاندارد طراحی فروشگاه‌ها. آخرین به‌روزرسانی: **۲۰۲۶-۱۲-۲۰**.
 
 ## ۱) در یک نگاه
 - یک سیستم طراحی canonical برای همهٔ سایت‌های فروشگاهی فارسی/RTL: `storefronts/design-system/`.
@@ -59,3 +59,17 @@ node scripts/doctor.mjs storefronts router repo
   (push رد شد) — بند باز است و باید با مجوز مناسب یا از UI گیت‌هاب اضافه شود. شمارنده‌های router به
   ۶٬۰۲۰ / ۵٬۷۳۹ / ۳۰٬۰۸۶ هم‌گام و ایندکس PWA بازتولید شد. نتیجه: ۶۶ تست ریشه، ۵ تست fixture و
   doctor `repo`+`storefronts`+`router`+`mobile` سبز. رندر مرورگری، Lighthouse و دیپلوی زنده انجام **نشده** است.
+- **۲۰۲۶-۱۲-۲۰ (سایت ARA — کراپ‌تاپ زنانه)** — اولین سایت کامل فروشگاهی از صفر طبق MASTER:
+  `ara/` (Vite 7 + React 19 + Tailwind ۴ + Lenis، MPA ده‌فایلی: index/shop/product/about/contact/
+  shipping/returns/privacy/terms/404). نتیجهٔ `storefront-check` روی `--dir ara`:
+  **ok:true، ۰ خطا و ۰ هشدار** (توکن‌ها، فونت self-host، `dir=rtl`، تک `h1`، Organization+Product+FAQPage+
+  Breadcrumb، `prefers-reduced-motion`، `:focus-visible`، هدرهای `vercel.json`). لینک‌ها:
+  `node ara/scripts/check.mjs` → ۱۰ صفحه، ۴۴۵ لینک بدون خطا، سنگین‌ترین تصویر ۱۳۱KB.
+  بودجه: JS ۸۴KB gz (≤۹۰) · CSS ۱۱KB gz (≤۳۵) · بدون فونت ریموت · بدون `href="#"`.
+  سه‌بعدی: دو صحنهٔ scroll-driven (هیرو + استوری morph) با WebGL سبک و fallback عکس، لایهٔ
+  لوک‌بوک با perspective، گالری محصول با دکمهٔ «نمای سه‌بعدی» (mount تنها با رضایت کاربر).
+  سبد پایدار در localStorage با mirror سیاست‌های قیمت‌گذاری (پله‌ای ۵/۱۰٪، کد SALAM10، ارسال).
+  **سقف تولید تصویر (۱۰/۲۱):** ۱۰ عکس محصول ساخته و به webp با ۳ اندازه + کراپ top/hem تبدیل شد؛
+  لوک‌بوک/پشت‌صحنه از کراپ صادقانه همان‌هاست (کپشن منطبق)؛ دو محصول tee حذف شدند (باز در open_findings).
+  **Lighthouse در sandbox قابل اجرا نیست** (کروم نصب نیست)؛ گیت Performance با بودجه‌های بایتی
+  مستند شده و گیت‌های A11y/BP/SEO با storefront-check سبزند. پیش‌نمایش: vite preview روی پورت ۴۱۷۳.
