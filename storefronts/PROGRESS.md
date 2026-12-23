@@ -64,3 +64,7 @@ node scripts/doctor.mjs storefronts router repo
   بدون سرریز، سبد و سفارش و فیلتر، axe بدون خطا، هر چهار صحنهٔ سه‌بعدی با رندر نرم‌افزاری.
   **تأییدنشده:** نرخ فریم روی GPU و گوشی واقعی، Safari/Firefox، Lighthouse، دیپلوی. هشدار «no localStorage» گیت مثبت کاذب است
   (موتور فقط HTML را می‌خواند؛ سبد در `assets/js/app.js` ذخیره می‌شود).
+- **۲۰۲۶-۱۲-۲۳ (انتشار دیهان)** — پروژهٔ Vercel `dihan-atelier` (تیم `fj-cod`، ریشه `storefronts/dihan`) ساخته و از
+  شاخهٔ `arena/84682832-megaskillclaude` روی production منتشر شد: https://dihan-atelier.vercel.app/ .
+  خانه، محصول، سفارش، sitemap و `scene.js` روی نشانی زنده خوانده شد. شاخهٔ production پروژه `main` است؛ تا این شاخه
+  در `main` ادغام نشود، انتشار خودکار از `main` پوشهٔ سایت را پیدا نمی‌کند. رندر سه‌بعدی روی نشانی زنده با مرورگر سنجیده نشده است.

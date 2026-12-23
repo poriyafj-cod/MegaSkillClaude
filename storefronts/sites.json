@@ -163,9 +163,9 @@
    "brand": "DIHAN",
    "brand_fa": "دیهان",
    "category": "گالری صنایع دستی ایران (سفال، مس قلمزنی، خاتم، چراغ سفالی)",
-   "live": "",
+   "live": "https://dihan-atelier.vercel.app/",
    "checkout": "storefronts/dihan",
-   "status": "in-repo",
+   "status": "live",
    "positioning": "«پیش از خرید، دورش بگردید» — هر اثر با مدل سه‌بعدی و ابعاد واقعی.",
    "palette": {
     "bg": "#FBF8EF",
@@ -195,7 +195,7 @@
    },
    "kind": "storefront",
    "open_findings": [
-    "راه‌های تماس و دامنه در src/site.mjs خالی است؛ سایت در حالت پیش‌نمایش است و سفارش نمی‌پذیرد",
+    "راه‌های تماس در src/site.mjs خالی است؛ سایت در حالت پیش‌نمایش است و سفارش نمی‌پذیرد",
     "scene.js حدود ۱۳۵KB gzip است (بودجه ۱۲۰)؛ دیربارگذاری و مستندشده در README"
    ]
   }
