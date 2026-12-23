@@ -1,14 +1,15 @@
-// The six pieces, modelled in real proportions: 1 scene unit = 10 cm.
+// The table pieces, modelled in real proportions: 1 scene unit = 10 cm.
 // Every number below is derived from the dimensions printed in the product sheet.
 import {
   BoxGeometry, BufferAttribute, BufferGeometry, CatmullRomCurve3, DoubleSide, Group, Mesh,
   MeshBasicMaterial, MeshStandardMaterial, PointLight, SphereGeometry, SplineCurve, TorusGeometry, TubeGeometry,
   CylinderGeometry, Vector2, Vector3
 } from 'three';
+import {bronze, carpet, fruit, kilim, nuts, rug, silk, tableau} from './hangings.js';
 import * as T from './textures.js';
 
 const cache = new Map();
-const once = (key, make) => { if (!cache.has(key)) cache.set(key, make()); return cache.get(key); };
+export const once = (key, make) => { if (!cache.has(key)) cache.set(key, make()); return cache.get(key); };
 
 export const brass = () => once('brass', () => new MeshStandardMaterial({color: '#d9ab52', metalness: 1, roughness: .27}));
 
@@ -65,8 +66,8 @@ export function shape(g, prof, wobble) {
   g.computeBoundingSphere();
 }
 
-const mesh = (g, m, x = 0, y = 0, z = 0) => { const o = new Mesh(g, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; };
-const ring = (r, y, t = .022) => { const o = mesh(new TorusGeometry(r, t, 12, 96), brass(), 0, y); o.rotation.x = Math.PI / 2; return o; };
+export const mesh = (g, m, x = 0, y = 0, z = 0) => { const o = new Mesh(g, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; };
+export const ring = (r, y, t = .022) => { const o = mesh(new TorusGeometry(r, t, 12, 96), brass(), 0, y); o.rotation.x = Math.PI / 2; return o; };
 const ceramic = (tex, bump = 1.2) => new MeshStandardMaterial({...tex, bumpScale: bump, metalness: 1, roughness: 1});
 
 /* ───────── profiles ───────── */
@@ -182,5 +183,5 @@ function box(tint, res) {
   return g;
 }
 
-const BUILD = {vase, ewer, bowl, lamp, plate, box};
+const BUILD = {vase, ewer, bowl, lamp, plate, box, carpet, silk, rug, kilim, tableau, bronze, nuts, fruit};
 export function piece(type, tint, res = 2048) { return BUILD[type](tint, res); }

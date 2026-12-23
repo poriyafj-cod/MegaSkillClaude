@@ -1,7 +1,7 @@
 // One WebGL context for the whole page. Each section owns a plain 2D canvas; the engine renders
 // that section's scene and copies the pixels over. Sections off-screen cost nothing.
 import {
-  ACESFilmicToneMapping, BackSide, BoxGeometry, FrontSide, Mesh, MeshBasicMaterial, NeutralToneMapping, PCFSoftShadowMap,
+  ACESFilmicToneMapping, BackSide, BoxGeometry, FrontSide, Mesh, MeshBasicMaterial, NeutralToneMapping, PCFShadowMap,
   PMREMGenerator, Scene, SRGBColorSpace, WebGLRenderer
 } from 'three';
 
@@ -32,7 +32,7 @@ export function getEngine() {
   renderer.toneMapping = NeutralToneMapping || ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1;
   renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = PCFSoftShadowMap;
+  renderer.shadowMap.type = PCFShadowMap;
   renderer.localClippingEnabled = true;
   renderer.setScissorTest(true);
   renderer.setPixelRatio(1);

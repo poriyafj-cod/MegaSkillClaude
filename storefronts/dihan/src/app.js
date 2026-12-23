@@ -33,7 +33,6 @@ function scene(force) {
     const s = h('script', {src: new URL(sceneSrc, document.baseURI).href}); s.onload = () => (window.DihanScene ? ok(window.DihanScene) : no(new Error('scene missing'))); s.onerror = () => no(new Error('scene blocked')); document.head.append(s);
   });
 }
-const near = (node, margin, fn) => { const o = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { o.disconnect(); fn(); } }, {rootMargin: margin}); o.observe(node); };
 const quiet = (e) => console.info('3D off:', e.message);
 
 /* ── cart ── */
@@ -75,61 +74,23 @@ const menu = $('#open-menu'), setMenu = (on) => { menu.setAttribute('aria-expand
 menu.onclick = () => setMenu(menu.getAttribute('aria-expanded') !== 'true');
 $('#nav').addEventListener('click', (e) => e.target.closest('a') && setMenu(false));
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { setMenu(false); menu.focus(); } });
-matchMedia('(min-width:861px)').addEventListener('change', () => setMenu(false));
-const ann = $('#announce'); if (store.get('dihan.announce', 0) === rules.freeShippingFrom) ann.remove(); else $('button', ann).onclick = () => { store.set('dihan.announce', rules.freeShippingFrom); ann.remove(); };
+matchMedia('(min-width:761px)').addEventListener('change', () => setMenu(false));
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-add]'); if (b) add(b.dataset.add); });
 
-/* ── hero ── */
-const heroStage = $('#hero-stage');
-if (heroStage && !lite()) {
-  const go = () => scene().then((S) => S.hero($('canvas', heroStage), {tint: heroStage.dataset.tint, onShow: () => heroStage.classList.add('live'), onLost: () => heroStage.classList.remove('live')})).catch(quiet);
+/* ── the hall: scroll position is the walk ── */
+const hall = $('#hall');
+if (hall && !lite()) {
+  const stops = $$('.stop', hall), stage = $('.hall-stage', hall), of = (id) => byId.get(id).finishes[0].c;
+  const go = () => scene().then(async (S) => {
+    let api; const H = () => stops[0].offsetHeight, tick = () => api?.go(-hall.getBoundingClientRect().top / H());
+    // Stops grow taller once the walk is live; keep the visitor at the same one.
+    const live = (on) => { if (hall.classList.contains('live') === on) return; const k = -hall.getBoundingClientRect().top / H(); hall.classList.toggle('live', on); if (k > .05 && k < stops.length) scrollTo({top: scrollY + hall.getBoundingClientRect().top + k * H(), behavior: 'instant'}); tick(); };
+    const at = Math.min(stops.length - 1, Math.max(0, Math.round(-hall.getBoundingClientRect().top / H())));
+    api = await S.hall($('canvas', stage), {tints: Object.fromEntries(products.map((p) => [p.type, of(p.id)])), at, onShow: () => live(true), onLost: () => live(false)});
+    addEventListener('scroll', tick, {passive: true}); addEventListener('resize', tick); tick();
+  }).catch(quiet);
   const idle = () => (window.requestIdleCallback ? requestIdleCallback(go, {timeout: 1500}) : setTimeout(go, 300));
   document.readyState === 'complete' ? idle() : addEventListener('load', idle, {once: true});
-}
-
-/* ── the wall of niches ── */
-const wall = $('#wall');
-if (wall && !lite()) near(wall, '500px', () => scene().then(async (S) => {
-  const links = $$('ul a', wall), items = links.map((a) => a.parentElement), panel = $('#panel'); let sel = -1, api, from;
-  const list = products.map((p) => ({type: p.type, tint: p.finishes[0].c, back: p.back}));
-  const chosen = products.map(() => 0);
-  api = await S.wall($('canvas', wall), {
-    items: list, onShow: () => wall.classList.add('live'), onLost: () => { wall.classList.remove('live'); close(); items.forEach((n) => n.removeAttribute('style')); },
-    onFrame: (r) => { if (wall.classList.contains('live')) r.forEach((b, i) => { items[i].style.cssText = `transform:translate(${b.x.toFixed(1)}px,${b.y.toFixed(1)}px);width:${b.w.toFixed(1)}px;height:${b.h.toFixed(1)}px`; }); }
-  });
-  function close() { if (sel < 0) return; sel = -1; panel.hidden = true; wall.classList.remove('zoom'); api?.select(-1); from?.focus({preventScroll: true}); }
-  function open(i) {
-    sel = (i + products.length) % products.length; const p = products[sel]; wall.classList.add('zoom'); api.select(sel); panel.hidden = false;
-    const name = h('b', {}, p.finishes[chosen[sel]].n);
-    panel.replaceChildren(
-      h('div', {class: 'panel-top'}, h('button', {type: 'button', class: 'icon-btn', 'aria-label': 'اثر قبلی', html: icon('prev'), onclick: () => open(sel - 1)}), h('button', {type: 'button', class: 'icon-btn', 'aria-label': 'اثر بعدی', html: icon('next'), onclick: () => open(sel + 1)}), h('button', {type: 'button', class: 'linkish', onclick: close}, 'برگشت به طاقچه')),
-      h('h3', {tabindex: -1}, p.name), h('p', {}, `${p.origin}، ${p.dims}`), h('p', {class: 'price'}, toman(p.price)),
-      h('fieldset', {class: 'finish'}, h('legend', {}, 'پرداخت: ', name), p.finishes.map((f, k) => h('label', {}, h('input', {type: 'radio', name: 'wf', checked: k === chosen[sel], onchange: () => { chosen[sel] = k; name.textContent = f.n; api.tint(sel, f.c); }}), h('i', {style: `--c:${f.s || f.c}`}), h('span', {class: 'sr'}, f.n)))),
-      h('button', {type: 'button', class: 'btn', onclick: () => add(p.id, chosen[sel])}, 'افزودن به سبد'), h('a', {class: 'more', href: `piece-${p.slug}.html`}, 'صفحهٔ کامل این اثر'));
-    $('h3', panel).focus({preventScroll: true});
-    const b = wall.getBoundingClientRect(); if (Math.abs(b.top - 66) > 8) scrollTo({top: scrollY + b.top - (innerWidth < 861 ? 62 : 68), behavior: 'smooth'});
-  }
-  links.forEach((a, i) => {
-    a.addEventListener('click', (e) => { if (!wall.classList.contains('live') || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); from = a; open(i); });
-    for (const [n, x] of [['pointerenter', i], ['focus', i], ['pointerleave', -1], ['blur', -1]]) a.addEventListener(n, () => api?.hover(x));
-  });
-  wall.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
-}).catch(quiet));
-
-/* ── clay → vase ── */
-const craft = $('#craft');
-if (craft && !lite()) near(craft, '900px', () => scene().then(async (S) => {
-  const steps = $$('ol li', craft), bar = $('.craft-bar i', craft), stage = $('.craft-stage', craft); let api, cur = -1;
-  const EDGE = [0, .23, .49, .73];
-  const tick = () => { const r = craft.getBoundingClientRect(), p = Math.max(0, Math.min(1, -r.top / (r.height - innerHeight))); api?.progress(p); bar.style.transform = `scaleX(${p})`; const i = EDGE.findLastIndex((e) => p >= e); if (i !== cur) { cur = i; steps.forEach((s, k) => s.classList.toggle('on', k === i)); } };
-  api = await S.craft($('canvas', stage), {tint: craft.dataset.tint, onShow: () => stage.classList.add('live'), onLost: () => stage.classList.remove('live')});
-  craft.classList.add('live'); tick(); addEventListener('scroll', tick, {passive: true}); addEventListener('resize', tick);
-}).catch(quiet));
-
-/* ── certificate leans towards the pointer ── */
-const cert = $('#cert');
-if (cert && !still() && matchMedia('(pointer:fine)').matches) {
-  const w = cert.parentElement; w.addEventListener('pointermove', (e) => { const b = w.getBoundingClientRect(); cert.style.transform = `rotateX(${(.5 - (e.clientY - b.top) / b.height) * 9}deg) rotateY(${((e.clientX - b.left) / b.width - .5) * 12}deg)`; }); w.addEventListener('pointerleave', () => { cert.style.transform = ''; });
 }
 
 /* ── shop ── */
@@ -162,16 +123,17 @@ if (pdp) {
       const S = await scene(force); canvas.hidden = false;
       const dots = p.spots.map((s, i) => h('button', {type: 'button', class: 'dot', 'aria-expanded': 'false', 'aria-label': s.t, onclick: () => pick(i)}, fa(i + 1)));
       const tip = h('div', {class: 'tip', role: 'status'}), dw = h('span', {class: 'dim', hidden: true}, `${p.size.w} سانتی‌متر`), dh = h('span', {class: 'dim', hidden: true}, p.size.h ? `${p.size.h} سانتی‌متر` : ''); let act = -1;
-      const pick = (i) => { act = act === i ? -1 : i; dots.forEach((d, k) => d.setAttribute('aria-expanded', k === act)); tip.classList.toggle('on', act >= 0); if (act >= 0) { tip.replaceChildren(h('b', {}, p.spots[act].t), p.spots[act].d); press('dims', false); api.dims(false); api.face(act); press('spin', false); } };
+      const pick = (i) => { act = act === i ? -1 : i; dots.forEach((d, k) => d.setAttribute('aria-expanded', k === act)); tip.classList.toggle('on', act >= 0); if (act >= 0) { tip.replaceChildren(h('b', {}, p.spots[act].t), p.spots[act].d); press('dims', false); api.dims(false); if (p.spots[act].lid) lift(false); api.face(act); press('spin', false); } };
       const press = (k, on) => $(`[data-do=${k}]`, bar)?.setAttribute('aria-pressed', on);
       const put = (n, q) => { n.style.transform = `translate(${q.x.toFixed(1)}px,${q.y.toFixed(1)}px) translate(-50%,-50%)`; };
       api = await S.viewer(canvas, {type: p.type, tint: p.finishes[f].c, spots: p.spots, animate,
         onShow: () => { stage.classList.add('live'); stage.classList.remove('loading'); bar.hidden = false; }, onLost: () => { stage.classList.remove('live'); bar.hidden = true; over.replaceChildren(); canvas.hidden = true; },
         onFrame: (r) => { r.spots.forEach((s, i) => { put(dots[i], s); dots[i].classList.toggle('back', !s.front || !!r.dims); dots[i].tabIndex = s.front && !r.dims ? 0 : -1; }); dw.hidden = !r.dims; dh.hidden = !r.dims?.h; if (r.dims) { put(dw, r.dims.w); if (r.dims.h) put(dh, r.dims.h); } }});
       over.replaceChildren(...dots, dw, dh, tip); if (!animate) { press('spin', false); }
+      const lift = (on) => { const b = $('[data-do=open]', bar); if (!b) return; api.open(on); press('open', on); $('span', b).textContent = p.act[+on]; };
       bar.onclick = (e) => { const b = e.target.closest('[data-do]'); if (!b) return; const k = b.dataset.do, on = b.getAttribute('aria-pressed') !== 'true';
-        if (k === 'spin') { api.spin(on); press(k, on); } if (k === 'dims') { if (act >= 0) pick(act); api.dims(on); press(k, on); } if (k === 'open') { if (on && p.spots[act]?.lid) pick(act); api.open(on); press(k, on); $('span', b).textContent = on ? 'بستن در' : 'باز کردن در'; }
-        if (k === 'in') api.zoom(1.25); if (k === 'out') api.zoom(.8); if (k === 'reset') { if (act >= 0) pick(act); press('dims', false); api.dims(false); api.reset(); } };
+        if (k === 'spin') { api.spin(on); press(k, on); } if (k === 'dims') { if (act >= 0) pick(act); lift(false); api.dims(on); press(k, on); } if (k === 'open') { if (on && p.spots[act]?.lid) pick(act); api.dims(false); press('dims', false); lift(on); }
+        if (k === 'in') api.zoom(1.25); if (k === 'out') api.zoom(.8); if (k === 'reset') { if (act >= 0) pick(act); press('dims', false); api.dims(false); lift(false); api.reset(); } };
     } catch (e) { quiet(e); stage.classList.remove('loading'); canvas.hidden = true; if (!force) offer(); }
   };
   const offer = () => { start.hidden = false; start.onclick = () => load(false, true); };

@@ -1,2 +1,3 @@
-import {craft, hero, still, viewer, wall} from './views.js';
-window.DihanScene = {hero, wall, craft, viewer, still};
+import {hall} from './hall.js';
+import {still, viewer} from './views.js';
+window.DihanScene = {hall, viewer, still};
