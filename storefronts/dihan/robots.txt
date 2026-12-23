@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /order
+Sitemap: https://dihan-atelier.vercel.app/sitemap.xml

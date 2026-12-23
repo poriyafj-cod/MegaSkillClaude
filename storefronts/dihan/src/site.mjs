@@ -16,7 +16,7 @@ export const contact = {
 export const site = {
   name: 'دیهان',
   latin: 'DIHAN',
-  url: '',                       // دامنهٔ نهایی، مثال: 'https://dihan.vercel.app'
+  url: 'https://dihan-atelier.vercel.app', // با دامنهٔ اختصاصی عوض و دوباره build شود
   address: 'اصفهان، خیابان چهارباغ (نشانی نمونه)',
   reviewed: '۲ دی ۱۴۰۵'
 };
