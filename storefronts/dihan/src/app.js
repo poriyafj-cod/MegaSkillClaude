@@ -4,7 +4,7 @@ import {icon} from './icons.js';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const byId = new Map(products.map((p) => [p.id, p]));
 const store = {get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } }};
-const img = (p, f = 0, size = '') => `assets/img/${p.slug}-${f}${size}.webp`;
+const img = (p, f = 0, size = '') => `assets/img/${p.slug}-${f}${size}.webp?v=__IMG__`;
 function h(tag, props = {}, ...kids) {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(props)) { if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else if (k === 'html') n.innerHTML = v; else if (v === true) n.setAttribute(k, ''); else if (v !== false && v != null) n.setAttribute(k, v); }
