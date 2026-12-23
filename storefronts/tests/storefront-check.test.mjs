@@ -104,6 +104,6 @@ test('every registered checkout site exists and declares a unique id and kind', 
   assert.equal(new Set(ids).size, ids.length);
   for (const site of sites) {
     assert.ok(['storefront', 'app'].includes(site.kind), `${site.id}: kind must be storefront|app`);
-    assert.match(site.checkout, /^[a-z-]+\/?$/, `${site.id}: checkout must be a repo-relative path`);
+    assert.match(site.checkout, /^[a-z-]+(\/[a-z-]+)*\/?$/, `${site.id}: checkout must be a repo-relative path`);
   }
 });

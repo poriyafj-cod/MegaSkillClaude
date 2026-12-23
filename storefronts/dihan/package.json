@@ -1,0 +1,19 @@
+{
+  "name": "dihan-storefront",
+  "private": true,
+  "type": "module",
+  "description": "دیهان — گالری سه‌بعدی صنایع دستی ایران (استاتیک، بدون بک‌اند)",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check && node --test tests/site.test.mjs && node ../scripts/storefront-check.mjs --dir .",
+    "dev": "node tools/serve.mjs",
+    "render": "node tools/render.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "lucide-static": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6",
+    "three": "0.164.1"
+  }
+}

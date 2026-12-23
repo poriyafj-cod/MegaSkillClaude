@@ -1,6 +1,6 @@
 {
  "schema": "mega-storefronts/v1",
- "updated": "2026-11-06",
+ "updated": "2026-12-23",
  "note": "Sites built with the storefront design system. 'checkout' is a path in this repository; empty means the site lives in its own Vercel project and is not cloned here yet. Content facts below were read from the live pages on 2026-11-06; they are a design reference, not a claim about sales or traffic.",
  "defaults": {
   "direction": "rtl",
@@ -157,6 +157,47 @@
     "lighthouse": "unverified"
    },
    "kind": "app"
+  },
+  {
+   "id": "dihan",
+   "brand": "DIHAN",
+   "brand_fa": "دیهان",
+   "category": "گالری صنایع دستی ایران (سفال، مس قلمزنی، خاتم، چراغ سفالی)",
+   "live": "",
+   "checkout": "storefronts/dihan",
+   "status": "in-repo",
+   "positioning": "«پیش از خرید، دورش بگردید» — هر اثر با مدل سه‌بعدی و ابعاد واقعی.",
+   "palette": {
+    "bg": "#FBF8EF",
+    "fg": "#163D35",
+    "accent": "#17665C",
+    "accent_alt": "#AC8440",
+    "note": "عاج، فیروزه‌ای تیره، طلای مات"
+   },
+   "type": {
+    "display": "Markazi Text",
+    "body": "Vazirmatn"
+   },
+   "signature_modules": [
+    "ایوان سه‌بعدی",
+    "دیوار طاقچه‌ها با زوم روی هر اثر",
+    "از گِل تا گلدان با اسکرول",
+    "نمایشگر محصول با ابعاد و نقطه‌های توضیح",
+    "شناسنامهٔ اصالت"
+   ],
+   "currency": "IRT",
+   "shipping": "۳۵۰٬۰۰۰ تومان؛ رایگان از ۲۵ میلیون تومان",
+   "returns": "۷ روز در صورت مغایرت",
+   "gates": {
+    "static": "storefront-check --dir storefronts/dihan",
+    "live_mobile": "unverified",
+    "lighthouse": "unverified"
+   },
+   "kind": "storefront",
+   "open_findings": [
+    "راه‌های تماس و دامنه در src/site.mjs خالی است؛ سایت در حالت پیش‌نمایش است و سفارش نمی‌پذیرد",
+    "scene.js حدود ۱۳۵KB gzip است (بودجه ۱۲۰)؛ دیربارگذاری و مستندشده در README"
+   ]
   }
  ]
 }
