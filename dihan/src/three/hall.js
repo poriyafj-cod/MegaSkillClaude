@@ -24,12 +24,23 @@ const byId = (id) => PIECES.find((p) => p.id === id)
 function makeSlot(piece, { x, z, rotY, niche }) {
   const normal = { x: Math.sin(rotY), z: Math.cos(rotY) }
   const isRug = piece.kind === 'rug'
+  const isVessel = piece.kind === 'vessel'
+
+  // اندازهٔ اثر داخل طاق جا داده می‌شود (همان محاسبه‌ای که Niche برای رسم استفاده می‌کند)
+  const maxW = niche.w - 0.66
+  const maxH = niche.h - (isVessel ? 1.75 : 0.66)
+  const aspect = piece.w / piece.h
+  let drawW = Math.min(piece.w / 100, maxW)
+  let drawH = drawW / aspect
+  if (drawH > maxH) {
+    drawH = maxH
+    drawW = drawH * aspect
+  }
+
   const hangTop = isRug ? niche.h - 0.26 : 0
-  const centerY = isRug
-    ? hangTop - piece.h / 200
-    : piece.kind === 'frame'
-      ? niche.h * 0.58
-      : 1.0 + piece.h / 200
+  const hangY = isRug ? hangTop - drawH / 2 : isVessel ? 0 : niche.h * 0.56
+  const centerY = isVessel ? 1.0 + piece.h / 200 : hangY
+
   return {
     piece,
     pos: { x, y: 0, z },
@@ -37,9 +48,13 @@ function makeSlot(piece, { x, z, rotY, niche }) {
     normal,
     niche,
     isRug,
+    isVessel,
+    drawW,
+    drawH,
     hangTop,
+    hangY,
     centerY,
-    size: Math.max(piece.w, piece.h) / 100,
+    size: isVessel ? Math.max(piece.w, piece.h) / 100 : Math.max(drawW, drawH),
   }
 }
 

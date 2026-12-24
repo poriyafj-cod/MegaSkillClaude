@@ -125,16 +125,7 @@ function Niche({ slot, glow, shadow, maps, focused, hidden, view, spin }) {
 
   const movable = useRef()
 
-  const aspect = piece.w / piece.h
-  const maxW = niche.w - 0.66
-  const maxH = niche.h - (piece.kind === 'vessel' ? 1.75 : 0.66)
-  let drawW = Math.min(piece.w / 100, maxW)
-  let drawH = drawW / aspect
-  if (drawH > maxH) {
-    drawH = maxH
-    drawW = drawH * aspect
-  }
-  const hangY = piece.kind === 'rug' ? hangTop - drawH / 2 : piece.kind === 'frame' ? niche.h * 0.56 : 0
+  const { drawW, drawH, hangY } = slot
 
   useFrame((_, dt) => {
     const g = movable.current
