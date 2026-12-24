@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="description" content="تولدیار: ثبت مشتریان، یادآوری خودکار تولد و ساخت کد تخفیف و پیامک روی ویندوز و گوشی">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="تولدیار">
+  <title>تولدیار — یادآور تولد مشتریان</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="./icon-192.png" alt="" width="44" height="44" class="brand-icon">
+        <div>
+          <h1>تولدیار</h1>
+          <p id="todayLabel" class="today-label"></p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="notifyBtn" type="button" class="icon-btn" title="فعال‌سازی اعلان‌ها" aria-label="فعال‌سازی اعلان‌ها">🔔</button>
+        <button id="installBtn" type="button" class="icon-btn hidden" title="نصب اپ" aria-label="نصب اپ">⬇️</button>
+      </div>
+    </header>
+
+    <div id="alertBanner" class="alert-banner hidden" role="alert">
+      <div class="alert-banner-body">
+        <strong id="alertTitle"></strong>
+        <span id="alertSubtitle"></span>
+      </div>
+      <button id="alertAction" type="button" class="btn btn-white">مشاهده</button>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="بخش‌ها">
+      <button type="button" class="tab active" role="tab" aria-selected="true" data-tab="dashboard">داشبورد</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-tab="customers">مشتریان <span id="customerCountBadge" class="badge-mini">۰</span></button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-tab="settings">تنظیمات</button>
+    </nav>
+
+    <main>
+      <!-- Dashboard -->
+      <section id="view-dashboard" class="view" aria-label="داشبورد">
+        <div id="statsGrid" class="stats-grid"></div>
+
+        <div class="section-head">
+          <h2><span class="section-emoji" aria-hidden="true">🎂</span> تولدهای امروز</h2>
+          <span id="todayCount" class="pill"></span>
+        </div>
+        <div id="todayList" class="card-list"></div>
+
+        <div class="section-head">
+          <h2><span class="section-emoji" aria-hidden="true">📅</span> تولدهای پیش رو</h2>
+          <span id="upcomingCount" class="pill"></span>
+        </div>
+        <div id="upcomingList" class="card-list"></div>
+      </section>
+
+      <!-- Customers -->
+      <section id="view-customers" class="view hidden" aria-label="فهرست مشتریان">
+        <div class="toolbar">
+          <label class="search-wrap">
+            <span aria-hidden="true">🔎</span>
+            <input id="searchInput" type="search" placeholder="جست‌وجو: نام، شماره یا یادداشت" autocomplete="off">
+          </label>
+          <button id="addCustomerBtn" type="button" class="btn btn-primary">＋ مشتری جدید</button>
+        </div>
+        <div id="customerList" class="card-list"></div>
+      </section>
+
+      <!-- Settings -->
+      <section id="view-settings" class="view hidden" aria-label="تنظیمات">
+        <div class="settings-card">
+          <h2>پیام و تخفیف</h2>
+          <div class="form-grid">
+            <label class="field">
+              <span>نام فروشگاه (اختیاری)</span>
+              <input id="settingShopName" type="text" placeholder="مثلاً فروشگاه چام" maxlength="80">
+            </label>
+            <label class="field">
+              <span>تخفیف پیش‌فرض</span>
+              <input id="settingDiscount" type="text" placeholder="مثلاً ۱۰٪ یا ۵۰۰۰۰ تومان" maxlength="30">
+            </label>
+            <label class="field">
+              <span>پیشوند کد تخفیف</span>
+              <input id="settingCodePrefix" type="text" placeholder="BDAY" maxlength="10" dir="ltr">
+            </label>
+            <label class="field">
+              <span>چه زودتر آلارم بدهم؟</span>
+              <select id="settingLeadDays">
+                <option value="0">فقط روز تولد</option>
+                <option value="1">از یک روز قبل</option>
+                <option value="3">از سه روز قبل</option>
+                <option value="7">از هفت روز قبل</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>روز کبیسه در سال عادی (۳۰ اسفند / ۲۹ فوریه)</span>
+              <select id="settingLeapRule">
+                <option value="feb28">۲۹ اسفند / ۲۸ فوریه</option>
+                <option value="mar1">۱ فروردین / ۱ مارس</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>قالب پیام</span>
+            <textarea id="settingTemplate" rows="5" maxlength="1000"></textarea>
+          </label>
+          <p class="hint">متغیرهای قابل‌استفاده: <code>{name}</code> نام مشتری · <code>{code}</code> کد تخفیف · <code>{discount}</code> میزان تخفیف · <code>{shopLine}</code> نام فروشگاه (اگر خالی باشد حذف می‌شود)</p>
+          <div class="toggle-row">
+            <label class="switch"><input id="settingSound" type="checkbox"><span>صدای آلارم</span></label>
+            <label class="switch"><input id="settingNotify" type="checkbox"><span>اعلان مرورگر</span></label>
+            <button id="testAlarmBtn" type="button" class="btn btn-ghost">🔔 تست آلارم</button>
+          </div>
+          <button id="saveSettingsBtn" type="button" class="btn btn-primary btn-block">ذخیره تنظیمات</button>
+        </div>
+
+        <div class="settings-card">
+          <h2>پشتیبان و انتقال بین ویندوز و گوشی</h2>
+          <p class="hint">داده‌ها روی همین دستگاه ذخیره می‌شوند و به سرور فرستاده نمی‌شوند. برای هم‌گام‌سازی بین ویندوز و گوشی، فایل پشتیبان را دانلود بگیرید و در دستگاه دیگر وارد کنید.</p>
+          <div class="button-row">
+            <button id="exportBtn" type="button" class="btn btn-outline">⬇️ دانلود پشتیبان JSON</button>
+            <button id="importBtn" type="button" class="btn btn-outline">⬆️ وارد کردن فایل</button>
+            <input id="importFile" type="file" accept="application/json,.json" class="hidden">
+          </div>
+          <label class="field">
+            <span>کد انتقال سریع (کپی در یک دستگاه، چسباندن در دستگاه دیگر)</span>
+            <textarea id="transferBox" rows="3" placeholder="برای گرفتن کد، روی «کپی کد انتقال» بزنید؛ برای وارد کردن، کد را اینجا بچسبانید و «وارد کردن کد» را بزنید." dir="ltr"></textarea>
+          </label>
+          <div class="button-row">
+            <button id="copyTransferBtn" type="button" class="btn btn-outline">📋 کپی کد انتقال</button>
+            <button id="pasteTransferBtn" type="button" class="btn btn-outline">✅ وارد کردن کد</button>
+          </div>
+        </div>
+
+        <div class="settings-card danger-zone">
+          <h2>داده‌های نمونه و بازنشانی</h2>
+          <p class="hint">برای آزمایش آلارم، سه مشتری با نام صریح «نمونه» اضافه می‌شود (تولد امروز، فردا و ۳ روز دیگر).</p>
+          <div class="button-row">
+            <button id="sampleBtn" type="button" class="btn btn-ghost">🧪 افزودن مشتریان نمونه</button>
+            <button id="clearBtn" type="button" class="btn btn-danger">🗑 پاک‌کردن همهٔ مشتریان</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">داده‌ها فقط روی دستگاه شما ذخیره می‌شوند · تولدیار</footer>
+  </div>
+
+  <!-- Add / edit customer modal -->
+  <div id="customerModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="customerModalTitle">
+    <div class="modal-backdrop" data-close="customerModal"></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="customerModalTitle">افزودن مشتری</h2>
+        <button type="button" class="icon-btn" data-close="customerModal" aria-label="بستن">✕</button>
+      </div>
+      <form id="customerForm" novalidate>
+        <input id="customerId" type="hidden">
+        <label class="field"><span>نام و نام خانوادگی *</span><input id="customerName" type="text" required maxlength="80" placeholder="مثلاً سارا محمدی"></label>
+        <div class="form-grid">
+          <label class="field"><span>تقویم تاریخ تولد</span><select id="customerCalendar"><option value="jalali">شمسی (فارسی)</option><option value="gregorian">میلادی</option></select></label>
+          <label class="field"><span>ماه تولد *</span><select id="customerMonth"></select></label>
+          <label class="field"><span>روز تولد *</span><select id="customerDay"></select></label>
+          <label class="field"><span>سال تولد (اختیاری)</span><input id="customerYear" type="text" inputmode="numeric" placeholder="مثلاً ۱۳۷۵" maxlength="4"></label>
+        </div>
+        <label class="field"><span>شماره تماس</span><input id="customerPhone" type="tel" inputmode="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" dir="ltr"></label>
+        <div class="form-grid">
+          <label class="field"><span>برچسب (اختیاری)</span><input id="customerTag" type="text" placeholder="مثلاً VIP، عمده" maxlength="40"></label>
+          <label class="field"><span>تخفیف مخصوص (اختیاری)</span><input id="customerDiscount" type="text" placeholder="مثلاً ۲۰٪" maxlength="30"></label>
+        </div>
+        <label class="field"><span>یادداشت (اختیاری)</span><textarea id="customerNote" rows="3" maxlength="500" placeholder="سلیقه، آخرین خرید، ..."></textarea></label>
+        <p id="customerErrors" class="form-errors hidden" role="alert"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-close="customerModal">انصراف</button>
+          <button type="submit" class="btn btn-primary">ذخیره مشتری</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Send SMS / discount code sheet -->
+  <div id="sendModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="sendModalTitle">
+    <div class="modal-backdrop" data-close="sendModal"></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="sendModalTitle">پیام تولد و کد تخفیف</h2>
+        <button type="button" class="icon-btn" data-close="sendModal" aria-label="بستن">✕</button>
+      </div>
+      <div class="code-box">
+        <div>
+          <span class="code-label">کد تخفیف</span>
+          <strong id="sendCode" class="code-value" dir="ltr"></strong>
+        </div>
+        <div class="code-actions">
+          <button id="regenCodeBtn" type="button" class="btn btn-ghost btn-sm">⟳ کد جدید</button>
+          <button id="copyCodeBtn" type="button" class="btn btn-ghost btn-sm">📋 کپی</button>
+        </div>
+      </div>
+      <label class="field"><span>متن پیام (قابل ویرایش)</span><textarea id="sendMessage" rows="6"></textarea></label>
+      <div class="button-row">
+        <a id="sendSmsLink" class="btn btn-primary" href="#">💬 باز کردن پیامک</a>
+        <a id="sendWhatsappLink" class="btn btn-outline" href="#" target="_blank" rel="noopener noreferrer">🟢 واتساپ</a>
+        <button id="copyMessageBtn" type="button" class="btn btn-ghost">📋 کپی متن</button>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close="sendModal">بعداً</button>
+        <button id="markSentBtn" type="button" class="btn btn-success">✅ ارسال شد، ثبت کن</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

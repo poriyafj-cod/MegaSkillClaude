@@ -140,6 +140,13 @@ const PROJECTS = [
     ],
   },
   {
+    id: 'birthday-crm', folder: 'birthday-crm', label: 'تولدیار (یادآور تولد مشتریان)',
+    steps: [
+      {name: 'tests', cmd: 'node --test tests/*.test.mjs', cwd: 'birthday-crm', why: 'تقویم شمسی/میلادی، آلارم، کد تخفیف، پشتیبان و قرارداد PWA'},
+      {name: 'syntax', cmd: 'node --check app.js && node --check data.js && node --check sw.js', cwd: 'birthday-crm', shell: true, why: 'نحو ماژول‌های اپ و Service Worker'},
+    ],
+  },
+  {
     id: 'router', folder: 'plugins/mega-skills-router', label: 'مسیریاب و کتابخانهٔ مهارت‌ها',
     steps: [
       {name: 'sync', cmd: 'python3 scripts/sync_skill_library.py --check', why: 'پلاگین با منبع canonical یکسان'},
