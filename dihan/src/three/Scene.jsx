@@ -13,6 +13,17 @@ import {
 } from './utils'
 import { Rug, Framed, Vessel, Plinth, clock } from './Pieces'
 
+let labelLayer = null
+function getLabelLayer() {
+  if (typeof document === 'undefined') return null
+  if (!labelLayer) {
+    labelLayer = document.createElement('div')
+    labelLayer.className = 'labels-layer'
+    document.body.appendChild(labelLayer)
+  }
+  return labelLayer
+}
+
 const RADIUS = 18.6
 const STEP = 0.25 // رادیان
 const ARCH_W = 4.1
@@ -86,15 +97,15 @@ function currentTargets(mode, focusId, view) {
   }
   // home
   return {
-    pos: new THREE.Vector3(0, 1.9, 11.4),
-    look: new THREE.Vector3(0, 2.3, RADIUS),
+    pos: new THREE.Vector3(0, 1.95, 13.2),
+    look: new THREE.Vector3(0, 2.15, RADIUS),
   }
 }
 
 function Rig({ mode, focusId, view, pointer, scroll }) {
   const { camera, size } = useThree()
   const target = useRef(new THREE.Vector3(0, 2.3, RADIUS))
-  const goal = useRef(new THREE.Vector3(0, 1.9, 11.4))
+  const goal = useRef(new THREE.Vector3(0, 1.95, 13.2))
   const look = useRef(new THREE.Vector3(0, 2.32, RADIUS))
   const started = useRef(false)
 
@@ -108,6 +119,11 @@ function Rig({ mode, focusId, view, pointer, scroll }) {
       const a = state.clock.elapsedTime * 0.055
       l.set(Math.sin(a) * RADIUS, 2.4, Math.cos(a) * RADIUS)
     } else if (mode === 'home') {
+      // در صفحهٔ پهن، اثر را کمی چپ می‌بریم تا متن فارسی سمت راست جا باز کند
+      const aspect = size.width / Math.max(1, size.height)
+      const shift = -1.8 * THREE.MathUtils.clamp((aspect - 0.9) / 0.7, 0, 1)
+      l.x += shift
+      l.y = 2.15
       g.x += Math.sin(state.clock.elapsedTime * 0.18) * 0.45
       g.y += Math.sin(state.clock.elapsedTime * 0.26) * 0.06
       // با اسکرول، دوربین کمی عقب و بالا می‌رود
@@ -131,7 +147,7 @@ function Rig({ mode, focusId, view, pointer, scroll }) {
   return null
 }
 
-function Arch({ slot, glow, shadow, maps, mode, focusId, view, spin, onSelect }) {
+function Arch({ slot, glow, shadow, maps, mode, focusId, view, spin, onSelect, portal }) {
   const frameGeo = useMemo(() => {
     const shape = archFrameShape(ARCH_W, ARCH_H, BORDER)
     const geo = new THREE.ExtrudeGeometry(shape, {
@@ -277,6 +293,7 @@ function Arch({ slot, glow, shadow, maps, mode, focusId, view, spin, onSelect })
         <Html
           position={[0, 0.95, 0.95]}
           center
+          portal={portal}
           zIndexRange={[20, 0]}
           style={{ pointerEvents: 'auto' }}
         >
@@ -382,6 +399,7 @@ function Assets({ mode, focusId, view, spin, onSelect, quality, onReady }) {
   const maps = useMemo(() => ({ khatam, mina, firouzeh, lamp, engrave }), [khatam, mina, firouzeh, lamp, engrave])
   const pointer = useRef({ x: 0, y: 0 })
   const scroll = useRef(0)
+  const portal = useMemo(() => ({ current: getLabelLayer() }), [])
   const ready = useRef(false)
 
   useEffect(() => {
@@ -444,6 +462,7 @@ function Assets({ mode, focusId, view, spin, onSelect, quality, onReady }) {
           view={view}
           spin={spin}
           onSelect={onSelect}
+          portal={portal}
         />
       ))}
 
@@ -464,7 +483,7 @@ export default function Scene({ mode, focusId, view = 'front', spin = false, onS
           powerPreference: 'low-power',
           alpha: false,
         }}
-        camera={{ fov: 42, near: 0.1, far: 90, position: [0, 1.9, 11.4] }}
+        camera={{ fov: 42, near: 0.1, far: 90, position: [0, 1.95, 13.2] }}
         onCreated={({ gl }) => {
           gl.toneMapping = THREE.ACESFilmicToneMapping
           gl.toneMappingExposure = 1.05

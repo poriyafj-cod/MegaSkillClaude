@@ -336,7 +336,23 @@ img {
   padding-block: 120px 56px;
 }
 
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(7, 7, 11, 0.92), rgba(7, 7, 11, 0.45) 42%, rgba(7, 7, 11, 0) 72%);
+}
+
+@media (min-width: 900px) {
+  .hero::before {
+    background: linear-gradient(to left, rgba(7, 7, 11, 0.86), rgba(7, 7, 11, 0.42) 34%, rgba(7, 7, 11, 0) 62%);
+  }
+}
+
 .hero-inner {
+  position: relative;
+  z-index: 1;
   display: grid;
   gap: 26px;
   max-width: 640px;
@@ -1657,4 +1673,17 @@ h2.section-title {
   font-size: 0.64rem;
   color: var(--fg-subtle);
   letter-spacing: 0.02em;
+}
+
+/* لایهٔ برچسب‌های سه‌بعدی — بالای محتوا، زیر هدر */
+.labels-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.labels-layer .hotspot {
+  pointer-events: auto;
 }

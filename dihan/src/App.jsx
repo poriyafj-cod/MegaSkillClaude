@@ -83,7 +83,7 @@ export default function App() {
   // اگر صحنه تا ۵ ثانیه فریم نداد، به پشت‌زمینهٔ ایستا برمی‌گردیم
   useEffect(() => {
     if (sceneReady) return
-    const t = setTimeout(() => setSceneDead(true), 5000)
+    const t = setTimeout(() => setSceneDead(true), 12000)
     return () => clearTimeout(t)
   }, [sceneReady])
 
