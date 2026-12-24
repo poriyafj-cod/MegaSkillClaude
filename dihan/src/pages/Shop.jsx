@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react'
 import { CATEGORIES, PIECES, faNum } from '../data/pieces'
-import { useReveal } from '../lib/hooks'
+import { go, useReveal } from '../lib/hooks'
 import { PieceCard } from '../ui/Chrome'
+import { ArrowIcon } from '../ui/Icons'
 
-export default function Shop({ salon, setSalon }) {
+export default function Shop({ onSalon }) {
   const [cat, setCat] = useState('all')
   const [sort, setSort] = useState('curated')
   const ref = useReveal()
@@ -28,6 +29,20 @@ export default function Shop({ salon, setSalon }) {
           </p>
         </div>
 
+        <div className="hall-cta panel reveal">
+          <div>
+            <h3>نمایشگاه سه‌بعدی را قدم بزنید</h3>
+            <p>
+              یک راهروی گالری با ۱۳ طاق کنار و طاق بزرگ انتها؛ با W/A/S/D راه بروید، با ماوس سر
+              بچرخانید و روی هر اثر، دیدن از نزدیک را انتخاب کنید.
+            </p>
+          </div>
+          <button className="btn btn-gold" onClick={onSalon}>
+            ورود به نمایشگاه
+            <ArrowIcon width={18} height={18} />
+          </button>
+        </div>
+
         <div className="shop-bar panel reveal">
           <div className="shop-bar-row">
             <div className="chips" role="tablist" aria-label="دسته‌بندی">
@@ -46,66 +61,32 @@ export default function Shop({ salon, setSalon }) {
                 </button>
               ))}
             </div>
-            <div className="toggle-view" role="group" aria-label="نمایش">
-              <button className={!salon ? 'on' : ''} onClick={() => setSalon(false)}>
-                فهرست
-              </button>
-              <button className={salon ? 'on' : ''} onClick={() => setSalon(true)}>
-                سالن سه‌بعدی
-              </button>
+            <div className="chips" role="group" aria-label="ترتیب">
+              {[
+                ['curated', 'چیدمان آتلیه'],
+                ['cheap', 'ارزان‌ترین'],
+                ['pricey', 'گران‌ترین'],
+                ['big', 'بزرگ‌ترین'],
+              ].map(([id, label]) => (
+                <button key={id} className={`chip${sort === id ? ' on' : ''}`} onClick={() => setSort(id)}>
+                  {label}
+                </button>
+              ))}
             </div>
           </div>
           <div className="shop-bar-row">
-            <span className="shop-count">
-              {salon
-                ? 'در سالن، هر اثر روی طاق خودش است؛ نام اثر را لمس کنید تا باز شود.'
-                : `${faNum(list.length)} اثر نمایش داده شد`}
-            </span>
-            {!salon && (
-              <div className="chips" role="group" aria-label="ترتیب">
-                {[
-                  ['curated', 'چیدمان آتلیه'],
-                  ['cheap', 'ارزان‌ترین'],
-                  ['pricey', 'گران‌ترین'],
-                  ['big', 'بزرگ‌ترین'],
-                ].map(([id, label]) => (
-                  <button
-                    key={id}
-                    className={`chip${sort === id ? ' on' : ''}`}
-                    onClick={() => setSort(id)}
-                  >
-                    {label}
-                  </button>
-                ))}
-              </div>
-            )}
+            <span className="shop-count">{faNum(list.length)} اثر نمایش داده شد</span>
+            <button className="btn btn-ghost btn-sm" onClick={() => go('#/hall')}>
+              دیدن در نمایشگاه
+            </button>
           </div>
         </div>
 
-        {salon ? (
-          <div className="panel reveal" style={{ padding: 'clamp(18px, 4vw, 32px)', minHeight: '52svh', display: 'grid', alignContent: 'end' }}>
-            <h3 className="block-title" style={{ fontSize: '1.05rem' }}>
-              سالن سه‌بعدی
-            </h3>
-            <p className="block-text" style={{ maxWidth: '62ch' }}>
-              دور تا دور سالن {faNum(PIECES.length)} طاق چیده شده و هر اثر در طاق خودش است. فرش‌ها
-              به میلهٔ برنجی آویزان‌اند، ظرف‌ها روی پایه ایستاده‌اند و تابلوها در قاب خودشان. روی
-              نام هر اثر بزنید تا به صفحهٔ آن بروید؛ همان‌جا می‌شود چرخاند، پشتش را دید یا روی زمین
-              پهنش کرد.
-            </p>
-            <div className="row" style={{ marginTop: 14 }}>
-              <button className="btn btn-ghost btn-sm" onClick={() => setSalon(false)}>
-                بازگشت به فهرست
-              </button>
-            </div>
-          </div>
-        ) : (
-          <div className="grid-pieces">
-            {list.map((p) => (
-              <PieceCard key={p.id} piece={p} />
-            ))}
-          </div>
-        )}
+        <div className="grid-pieces">
+          {list.map((p) => (
+            <PieceCard key={p.id} piece={p} />
+          ))}
+        </div>
 
         <p className="muted" style={{ marginTop: 26 }}>
           ارسال ۳۵۰٬۰۰۰ تومان و بیمه‌شده؛ از ۲۵ میلیون تومان به بالا رایگان. مرجوعی تا ۷ روز پس از

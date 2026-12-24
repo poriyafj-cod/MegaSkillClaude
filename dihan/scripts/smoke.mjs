@@ -49,6 +49,8 @@ global.requestAnimationFrame = global.window.requestAnimationFrame
 
 const routes = [
   '#/',
+  '#/hall',
+  '#/salon',
   '#/shop',
   '#/piece/isfahan-carpet',
   '#/piece/clay-lamp',
@@ -87,6 +89,39 @@ try {
       console.error(`render FAIL ${hash}:`, err.message)
     }
   }
+
+  // هندسهٔ نمایشگاه: هر ۱۴ اثر باید جای مشخصی روی دیوار داشته باشند
+  const hall = await server.ssrLoadModule('/src/three/hall.js')
+  const { HALL, SLOTS, SPAWN, pieceView } = hall
+  const seen = new Set()
+  for (const slot of SLOTS) {
+    const id = slot.piece.id
+    if (seen.has(id)) throw new Error(`slot duplicated: ${id}`)
+    seen.add(id)
+    if (Math.abs(slot.pos.x) > HALL.halfWidth || Math.abs(slot.pos.z) > HALL.halfLength)
+      throw new Error(`slot outside hall: ${id}`)
+    const maxW = slot.niche.w - 0.66
+    const maxH = slot.niche.h - (slot.piece.kind === 'vessel' ? 1.75 : 0.66)
+    if (maxW <= 0.3 || maxH <= 0.3) throw new Error(`niche too small for ${id}`)
+    for (const v of ['front', 'back', 'floor']) {
+      const cam = pieceView(slot, v).pos
+      if (Math.abs(cam.x) > HALL.halfWidth - 0.2) throw new Error(`view camera inside wall ${id}/${v}`)
+      if (Math.abs(cam.z) > HALL.halfLength - 0.2) throw new Error(`view camera behind wall ${id}/${v}`)
+      if (!(cam.y > 0.2 && cam.y < HALL.height - 0.1)) throw new Error(`view camera height ${id}/${v}`)
+    }
+  }
+  if (seen.size !== 14) throw new Error(`hall only shows ${seen.size} pieces`)
+  if (Math.abs(SPAWN.x) > HALL.halfWidth - 0.8 || Math.abs(SPAWN.z) > HALL.halfLength - 0.9)
+    throw new Error('spawn outside walkable bounds')
+
+  // طاق‌های هم‌دیوار نباید روی هم بیفتند
+  for (const side of [-1, 1]) {
+    const zs = SLOTS.filter((s) => Math.sign(s.pos.x) === side).map((s) => s.pos.z).sort((a, b) => a - b)
+    for (let i = 1; i < zs.length; i++) {
+      if (zs[i] - zs[i - 1] < 3.15) throw new Error(`niches overlap on side ${side}`)
+    }
+  }
+  console.log('hall ok —', seen.size, 'pieces,', SLOTS.length, 'niches')
 
   // ماژول صحنه باید بدون خطا ایمپورت شود (بدون رندر WebGL)
   console.log('scene module ok:', typeof Scene === 'function')

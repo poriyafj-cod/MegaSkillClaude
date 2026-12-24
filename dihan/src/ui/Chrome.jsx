@@ -4,7 +4,8 @@ import { go, useStuck } from '../lib/hooks'
 import { CartIcon, MenuIcon, CloseIcon, ArrowIcon } from './Icons'
 
 const NAV = [
-  { hash: '#/', label: 'سالن', match: 'home' },
+  { hash: '#/', label: 'خانه', match: 'home' },
+  { hash: '#/hall', label: 'نمایشگاه', match: 'hall' },
   { hash: '#/shop', label: 'فروشگاه', match: 'shop' },
   { hash: '#/about', label: 'آتلیه', match: 'about' },
   { hash: '#/contact', label: 'تماس', match: 'contact' },

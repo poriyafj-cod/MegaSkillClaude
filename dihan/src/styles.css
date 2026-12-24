@@ -1687,3 +1687,421 @@ h2.section-title {
 .labels-layer .hotspot {
   pointer-events: auto;
 }
+
+/* ============================ نمایشگاه (HUD) ============================ */
+
+.hud a,
+.hud button,
+.hud .joy,
+.hud .hud-list,
+.hud-notice {
+  pointer-events: auto;
+}
+
+.hud {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  pointer-events: none;
+  font-family: var(--font);
+}
+
+.hud-top {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px clamp(14px, 3vw, 30px);
+  background: linear-gradient(180deg, rgba(7, 7, 11, 0.85), rgba(7, 7, 11, 0));
+}
+
+.hud-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  color: var(--fg);
+}
+
+.hud-brand .brand-fa {
+  font-size: 1.2rem;
+}
+
+.hud-brand .brand-latin {
+  font-size: 0.58rem;
+  letter-spacing: 0.3em;
+  color: var(--gold);
+  font-family: var(--font-latin);
+  text-transform: uppercase;
+}
+
+.hud-top-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.hud-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 239, 230, 0.16);
+  background: rgba(10, 10, 16, 0.62);
+  backdrop-filter: blur(10px);
+  color: var(--fg-muted);
+  font-size: 0.8rem;
+  transition: all 0.25s;
+}
+
+.hud-btn:hover {
+  color: var(--gold-soft);
+  border-color: rgba(216, 178, 94, 0.5);
+}
+
+.hud-cross {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.hud-cross .dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(244, 239, 230, 0.55);
+  background: rgba(7, 7, 11, 0.35);
+  transition: all 0.2s;
+}
+
+.hud-cross .dot.on {
+  width: 16px;
+  height: 16px;
+  background: rgba(216, 178, 94, 0.85);
+  border-color: var(--gold-soft);
+  box-shadow: 0 0 18px rgba(216, 178, 94, 0.8);
+}
+
+.hud-hint {
+  position: absolute;
+  top: 74px;
+  inset-inline-start: 50%;
+  transform: translateX(50%);
+  display: grid;
+  gap: 2px;
+  text-align: center;
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: rgba(10, 10, 16, 0.72);
+  border: 1px solid rgba(216, 178, 94, 0.22);
+  backdrop-filter: blur(12px);
+  animation: hint-in 0.5s var(--ease);
+  max-width: min(92vw, 560px);
+}
+
+@keyframes hint-in {
+  from {
+    opacity: 0;
+    transform: translateX(50%) translateY(-6px);
+  }
+}
+
+.hud-hint b {
+  font-size: 0.92rem;
+  color: var(--gold-soft);
+}
+
+.hud-hint span {
+  font-size: 0.76rem;
+  color: var(--fg-muted);
+  line-height: 1.9;
+}
+
+.hud-card {
+  position: absolute;
+  bottom: 84px;
+  inset-inline-start: 50%;
+  transform: translateX(50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px 10px 10px;
+  border-radius: 16px;
+  background: rgba(12, 11, 18, 0.86);
+  border: 1px solid rgba(216, 178, 94, 0.3);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 24px 60px -30px #000;
+  animation: card-in 0.28s var(--ease);
+  max-width: min(92vw, 520px);
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateX(50%) translateY(8px);
+  }
+}
+
+.hud-card-media {
+  width: 62px;
+  height: 62px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.hud-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hud-card-body h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.hud-card-body p {
+  margin: 2px 0 4px;
+  font-size: 0.74rem;
+  color: var(--fg-subtle);
+}
+
+.hud-price {
+  font-size: 0.82rem;
+  color: var(--gold-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-price small {
+  font-size: 0.64rem;
+  color: var(--fg-subtle);
+}
+
+.hud-card .btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.hud-foot {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px clamp(14px, 3vw, 30px) 14px;
+  font-size: 0.72rem;
+  color: var(--fg-subtle);
+  background: linear-gradient(0deg, rgba(7, 7, 11, 0.8), rgba(7, 7, 11, 0));
+}
+
+/* جوی‌استیک */
+.joy {
+  position: absolute;
+  bottom: 54px;
+  inset-inline-start: 20px;
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 239, 230, 0.14);
+  background: radial-gradient(circle, rgba(20, 18, 26, 0.72), rgba(10, 10, 16, 0.5));
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  touch-action: none;
+  opacity: 0.55;
+  transition: opacity 0.25s;
+}
+
+.joy.is-active,
+.joy:hover {
+  opacity: 1;
+}
+
+.joy-ring {
+  position: absolute;
+  inset: 14px;
+  border-radius: 50%;
+  border: 1px dashed rgba(216, 178, 94, 0.25);
+}
+
+.joy-knob {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, var(--gold-soft), var(--gold));
+  box-shadow: 0 8px 22px -8px rgba(216, 178, 94, 0.7);
+}
+
+.joy-hint {
+  position: absolute;
+  bottom: -20px;
+  font-size: 0.66rem;
+  color: var(--fg-subtle);
+}
+
+@media (min-width: 900px) {
+  .joy {
+    width: 92px;
+    height: 92px;
+    opacity: 0.32;
+  }
+}
+
+/* فهرست آثار در نمایشگاه */
+.hud-list {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-end: 0;
+  width: min(400px, 92vw);
+  background: linear-gradient(180deg, rgba(16, 15, 23, 0.97), rgba(8, 8, 12, 0.99));
+  border-inline-start: 1px solid var(--line-soft);
+  display: flex;
+  flex-direction: column;
+  animation: list-in 0.35s var(--ease);
+  pointer-events: auto;
+}
+
+@keyframes list-in {
+  from {
+    transform: translateX(-16px);
+    opacity: 0;
+  }
+}
+
+.hud-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.hud-list-head h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.hud-list-body {
+  overflow-y: auto;
+  padding: 10px 12px 20px;
+  display: grid;
+  gap: 4px;
+}
+
+.hud-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  text-align: start;
+  transition: background 0.2s;
+}
+
+.hud-list-item:hover {
+  background: rgba(216, 178, 94, 0.1);
+}
+
+.hud-list-item .n {
+  font-size: 0.7rem;
+  color: var(--gold);
+  min-width: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-list-item .t {
+  display: grid;
+  flex: 1;
+}
+
+.hud-list-item b {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hud-list-item small {
+  font-size: 0.7rem;
+  color: var(--fg-subtle);
+}
+
+.hud-list-item img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* فراخوان نمایشگاه در فروشگاه */
+.hall-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px;
+  margin-bottom: 22px;
+  border-color: rgba(216, 178, 94, 0.25);
+}
+
+.hall-cta h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  color: var(--gold-soft);
+}
+
+.hall-cta p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--fg-muted);
+  max-width: 62ch;
+}
+
+@media (max-width: 640px) {
+  .hud-card {
+    bottom: 96px;
+    flex-wrap: wrap;
+  }
+  .hud-hint {
+    top: 66px;
+    padding: 10px 14px;
+  }
+  .hud-hint span {
+    font-size: 0.7rem;
+  }
+  .hud-foot {
+    font-size: 0.66rem;
+  }
+}
+
+.hud-notice {
+  position: absolute;
+  inset-inline-start: 50%;
+  top: 50%;
+  transform: translate(50%, -50%);
+  display: grid;
+  gap: 10px;
+  text-align: center;
+  padding: 22px 24px;
+  border-radius: 18px;
+  background: rgba(12, 11, 18, 0.9);
+  border: 1px solid rgba(216, 178, 94, 0.28);
+  backdrop-filter: blur(14px);
+  max-width: min(92vw, 460px);
+  pointer-events: auto;
+}
+
+.hud-notice b {
+  color: var(--gold-soft);
+  font-size: 1rem;
+}
+
+.hud-notice span {
+  font-size: 0.82rem;
+  color: var(--fg-muted);
+  line-height: 1.9;
+}

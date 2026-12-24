@@ -23,10 +23,15 @@ export default function Piece({ piece, view, setView, spin, setSpin, cart }) {
     <main className="piece-page" ref={ref}>
       <div className="shell">
         <div className="row" style={{ marginBottom: 14, justifyContent: 'space-between' }}>
-          <a className="btn btn-ghost btn-sm" href="#/shop">
-            <ArrowIcon width={16} height={16} style={{ transform: 'rotate(180deg)' }} />
-            فروشگاه
-          </a>
+          <div className="row" style={{ gap: 8 }}>
+            <a className="btn btn-ghost btn-sm" href="#/shop">
+              <ArrowIcon width={16} height={16} style={{ transform: 'rotate(180deg)' }} />
+              فروشگاه
+            </a>
+            <a className="btn btn-ghost btn-sm" href="#/hall">
+              نمایشگاه
+            </a>
+          </div>
           <span className="muted">
             {piece.origin} · {piece.dims}
           </span>

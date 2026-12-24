@@ -7,6 +7,7 @@ function parseHash() {
   if (!raw || raw === '/') return { name: 'home' }
   const parts = raw.split('/').filter(Boolean)
   if (parts[0] === 'shop') return { name: 'shop' }
+  if (parts[0] === 'hall' || parts[0] === 'salon') return { name: 'hall' }
   if (parts[0] === 'piece' && parts[1]) return { name: 'piece', id: parts[1] }
   if (parts[0] === 'about') return { name: 'about' }
   if (parts[0] === 'contact') return { name: 'contact' }

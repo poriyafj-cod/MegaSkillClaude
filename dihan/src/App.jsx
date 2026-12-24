@@ -8,6 +8,7 @@ import Shop from './pages/Shop'
 import Piece from './pages/Piece'
 import About from './pages/About'
 import Contact from './pages/Contact'
+import HallHud from './ui/HallHud'
 
 class SceneBoundary extends Component {
   state = { failed: false }
@@ -37,7 +38,7 @@ export default function App() {
   const route = useRoute()
   const device = useDeviceProfile()
   const cart = useCart()
-  const [salon, setSalon] = useState(false)
+  const [hovered, setHovered] = useState(null)
   const [view, setView] = useState('front')
   const [spin, setSpin] = useState(false)
   const [cartOpen, setCartOpen] = useState(false)
@@ -54,10 +55,14 @@ export default function App() {
   }, [motion])
 
   useEffect(() => {
-    if (route.name !== 'shop') setSalon(false)
+    setHovered(null)
     if (route.name !== 'piece') {
       setSpin(false)
       setView('front')
+    }
+    document.body.style.overflow = route.name === 'hall' ? 'hidden' : ''
+    return () => {
+      document.body.style.overflow = ''
     }
   }, [route.name])
 
@@ -69,16 +74,14 @@ export default function App() {
 
   const mode = useMemo(() => {
     if (route.name === 'piece') return 'piece'
-    if (route.name === 'shop') return salon ? 'salon' : 'about'
-    if (route.name === 'about') return 'about'
-    if (route.name === 'contact') return 'contact'
-    return 'home'
-  }, [route.name, salon])
+    if (route.name === 'hall') return 'walk'
+    if (route.name === 'shop' || route.name === 'about' || route.name === 'contact') return 'ambient'
+    return 'hero'
+  }, [route.name])
 
-  const onSalon = () => {
-    setSalon(true)
-    go('#/shop')
-  }
+  const onSalon = () => go('#/hall')
+  const openPiece = (id) => go(`#/piece/${id}`)
+  const isHall = route.name === 'hall'
 
   // اگر صحنه تا ۵ ثانیه فریم نداد، به پشت‌زمینهٔ ایستا برمی‌گردیم
   useEffect(() => {
@@ -90,7 +93,7 @@ export default function App() {
   const showScene = device.webgl && motion && !sceneDead
 
   return (
-    <div className="app">
+    <div className={`app${isHall ? ' hall-route' : ''}`}>
       {showScene ? (
         <SceneBoundary onFail={() => setSceneDead(true)}>
           <Scene
@@ -98,8 +101,8 @@ export default function App() {
             focusId={piece ? piece.id : null}
             view={view}
             spin={spin}
-            quality={device.quality}
-            onSelect={(id) => go(`#/piece/${id}`)}
+            onHover={(id) => setHovered(id)}
+            onOpen={openPiece}
             onReady={() => setSceneReady(true)}
           />
         </SceneBoundary>
@@ -108,10 +111,14 @@ export default function App() {
       )}
       <div className="grain" aria-hidden="true" />
 
-      <Header route={route} cartCount={cart.count} onOpenCart={() => setCartOpen(true)} />
+      {isHall ? (
+        <HallHud hovered={hovered} onOpen={openPiece} live={showScene} />
+      ) : (
+        <Header route={route} cartCount={cart.count} onOpenCart={() => setCartOpen(true)} />
+      )}
 
       {route.name === 'home' && <Home onSalon={onSalon} webgl={device.webgl} />}
-      {route.name === 'shop' && <Shop salon={salon} setSalon={setSalon} />}
+      {route.name === 'shop' && <Shop onSalon={onSalon} />}
       {route.name === 'piece' && piece && (
         <Piece
           key={piece.id}
@@ -137,7 +144,7 @@ export default function App() {
       {route.name === 'about' && <About />}
       {route.name === 'contact' && <Contact cart={cart} />}
 
-      <Footer motionOn={motion} onToggleMotion={() => setMotion((m) => !m)} />
+      {!isHall && <Footer motionOn={motion} onToggleMotion={() => setMotion((m) => !m)} />}
 
       <CartDrawer
         open={cartOpen}
