@@ -10,7 +10,8 @@ PWA فارسی/RTL، بدون وابستگی و بدون سرور، برای ث�
 - ✅ `birthday-crm/` شامل `index.html`، `styles.css`، `data.js`، `app.js`، `sw.js`، منیفست، فونت محلی Vazirmatn و آیکون‌ها.
 - ✅ تبدیل دقیق شمسی↔میلادی (JDF) و محاسبهٔ تولد سالانه شامل ۳۰ اسفند / ۲۹ فوریه.
 - ✅ ۱۶ تست `node --test birthday-crm/tests/*.test.mjs` شامل مقایسهٔ ۳۶۶ روز با ICU و قرارداد DOM/PWA.
-- ⚠ آلارم فقط وقتی اپ باز/فعال است کار می‌کند؛ رندر مرورگری و نصب واقعی روی گوشی تأیید نشده است.
+- ✅ استقرار زنده: `https://tavalodyar.vercel.app` (پروژهٔ `tavalodyar` در تیم `fj-cod`، Root Directory `birthday-crm`، استقرار `dpl_3VK2tPGeWQirXyyfW379F5pwvQvB`).
+- ⚠ آلارم فقط وقتی اپ باز/فعال است کار می‌کند؛ نصب فیزیکی روی گوشی تأیید نشده است.
 
 ## اجرا و تست
 ```bash
